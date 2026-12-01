@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЕГЭ Задание 4 — 5 ключевых тем и способы описания фото</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c2c2c;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f4f6fa;
+        }
+
+        h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: normal;
+            background-color: #ffffff;
+            border-radius: 4px;
+            border-bottom: 3px solid #003366;
+        }
+
+        h2 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 22px;
+            font-weight: normal;
+            border-left: 4px solid #003366;
+            padding-left: 15px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color: #f8fafd;
+            border-radius: 0 4px 4px 0;
+        }
+
+        h3 {
+            font-family: 'Segoe UI', sans-serif;
+            color: #003366;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #c8d1e0;
+        }
+
+        .info-box {
+            background-color: #f8fafd;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #004080;
+            font-size: 15px;
+        }
+
+        .info-box strong {
+            color: #003366;
+        }
+
+        .info-box ul {
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+
+        .info-box li {
+            margin-bottom: 6px;
+        }
+
+        .criteria-card {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .criteria-card h3 {
+            margin-top: 0;
+            border-bottom: none;
+            color: #003366;
+            font-size: 16px;
+        }
+
+        .criteria-card .method-number {
+            display: inline-block;
+            background-color: #003366;
+            color: #ffffff;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .criteria-card .structure {
+            font-family: 'Courier New', monospace;
+            background-color: #f4f6fa;
+            padding: 8px 12px;
+            border-radius: 3px;
+            margin: 10px 0;
+            font-size: 14px;
+            color: #003366;
+        }
+
+        .criteria-card ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 10px 0 0 0;
+        }
+
+        .criteria-card li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+            font-size: 14.5px;
+            border-bottom: 1px solid #f4f6fa;
+            font-family: 'Georgia', serif;
+            font-style: italic;
+        }
+
+        .criteria-card li:last-child {
+            border-bottom: none;
+        }
+
+        .criteria-card li::before {
+            content: "▸";
+            position: absolute;
+            left: 8px;
+            color: #004080;
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        .criteria-card li strong {
+            color: #003366;
+            font-style: normal;
+        }
+
+        .sample-text {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            font-family: 'Georgia', serif;
+            font-size: 16px;
+            line-height: 2.0;
+            color: #2c2c2c;
+        }
+
+        .sample-text .highlight {
+            font-weight: bold;
+            color: #003366;
+            text-decoration: underline;
+            text-decoration-color: #004080;
+            text-decoration-thickness: 2px;
+        }
+
+        .topic-header {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            font-size: 20px;
+            font-weight: normal;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed #c8d1e0;
+        }
+
+        .source-note {
+            font-size: 13px;
+            color: #6b7b8d;
+            font-style: italic;
+            margin-top: 10px;
+            padding: 8px 12px;
+            background-color: #f4f6fa;
+            border-radius: 3px;
+            border-left: 3px solid #8fa4c4;
+        }
+
+        .opening-block {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 15px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #004080;
+        }
+
+        .opening-block .opening-label {
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #004080;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .opening-block p {
+            font-family: 'Georgia', serif;
+            font-size: 15px;
+            line-height: 1.8;
+            margin: 0;
+            color: #2c2c2c;
+        }
+
+        .opening-block p .highlight {
+            font-weight: bold;
+            color: #003366;
+            text-decoration: underline;
+            text-decoration-color: #004080;
+            text-decoration-thickness: 2px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>ЕГЭ Задание 4<br>5 ключевых тем и способы описания фотографий</h1>
+
+<div class="info-box">
+    <strong>Как пользоваться этим материалом:</strong><br>
+    Для каждой из 5 самых частых тем ЕГЭ даны:
+    <ul>
+        <li>Подтемы и типичные пары фотографий</li>
+        <li>4 грамматических способа описания действий на фото</li>
+        <li>Полный пример вступления + начала описания через каждый способ</li>
+    </ul>
+    <strong>Цель:</strong> научиться описывать картинки разными конструкциями, чтобы ответ не звучал как робот.
+</div>
+
+<!-- ТЕМА 1 -->
+<div class="topic-header">Тема 1. Healthy Lifestyle (Здоровый образ жизни)</div>
+
+<div class="info-box">
+    <strong>Типичные пары фотографий:</strong>
+    <ul>
+        <li>Активный отдых vs пассивный (бег в парке / человек читает на диване)</li>
+        <li>Здоровая еда vs фастфуд (салат / бургер)</li>
+        <li>Занятия спортом в зале / на улице</li>
+        <li>Разные виды спорта (командный / индивидуальный)</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">1</span> Present Continuous</h3>
+    <div class="structure">In the first photo, [кто-то] is [глагол-ing]...</div>
+    <ul>
+        <li>In the first photo, a girl <strong>is running</strong> in the park.</li>
+        <li>In the second photo, a boy <strong>is eating</strong> a burger on the sofa.</li>
+        <li>Two friends <strong>are playing</strong> football on the street.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">2</span> Герундий после "see"</h3>
+    <div class="structure">I can see [кого-то] [глагол-ing]...</div>
+    <ul>
+        <li>I can see a girl <strong>running</strong> in the park.</li>
+        <li>In the second picture, I can see a boy <strong>eating</strong> fast food.</li>
+        <li>We can see two friends <strong>playing</strong> football together.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">3</span> There is + who</h3>
+    <div class="structure">There is [кто-то] who is [глагол-ing]...</div>
+    <ul>
+        <li>There is a girl <strong>who is running</strong> in the park.</li>
+        <li>There is a boy <strong>who is eating</strong> a burger on the sofa.</li>
+        <li>There are two friends <strong>who are playing</strong> football.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">4</span> The photo shows + герундий</h3>
+    <div class="structure">The first photo shows [кого-то] [глагол-ing]...</div>
+    <ul>
+        <li>The first photo shows a girl <strong>running</strong> in the park.</li>
+        <li>The second picture shows a boy <strong>eating</strong> a burger on the sofa.</li>
+        <li>The photo shows two friends <strong>playing</strong> football together.</li>
+    </ul>
+</div>
+
+<h3>Полные примеры вступлений на тему Healthy Lifestyle</h3>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 1: Present Continuous</div>
+    <p>Hi Max, <span class="highlight">I am calling</span> to tell you about the photos for our project "Healthy Lifestyle". In the first photo, a girl <span class="highlight">is running</span> in the park, and in the second one, a boy <span class="highlight">is eating</span> a burger on the sofa.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 2: see + герундий</div>
+    <p>Hi Max! As you know, <span class="highlight">we are doing</span> a project on healthy lifestyle. I can see a girl <span class="highlight">running</span> in the first photo, while in the second one I can see a boy <span class="highlight">eating</span> fast food.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 3: There is + who</div>
+    <p>Hi Max, <span class="highlight">I am recording</span> this message to describe the photos for our project. There is a girl <span class="highlight">who is running</span> in the first picture, and there is a boy <span class="highlight">who is eating</span> a burger in the second one.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 4: The photo shows + герундий</div>
+    <p>Hi Max, I've found some photos for our project "Healthy Lifestyle". The first photo shows a girl <span class="highlight">running</span> in the park, and the second picture shows a boy <span class="highlight">eating</span> a burger on the sofa.</p>
+</div>
+
+<!-- ТЕМА 2 -->
+<div class="topic-header">Тема 2. Education (Образование)</div>
+
+<div class="info-box">
+    <strong>Типичные пары фотографий:</strong>
+    <ul>
+        <li>Традиционная школа / дистанционное обучение (класс с учениками / подросток за ноутбуком дома)</li>
+        <li>Групповые занятия / индивидуальное обучение</li>
+        <li>Изучение языка в классе / с носителем онлайн</li>
+        <li>Чтение бумажной книги / просмотр обучающего видео</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">1</span> Present Continuous</h3>
+    <div class="structure">In the first photo, [кто-то] is [глагол-ing]...</div>
+    <ul>
+        <li>In the first photo, students <strong>are sitting</strong> in a classroom.</li>
+        <li>In the second photo, a teenager <strong>is studying</strong> online at home.</li>
+        <li>A girl <strong>is reading</strong> a book while her friend <strong>is watching</strong> a video.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">2</span> Герундий после "see"</h3>
+    <div class="structure">I can see [кого-то] [глагол-ing]...</div>
+    <ul>
+        <li>I can see students <strong>sitting</strong> in a classroom.</li>
+        <li>In the second picture, I can see a teenager <strong>studying</strong> online.</li>
+        <li>We can see a girl <strong>reading</strong> a book and her friend <strong>watching</strong> a video.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">3</span> There is + who</h3>
+    <div class="structure">There is [кто-то] who is [глагол-ing]...</div>
+    <ul>
+        <li>There are students <strong>who are sitting</strong> in a classroom.</li>
+        <li>There is a teenager <strong>who is studying</strong> online at home.</li>
+        <li>There is a girl <strong>who is reading</strong> a book.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">4</span> The photo shows + герундий</h3>
+    <div class="structure">The first photo shows [кого-то] [глагол-ing]...</div>
+    <ul>
+        <li>The first photo shows students <strong>sitting</strong> in a classroom.</li>
+        <li>The second picture shows a teenager <strong>studying</strong> online at home.</li>
+        <li>The photo shows a girl <strong>reading</strong> a book.</li>
+    </ul>
+</div>
+
+<h3>Полные примеры вступлений на тему Education</h3>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 1: Present Continuous</div>
+    <p>Hi Max, <span class="highlight">I am calling</span> to tell you about the photos for our project "Modern Education". In the first photo, students <span class="highlight">are sitting</span> in a classroom, and in the second one, a teenager <span class="highlight">is studying</span> online at home.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 2: see + герундий</div>
+    <p>Hi Max! As you know, <span class="highlight">we are doing</span> a project on education. I can see students <span class="highlight">sitting</span> in a classroom in the first photo, while in the second one I can see a teenager <span class="highlight">studying</span> online.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 3: There is + who</div>
+    <p>Hi Max, <span class="highlight">I am recording</span> this message to describe the photos for our project. There are students <span class="highlight">who are sitting</span> in a classroom in the first picture, and there is a teenager <span class="highlight">who is studying</span> online in the second one.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 4: The photo shows + герундий</div>
+    <p>Hi Max, I've found some photos for our project "Education". The first photo shows students <span class="highlight">sitting</span> in a classroom, and the second picture shows a teenager <span class="highlight">studying</span> online at home.</p>
+</div>
+
+<!-- ТЕМА 3 -->
+<div class="topic-header">Тема 3. Shopping (Покупки)</div>
+
+<div class="info-box">
+    <strong>Типичные пары фотографий:</strong>
+    <ul>
+        <li>Онлайн-шопинг / офлайн (женщина за компьютером / семья в супермаркете)</li>
+        <li>Брендовая одежда / обычная</li>
+        <li>Покупка необходимых вещей / импульсивные покупки</li>
+        <li>Молодёжный стиль / классический</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">1</span> Present Continuous</h3>
+    <div class="structure">In the first photo, [кто-то] is [глагол-ing]...</div>
+    <ul>
+        <li>In the first photo, a woman <strong>is choosing</strong> clothes in a shop.</li>
+        <li>In the second photo, a man <strong>is buying</strong> things online.</li>
+        <li>A family <strong>is shopping</strong> in a supermarket with a trolley.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">2</span> Герундий после "see"</h3>
+    <div class="structure">I can see [кого-то] [глагол-ing]...</div>
+    <ul>
+        <li>I can see a woman <strong>choosing</strong> clothes in a shop.</li>
+        <li>In the second picture, I can see a man <strong>buying</strong> things online.</li>
+        <li>We can see a family <strong>shopping</strong> in a supermarket.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">3</span> There is + who</h3>
+    <div class="structure">There is [кто-то] who is [глагол-ing]...</div>
+    <ul>
+        <li>There is a woman <strong>who is choosing</strong> clothes in a shop.</li>
+        <li>There is a man <strong>who is buying</strong> things online.</li>
+        <li>There is a family <strong>who is shopping</strong> in a supermarket.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">4</span> The photo shows + герундий</h3>
+    <div class="structure">The first photo shows [кого-то] [глагол-ing]...</div>
+    <ul>
+        <li>The first photo shows a woman <strong>choosing</strong> clothes in a shop.</li>
+        <li>The second picture shows a man <strong>buying</strong> things online.</li>
+        <li>The photo shows a family <strong>shopping</strong> in a supermarket.</li>
+    </ul>
+</div>
+
+<h3>Полные примеры вступлений на тему Shopping</h3>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 1: Present Continuous</div>
+    <p>Hi Max, <span class="highlight">I am calling</span> to tell you about the photos for our project "Shopping". In the first photo, a woman <span class="highlight">is choosing</span> clothes in a shop, and in the second one, a man <span class="highlight">is buying</span> things online.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 2: see + герундий</div>
+    <p>Hi Max! As you know, <span class="highlight">we are doing</span> a project on shopping. I can see a woman <span class="highlight">choosing</span> clothes in the first photo, while in the second one I can see a man <span class="highlight">buying</span> things online.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 3: There is + who</div>
+    <p>Hi Max, <span class="highlight">I am recording</span> this message to describe the photos for our project. There is a woman <span class="highlight">who is choosing</span> clothes in the first picture, and there is a man <span class="highlight">who is buying</span> things online in the second one.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 4: The photo shows + герундий</div>
+    <p>Hi Max, I've found some photos for our project "Shopping". The first photo shows a woman <span class="highlight">choosing</span> clothes in a shop, and the second picture shows a man <span class="highlight">buying</span> things online.</p>
+</div>
+
+<!-- ТЕМА 4 -->
+<div class="topic-header">Тема 4. Travel (Путешествия)</div>
+
+<div class="info-box">
+    <strong>Типичные пары фотографий:</strong>
+    <ul>
+        <li>Пляжный отдых / активный туризм (горы, поход)</li>
+        <li>Путешествие с семьёй / с друзьями</li>
+        <li>Городской туризм / природа</li>
+        <li>Летний отдых / зимний отдых</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">1</span> Present Continuous</h3>
+    <div class="structure">In the first photo, [кто-то] is [глагол-ing]...</div>
+    <ul>
+        <li>In the first photo, a family <strong>is relaxing</strong> on a beach.</li>
+        <li>In the second photo, friends <strong>are hiking</strong> in the mountains.</li>
+        <li>A tourist <strong>is taking</strong> photos of a famous building.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">2</span> Герундий после "see"</h3>
+    <div class="structure">I can see [кого-то] [глагол-ing]...</div>
+    <ul>
+        <li>I can see a family <strong>relaxing</strong> on a beach.</li>
+        <li>In the second picture, I can see friends <strong>hiking</strong> in the mountains.</li>
+        <li>We can see a tourist <strong>taking</strong> photos of a famous building.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">3</span> There is + who</h3>
+    <div class="structure">There is [кто-то] who is [глагол-ing]...</div>
+    <ul>
+        <li>There is a family <strong>who is relaxing</strong> on a beach.</li>
+        <li>There are friends <strong>who are hiking</strong> in the mountains.</li>
+        <li>There is a tourist <strong>who is taking</strong> photos of a famous building.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">4</span> The photo shows + герундий</h3>
+    <div class="structure">The first photo shows [кого-то] [глагол-ing]...</div>
+    <ul>
+        <li>The first photo shows a family <strong>relaxing</strong> on a beach.</li>
+        <li>The second picture shows friends <strong>hiking</strong> in the mountains.</li>
+        <li>The photo shows a tourist <strong>taking</strong> photos of a famous building.</li>
+    </ul>
+</div>
+
+<h3>Полные примеры вступлений на тему Travel</h3>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 1: Present Continuous</div>
+    <p>Hi Max, <span class="highlight">I am calling</span> to tell you about the photos for our project "Ways of Travelling". In the first photo, a family <span class="highlight">is relaxing</span> on a beach, and in the second one, friends <span class="highlight">are hiking</span> in the mountains.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 2: see + герундий</div>
+    <p>Hi Max! As you know, <span class="highlight">we are doing</span> a project on travelling. I can see a family <span class="highlight">relaxing</span> on a beach in the first photo, while in the second one I can see friends <span class="highlight">hiking</span> in the mountains.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 3: There is + who</div>
+    <p>Hi Max, <span class="highlight">I am recording</span> this message to describe the photos for our project. There is a family <span class="highlight">who is relaxing</span> on a beach in the first picture, and there are friends <span class="highlight">who are hiking</span> in the mountains in the second one.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 4: The photo shows + герундий</div>
+    <p>Hi Max, I've found some photos for our project "Travel". The first photo shows a family <span class="highlight">relaxing</span> on a beach, and the second picture shows friends <span class="highlight">hiking</span> in the mountains.</p>
+</div>
+
+<!-- ТЕМА 5 -->
+<div class="topic-header">Тема 5. Technology (Технологии)</div>
+
+<div class="info-box">
+    <strong>Типичные пары фотографий:</strong>
+    <ul>
+        <li>Общение вживую / онлайн (друзья в кафе / видеозвонок)</li>
+        <li>Чтение бумажной книги / электронной</li>
+        <li>Настольные игры / видеоигры</li>
+        <li>Работа за компьютером / работа с документами</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">1</span> Present Continuous</h3>
+    <div class="structure">In the first photo, [кто-то] is [глагол-ing]...</div>
+    <ul>
+        <li>In the first photo, friends <strong>are talking</strong> in a cafe.</li>
+        <li>In the second photo, a boy <strong>is chatting</strong> with someone on his smartphone.</li>
+        <li>A girl <strong>is reading</strong> a paper book while her brother <strong>is playing</strong> a video game.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">2</span> Герундий после "see"</h3>
+    <div class="structure">I can see [кого-то] [глагол-ing]...</div>
+    <ul>
+        <li>I can see friends <strong>talking</strong> in a cafe.</li>
+        <li>In the second picture, I can see a boy <strong>chatting</strong> with someone on his smartphone.</li>
+        <li>We can see a girl <strong>reading</strong> a paper book and her brother <strong>playing</strong> a video game.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">3</span> There is + who</h3>
+    <div class="structure">There is [кто-то] who is [глагол-ing]...</div>
+    <ul>
+        <li>There are friends <strong>who are talking</strong> in a cafe.</li>
+        <li>There is a boy <strong>who is chatting</strong> with someone on his smartphone.</li>
+        <li>There is a girl <strong>who is reading</strong> a paper book.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3><span class="method-number">4</span> The photo shows + герундий</h3>
+    <div class="structure">The first photo shows [кого-то] [глагол-ing]...</div>
+    <ul>
+        <li>The first photo shows friends <strong>talking</strong> in a cafe.</li>
+        <li>The second picture shows a boy <strong>chatting</strong> with someone on his smartphone.</li>
+        <li>The photo shows a girl <strong>reading</strong> a paper book.</li>
+    </ul>
+</div>
+
+<h3>Полные примеры вступлений на тему Technology</h3>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 1: Present Continuous</div>
+    <p>Hi Max, <span class="highlight">I am calling</span> to tell you about the photos for our project "Technology in Our Life". In the first photo, friends <span class="highlight">are talking</span> in a cafe, and in the second one, a boy <span class="highlight">is chatting</span> with someone on his smartphone.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 2: see + герундий</div>
+    <p>Hi Max! As you know, <span class="highlight">we are doing</span> a project on technology. I can see friends <span class="highlight">talking</span> in a cafe in the first photo, while in the second one I can see a boy <span class="highlight">chatting</span> with someone on his smartphone.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 3: There is + who</div>
+    <p>Hi Max, <span class="highlight">I am recording</span> this message to describe the photos for our project. There are friends <span class="highlight">who are talking</span> in a cafe in the first picture, and there is a boy <span class="highlight">who is chatting</span> with someone on his smartphone in the second one.</p>
+</div>
+
+<div class="opening-block">
+    <div class="opening-label">Способ 4: The photo shows + герундий</div>
+    <p>Hi Max, I've found some photos for our project "Technology". The first photo shows friends <span class="highlight">talking</span> in a cafe, and the second picture shows a boy <span class="highlight">chatting</span> with someone on his smartphone.</p>
+</div>
+
+<div class="source-note">
+    Материал составлен на основе типичных заданий Открытого банка ФИПИ (Задание 4, устная часть ЕГЭ).
+</div>
+
+</body>
+</html>

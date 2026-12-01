@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЕГЭ Устная часть — Задание 4: Монолог с фотографиями</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #2c2c2c;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      background-color: #f4f6fa;
+    }
+
+    h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: #003366;
+      border-bottom: 2px solid #003366;
+      padding: 15px 20px;
+      margin-bottom: 30px;
+      font-size: 28px;
+      font-weight: normal;
+      background-color: #ffffff;
+      border-radius: 4px;
+      border-bottom: 3px solid #003366;
+    }
+
+    h2 {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: #003366;
+      margin-top: 40px;
+      margin-bottom: 20px;
+      font-size: 22px;
+      font-weight: normal;
+      border-left: 4px solid #003366;
+      padding-left: 15px;
+      padding-top: 8px;
+      padding-bottom: 8px;
+      background-color: #f8fafd;
+      border-radius: 0 4px 4px 0;
+    }
+
+    h3 {
+      font-family: 'Segoe UI', sans-serif;
+      color: #003366;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 14px;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      font-weight: 600;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #c8d1e0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+      font-size: 15px;
+      background-color: #ffffff;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0, 51, 102, 0.08);
+    }
+
+    th, td {
+      padding: 12px 15px;
+      text-align: left;
+      border-bottom: 1px solid #e8edf5;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: #003366;
+      color: #ffffff;
+      font-weight: 600;
+      border-bottom: none;
+      letter-spacing: 0.5px;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f8fafd;
+    }
+
+    tbody tr:hover {
+      background-color: #eef3fb;
+    }
+
+    .highlight {
+      font-weight: 600;
+      color: #003366;
+    }
+
+    .criteria-card {
+      background-color: #ffffff;
+      padding: 20px 25px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+      border: 1px solid #d8e0ec;
+      border-left: 4px solid #003366;
+      box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+    }
+
+    .criteria-card h3 {
+      margin-top: 0;
+      border-bottom: none;
+      color: #003366;
+      font-size: 16px;
+    }
+
+    .criteria-card .points {
+      display: inline-block;
+      background-color: #003366;
+      color: #ffffff;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-left: 10px;
+      vertical-align: middle;
+    }
+
+    .criteria-card ul {
+      list-style-type: none;
+      padding-left: 0;
+      margin: 15px 0 0 0;
+    }
+
+    .criteria-card li {
+      padding: 8px 0 8px 25px;
+      position: relative;
+      font-size: 14.5px;
+      border-bottom: 1px solid #f4f6fa;
+    }
+
+    .criteria-card li:last-child {
+      border-bottom: none;
+    }
+
+    .criteria-card li::before {
+      content: "▸";
+      position: absolute;
+      left: 8px;
+      color: #004080;
+      font-weight: bold;
+    }
+
+    .criteria-card li strong {
+      color: #003366;
+    }
+
+    .info-box {
+      background-color: #f8fafd;
+      padding: 18px 22px;
+      border-radius: 4px;
+      margin-bottom: 25px;
+      border-left: 4px solid #004080;
+      font-size: 15px;
+    }
+
+    .info-box strong {
+      color: #003366;
+    }
+
+    .warning-box {
+      background-color: #fff8f0;
+      padding: 18px 22px;
+      border-radius: 4px;
+      margin-bottom: 25px;
+      border-left: 4px solid #c47a4a;
+      font-size: 15px;
+    }
+
+    .warning-box strong {
+      color: #8a4f22;
+    }
+
+    .sample-text {
+      background-color: #ffffff;
+      padding: 25px 30px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+      border: 1px solid #d8e0ec;
+      font-family: 'Georgia', serif;
+      font-size: 16px;
+      line-height: 2.0;
+      color: #2c2c2c;
+    }
+
+    .sample-text .phrase-count {
+      color: #c47a4a;
+      font-weight: bold;
+      font-size: 13px;
+      vertical-align: super;
+    }
+
+    .source-note {
+      font-size: 13px;
+      color: #6b7b8d;
+      font-style: italic;
+      margin-top: 10px;
+      padding: 8px 12px;
+      background-color: #f4f6fa;
+      border-radius: 3px;
+      border-left: 3px solid #8fa4c4;
+    }
+
+    .link-box {
+      background-color: #ffffff;
+      padding: 18px 22px;
+      border-radius: 4px;
+      margin: 25px 0;
+      border: 1px dashed #004080;
+      font-size: 15px;
+    }
+
+    .link-box a {
+      color: #004080;
+      text-decoration: none;
+      font-weight: 600;
+      word-break: break-all;
+    }
+
+    .link-box a:hover {
+      text-decoration: underline;
+      color: #003366;
+    }
+  </style>
+</head>
+<body>
+
+<h1>ЕГЭ Устная часть — Задание 4<br>«Развёрнутое монологическое высказывание с элементами рассуждения»</h1>
+
+<div class="info-box">
+  <strong>Краткое ТЗ:</strong> Оставить голосовое сообщение другу, объяснив выбор 2 фотографий для школьного проекта, сравнив их, назвав достоинства и недостатки двух видов/способов и выразив своё мнение. <br>
+  <strong>Время:</strong> 1,5 минуты на подготовку + до 3 минут непрерывного говорения.  <strong>Жёсткий лимит:</strong> строго <strong>12–15 фраз</strong>. Меньше или больше = 0 баллов по критерию К1, а значит и за всё задание.
+</div>
+
+<table>
+  <thead>
+  <tr>
+    <th>Параметр</th>
+    <th>Значение</th>
+  </tr>
+  </thead>
+  <tbody>
+  <tr>
+    <td>Номер задания в КИМ</td>
+    <td>Устная часть, Задание 4</td>
+  </tr>
+  <tr>
+    <td>Тип задания</td>
+    <td>Монологическое высказывание с визуальной опорой (2 фотографии) + план из 4 аспектов</td>
+  </tr>
+  <tr>
+    <td>Коммуникативная ситуация</td>
+    <td>Голосовое сообщение другу (неформальный стиль, но с чёткой структурой)</td>
+  </tr>
+  <tr>
+    <td>Объём</td>
+    <td>12–15 фраз</td>
+  </tr>
+  <tr>
+    <td>Условие</td>
+    <td>Непрерывность речи (talk continuously)</td>
+  </tr>
+  <tr>
+    <td style="font-weight: 700; color: #003366; font-size: 16px; border-top: 2px solid #003366;">Максимальный первичный балл</td>
+    <td style="font-weight: 700; color: #003366; font-size: 16px; border-top: 2px solid #003366;">10 баллов</td>
+  </tr>
+  </tbody>
+</table>
+
+<h2>Критерии оценивания (официальные, ФИПИ)</h2>
+
+<div class="criteria-card">
+  <h3>К1. Решение коммуникативной задачи (Содержание) <span class="points">макс. 4 балла</span></h3>
+  <ul>
+    <li><strong>4 балла:</strong> Все 4 аспекта раскрыты полно и точно. Объём: 12–15 фраз.</li>
+    <li><strong>3 балла:</strong> Все 4 аспекта раскрыты, но 1–2 раскрыты неполно/неточно, ИЛИ объём 11 или 16 фраз.</li>
+    <li><strong>2 балла:</strong> 3 аспекта раскрыты (1 не раскрыт), ИЛИ все 4 раскрыты, но с существенными неточностями.</li>
+    <li><strong>1 балл:</strong> 2 аспекта раскрыты.</li>
+    <li><strong>0 баллов:</strong> Раскрыт только 1 аспект или ни одного, ИЛИ объём менее 11 или более 16 фраз.</li>
+  </ul>
+</div>
+
+<div class="criteria-card">
+  <h3>К2. Организация высказывания <span class="points">макс. 3 балла</span></h3>
+  <ul>
+    <li><strong>3 балла:</strong> Высказывание логично, есть вступление с обращением к другу и заключение, средства логической связи использованы верно, нет логических ошибок.</li>
+    <li><strong>2 балла:</strong> Высказывание в основном логично, но есть 1–2 ошибки в средствах связи ИЛИ нет вступления/заключения.</li>
+    <li><strong>1 балл:</strong> 3–4 ошибки в организации, нарушена логика.</li>
+    <li><strong>0 баллов:</strong> 5 и более ошибок в организации.</li>
+  </ul>
+</div>
+
+<div class="criteria-card">
+  <h3>К3. Языковое оформление высказывания <span class="points">макс. 3 балла</span></h3>
+  <ul>
+    <li><strong>3 балла:</strong> Лексика и грамматика соответствуют задаче. Допущено не более <strong>2</strong> ошибок.</li>
+    <li><strong>2 балла:</strong> Допущено <strong>3–4</strong> ошибки.</li>
+    <li><strong>1 балл:</strong> Допущено <strong>5–6</strong> ошибок.</li>
+    <li><strong>0 баллов:</strong> Допущено <strong>7 и более</strong> ошибок.</li>
+  </ul>
+</div>
+
+<div class="warning-box">
+  <strong>⚠️ ПРАВИЛО НОКАУТА:</strong><br>
+  Если по критерию К1 (Решение коммуникативной задачи) выставлено <strong>0 баллов</strong>, то по ВСЕМ остальным критериям (К2, К3) тоже автоматически выставляется <strong>0 баллов</strong>. <br>
+  <em>Например: ученик сказал 17 фраз. К1 = 0. Итог за всё задание = 0, даже если грамматика и произношение были идеальными.</em>
+</div>
+
+<h2>Как правильно считать фразы (критически важно!)</h2>
+
+<div class="info-box">
+  В Задании 4 эксперт считает <strong>фразы</strong>, а не предложения. Фраза — это законченная коммуникативная единица, оформленная интонационно. На практике:
+  <ul style="margin-top: 10px; padding-left: 20px;">
+    <li>Одно простое предложение = одна фраза.</li>
+    <li>Сложное предложение с союзами <em>and, but, because, so</em> обычно считается как <strong>одна фраза</strong>, если оно произнесено на одном дыхании.</li>
+    <li>Вступление (<em>Hi Max, I've found some photos for our project</em>) = 1 фраза.</li>
+    <li>Заключение (<em>That's all for now. Call me back!</em>) = 1–2 фразы.</li>
+    <li>Обращение (<em>Hi Max</em>) отдельно фразой <strong>не считается</strong>, если сразу переходит в следующую мысль.</li>
+  </ul>
+  <strong>Золотое правило:</strong> целиться в <strong>13–14 фраз</strong> — это безопасная середина между 12 и 15.
+</div>
+
+<h2>Структура идеального ответа (4 аспекта + вступление/заключение)</h2>
+
+<div class="info-box">
+  <strong>Распределение фраз по блокам (рекомендация):</strong>
+  <ul style="margin-top: 10px; padding-left: 20px;">
+    <li><strong>Вступление</strong> (обращение + объявление темы): 1–2 фразы</li>
+    <li><strong>Аспект 1</strong> (описание фото + различия + связь с темой проекта): 3–4 фразы</li>
+    <li><strong>Аспект 2</strong> (достоинства двух видов/способов): 2–3 фразы</li>
+    <li><strong>Аспект 3</strong> (недостатки двух видов/способов): 2–3 фразы</li>
+    <li><strong>Аспект 4</strong> (личное мнение + почему): 2–3 фразы</li>
+    <li><strong>Заключение</strong> (прощание + просьба о обратной связи): 1–2 фразы</li>
+  </ul>
+  <strong>Итого:</strong> 13–15 фраз.
+</div>
+
+<h2>Готовые конструкции для монолога</h2>
+
+<div class="criteria-card">
+  <h3>Вступление (обязательно обращение к другу!)</h3>
+  <ul>
+    <li>Hi Max, I've found some photos for our school project "…", but unfortunately I can't send them now, so I'll describe them to you.</li>
+    <li>Hello! I'm calling to tell you about the photos I've chosen for our project "…".</li>
+    <li>Hi! I've got some great pictures for our project "…". Let me tell you about them.</li>
+  </ul>
+</div>
+
+<div class="criteria-card">
+  <h3>Аспект 1: Описание фотографий и различий</h3>
+  <ul>
+    <li>In the first photo, I can see… whereas in the second photo there is…</li>
+    <li>Both photos are relevant to our project because they show…</li>
+    <li>The main difference between the photos is that…</li>
+    <li>While the first picture shows…, the second one depicts…</li>
+    <li>I have chosen these photos because they perfectly illustrate the topic of…</li>
+  </ul>
+</div>
+
+<div class="criteria-card">
+  <h3>Аспект 2: Достоинства (1–2 для каждого вида)</h3>
+  <ul>
+    <li>Both ways/types have their advantages.</li>
+    <li>Speaking of the first one, the main advantage is that…</li>
+    <li>As for the second type, it allows people to…</li>
+    <li>One more benefit of … is that…</li>
+    <li>Another plus of this option is…</li>
+  </ul>
+</div>
+
+<div class="criteria-card">
+  <h3>Аспект 3: Недостатки (1–2 для каждого вида)</h3>
+  <ul>
+    <li>However, both types also have some disadvantages.</li>
+    <li>The main drawback of the first option is that…</li>
+    <li>As for the second one, it can be…</li>
+    <li>On the downside, …</li>
+    <li>Another minus of this way is…</li>
+  </ul>
+</div>
+
+<div class="criteria-card">
+  <h3>Аспект 4: Личное мнение (какой предпочитаешь и почему)</h3>
+  <ul>
+    <li>Personally, I would prefer… because…</li>
+    <li>As for me, I'd rather choose the first/second option since…</li>
+    <li>If I had to choose, I would go for… because…</li>
+    <li>To my mind, … is a better option for me because…</li>
+  </ul>
+</div>
+
+<div class="criteria-card">
+  <h3>Заключение (прощание + просьба о связи)</h3>
+  <ul>
+    <li>That's all for now. Call me back and tell me what you think!</li>
+    <li>Anyway, I've got to go now. Hope to hear from you soon!</li>
+    <li>So, let me know your opinion. Bye for now!</li>
+    <li>That's all I wanted to say. Give me a call when you're free!</li>
+  </ul>
+</div>
+
+<h2>Пример идеального монолога (14 фраз, тема "Shopping")</h2>
+
+<div class="sample-text">
+  <p><span class="phrase-count">[1]</span> Hi Max, I've found some photos for our school project "Shopping", but unfortunately I can't send them now, so I'll describe them to you.</p>
+
+  <p><span class="phrase-count">[2]</span> In the first photo, I can see a family of three in a supermarket with a trolley full of groceries. <span class="phrase-count">[3]</span> In the second photo, there is a young woman sitting at her computer and choosing things online. <span class="phrase-count">[4]</span> Both photos are relevant to our project because they show two different ways of shopping. <span class="phrase-count">[5]</span> The main difference is that in the first picture people buy things offline, while in the second one the woman shops online.</p>
+
+  <p><span class="phrase-count">[6]</span> Both ways of shopping have their advantages. <span class="phrase-count">[7]</span> The main benefit of shopping in a real shop is that you can examine the quality of goods before buying. <span class="phrase-count">[8]</span> As for online shopping, it saves a lot of time and allows you to compare prices easily.</p>
+
+  <p><span class="phrase-count">[9]</span> However, both types also have some disadvantages. <span class="phrase-count">[10]</span> The main drawback of shopping offline is that you often have to queue at the checkout. <span class="phrase-count">[11]</span> On the downside, online shopping involves the risk of getting low-quality goods or even being scammed.</p>
+
+  <p><span class="phrase-count">[12]</span> Personally, I would prefer shopping in a real shop because I like to see and touch things before I buy them.</p>
+
+  <p><span class="phrase-count">[13]</span> That's all for now. <span class="phrase-count">[14]</span> Call me back and tell me what you think!</p>
+</div>
+
+<div class="info-box">
+  <strong>Разбор примера:</strong><br>
+  • Всего фраз: <strong>14</strong> (идеально попадает в диапазон 12–15, безопасная середина).<br>
+  • <strong>Все 4 аспекта раскрыты:</strong> описание + различия (фразы 2–5), достоинства (6–8), недостатки (9–11), мнение (12).<br>
+  • <strong>Вступление с обращением</strong> к другу (фраза 1) и <strong>заключение с прощанием</strong> (фразы 13–14) — обязательны для К2.<br>
+  • <strong>Средства связи:</strong> <em>Both, The main difference, However, As for, On the downside, Personally</em>.<br>
+  • Нет избыточных рассуждений — каждая фраза работает на аспект.
+</div>
+
+<div class="warning-box">
+  <strong>⚠️ Типичные ловушки, на которых теряют баллы:</strong><br>
+  • <strong>Нет обращения к другу</strong> во вступлении → минус по К2.<br>
+  • <strong>Описаны только фото, но не названы различия</strong> → Аспект 1 считается нераскрытым.<br>
+  • <strong>Названы достоинства/недостатки только одного вида</strong>, а не двух → соответствующий аспект = 0.<br>
+  • <strong>Мнение выражено без "почему"</strong> → Аспект 4 нераскрыт полностью.<br>
+  • <strong>Сказано 16+ фраз</strong> → К1 = 0, всё задание = 0.
+</div>
+
+<div class="source-note">
+  Источник: Демонстрационный вариант ЕГЭ 2026, Устная часть, Задание 4; Методические рекомендации ФИПИ для предметных комиссий.
+</div>
+
+<div class="link-box">
+  📄 <strong>Официальный источник:</strong> Открытый банк заданий ФИПИ (Раздел "Говорение").<br><br>
+  🔗 <a href="https://ege.fipi.ru/" target="_blank">https://ege.fipi.ru/</a>
+</div>
+
+</body>
+</html>

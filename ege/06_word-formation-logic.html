@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЕГЭ Словообразование — Сет упражнений</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c2c2c;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f4f6fa;
+        }
+
+        h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: normal;
+            background-color: #ffffff;
+            border-radius: 4px;
+            border-bottom: 3px solid #003366;
+        }
+
+        h2 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 22px;
+            font-weight: normal;
+            border-left: 4px solid #003366;
+            padding-left: 15px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color: #f8fafd;
+            border-radius: 0 4px 4px 0;
+        }
+
+        h3 {
+            font-family: 'Segoe UI', sans-serif;
+            color: #003366;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #c8d1e0;
+        }
+
+        .info-box {
+            background-color: #f8fafd;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #004080;
+            font-size: 15px;
+        }
+
+        .info-box strong {
+            color: #003366;
+        }
+
+        .info-box ul, .info-box ol {
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+
+        .info-box li {
+            margin-bottom: 6px;
+        }
+
+        .criteria-card {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .criteria-card h3 {
+            margin-top: 0;
+            border-bottom: none;
+            color: #003366;
+            font-size: 16px;
+        }
+
+        .criteria-card .task-number {
+            display: inline-block;
+            background-color: #003366;
+            color: #ffffff;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        .criteria-card .meta {
+            font-size: 13px;
+            color: #6b7b8d;
+            font-style: italic;
+            margin-bottom: 12px;
+        }
+
+        .criteria-card ul, .criteria-card ol {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 10px 0 0 0;
+        }
+
+        .criteria-card li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+            font-size: 14.5px;
+            border-bottom: 1px solid #f4f6fa;
+        }
+
+        .criteria-card li:last-child {
+            border-bottom: none;
+        }
+
+        .criteria-card li::before {
+            content: "▸";
+            position: absolute;
+            left: 8px;
+            color: #004080;
+            font-weight: bold;
+        }
+
+        .criteria-card li strong {
+            color: #003366;
+        }
+
+        .task-instruction {
+            background-color: #fff8f0;
+            padding: 14px 18px;
+            border-radius: 4px;
+            margin-bottom: 18px;
+            border-left: 4px solid #c47a4a;
+            font-size: 14.5px;
+            color: #5a3a1a;
+        }
+
+        .task-instruction strong {
+            color: #8a4f22;
+        }
+
+        .word-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 15px 0;
+            font-family: 'Georgia', serif;
+            font-size: 15px;
+        }
+
+        .word-list div {
+            padding: 10px 14px;
+            background-color: #f8fafd;
+            border-radius: 3px;
+            border: 1px solid #e8edf5;
+        }
+
+        .word-list div strong {
+            color: #003366;
+            font-weight: 600;
+        }
+
+        .word-list div em {
+            color: #6b7b8d;
+            font-style: italic;
+            font-size: 13px;
+        }
+
+        .gap-text {
+            background-color: #ffffff;
+            padding: 22px 28px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            font-family: 'Georgia', serif;
+            font-size: 16px;
+            line-height: 2.0;
+            color: #2c2c2c;
+        }
+
+        .gap-text .gap {
+            display: inline-block;
+            min-width: 120px;
+            border-bottom: 2px solid #003366;
+            margin: 0 4px;
+            text-align: center;
+            font-weight: 600;
+            color: #003366;
+        }
+
+        .gap-text .root {
+            font-weight: 700;
+            color: #c47a4a;
+            text-transform: uppercase;
+            font-size: 14px;
+            vertical-align: super;
+            margin-left: 4px;
+        }
+
+        .duel-row {
+            display: flex;
+            align-items: baseline;
+            padding: 10px 0;
+            border-bottom: 1px solid #f4f6fa;
+            font-family: 'Georgia', serif;
+            font-size: 15px;
+        }
+
+        .duel-row:last-child {
+            border-bottom: none;
+        }
+
+        .duel-row .number {
+            font-weight: 700;
+            color: #003366;
+            width: 30px;
+            flex-shrink: 0;
+        }
+
+        .duel-row .root-word {
+            font-weight: 600;
+            color: #003366;
+            margin-right: 10px;
+        }
+
+        .duel-row .options {
+            color: #2c2c2c;
+        }
+
+        .duel-row .options span {
+            margin-right: 8px;
+            padding: 2px 8px;
+            background-color: #f8fafd;
+            border-radius: 3px;
+            border: 1px solid #e8edf5;
+        }
+
+        .source-note {
+            font-size: 13px;
+            color: #6b7b8d;
+            font-style: italic;
+            margin-top: 30px;
+            padding: 8px 12px;
+            background-color: #f4f6fa;
+            border-radius: 3px;
+            border-left: 3px solid #8fa4c4;
+        }
+
+        .algorithm-steps {
+            background-color: #ffffff;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 18px;
+            border: 1px solid #d8e0ec;
+            font-size: 14px;
+        }
+
+        .algorithm-steps ol {
+            padding-left: 20px;
+            margin: 10px 0 0 0;
+        }
+
+        .algorithm-steps li {
+            margin-bottom: 6px;
+            color: #2c2c2c;
+        }
+
+        .algorithm-steps li strong {
+            color: #003366;
+        }
+
+        .rule-block {
+            background-color: #ffffff;
+            padding: 22px 28px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border: 2px solid #003366;
+            box-shadow: 0 2px 6px rgba(0, 51, 102, 0.1);
+        }
+
+        .rule-block h3 {
+            margin-top: 0;
+            font-size: 16px;
+            border-bottom: 1px solid #c8d1e0;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        .rule-block .two-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .rule-block .column {
+            padding: 12px 16px;
+            border-radius: 4px;
+        }
+
+        .rule-block .column.think {
+            background-color: #f0f7f0;
+            border-left: 3px solid #2c6e52;
+        }
+
+        .rule-block .column.memorize {
+            background-color: #fdf6f0;
+            border-left: 3px solid #c47a4a;
+        }
+
+        .rule-block .column h4 {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .rule-block .column.think h4 {
+            color: #1a4535;
+        }
+
+        .rule-block .column.memorize h4 {
+            color: #8a4f22;
+        }
+
+        .rule-block .column ul {
+            margin: 0;
+            padding-left: 18px;
+            font-size: 14px;
+        }
+
+        .rule-block .column li {
+            margin-bottom: 5px;
+        }
+
+        .rule-block .column .question {
+            font-style: italic;
+            color: #6b7b8d;
+            font-size: 13px;
+            margin-left: 5px;
+        }
+
+        .columns-table {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 15px 0;
+        }
+
+        .columns-table .column {
+            padding: 15px 18px;
+            border-radius: 4px;
+            min-height: 200px;
+        }
+
+        .columns-table .column.think {
+            background-color: #f0f7f0;
+            border: 1px solid #c8dcd2;
+            border-top: 3px solid #2c6e52;
+        }
+
+        .columns-table .column.memorize {
+            background-color: #fdf6f0;
+            border: 1px solid #e8d5c0;
+            border-top: 3px solid #c47a4a;
+        }
+
+        .columns-table .column h4 {
+            margin: 0 0 12px 0;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .columns-table .column.think h4 {
+            color: #1a4535;
+        }
+
+        .columns-table .column.memorize h4 {
+            color: #8a4f22;
+        }
+
+        .columns-table .column ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .columns-table .column li {
+            padding: 6px 0;
+            border-bottom: 1px dashed rgba(0,0,0,0.1);
+            font-family: 'Georgia', serif;
+            font-size: 14px;
+        }
+
+        .columns-table .column li:last-child {
+            border-bottom: none;
+        }
+
+        .columns-table .column li strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<h1>ЕГЭ Словообразование<br>Сет упражнений (4 задания)</h1>
+
+<div class="info-box">
+    <strong>Логика сета:</strong> упражнения выстроены от понимания механики к автоматизации в формате ЕГЭ.
+    <ul>
+        <li><strong>Упражнение 1</strong> — разделение суффиксов на «думаемые» и «запоминаемые» (5 мин)</li>
+        <li><strong>Упражнение 2</strong> — проговаривание 4-шагового алгоритма (10 мин)</li>
+        <li><strong>Упражнение 3</strong> — выбор между конкурирующими суффиксами (10 мин)</li>
+        <li><strong>Упражнение 4</strong> — мини-тексты в формате ЕГЭ (15 мин)</li>
+    </ul>
+    <strong>Общее время:</strong> ~40 минут. Рекомендуется разбить на 3 урока.
+</div>
+
+<!-- ПРАВИЛО -->
+<h2>Правило: какие суффиксы выводятся по смыслу</h2>
+
+<div class="rule-block">
+    <h3>Две категории суффиксов</h3>
+    <p>Не все суффиксы одинаковы. Одни можно вывести по смыслу — и тогда не нужно их зубрить. Другие означают примерно одно и то же («связано с / имеющий качество»), и различаются только исторически — их приходится запоминать.</p>
+
+    <div class="two-columns">
+        <div class="column think">
+            <h4>✓ Вывожу по смыслу</h4>
+            <ul>
+                <li><strong>-able / -ible</strong> <span class="question">«можно ли это?»</span><br><em>enjoy → enjoyable</em></li>
+                <li><strong>-ful</strong> <span class="question">«полный чего?»</span><br><em>care → careful</em></li>
+                <li><strong>-less</strong> <span class="question">«без чего?»</span><br><em>pain → painless</em></li>
+                <li><strong>-ing</strong> <span class="question">«вызывает чувство?»</span><br><em>bore → boring</em></li>
+                <li><strong>-ed</strong> <span class="question">«испытывает чувство?»</span><br><em>interest → interested</em></li>
+            </ul>
+        </div>
+        <div class="column memorize">
+            <h4>✗ Запоминаю</h4>
+            <ul>
+                <li><strong>-ive</strong><br><em>attractive, creative, active</em></li>
+                <li><strong>-ic</strong><br><em>heroic, dramatic, energetic</em></li>
+                <li><strong>-al</strong><br><em>natural, personal, traditional</em></li>
+                <li><strong>-ous</strong><br><em>dangerous, famous, various</em></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<div class="algorithm-steps">
+    <h3>Алгоритм из 4 шагов</h3>
+    <p>Когда не знаешь слово, иди по шагам:</p>
+    <ol>
+        <li><strong>Какая часть речи нужна?</strong> — смотри на соседей в предложении (перед сущ. → прил., после глагола → наречие и т.д.)</li>
+        <li><strong>Плюс или минус?</strong> — если смысл отрицательный, добавляй префикс (<em>un-, in-, dis-, mis-</em>)</li>
+        <li><strong>Человек или предмет?</strong> — только для чувств: <em>-ed</em> = человек, <em>-ing</em> = предмет/ситуация</li>
+        <li><strong>Коллокация?</strong> — если осталось 2 варианта, выбирай тот, что звучит как устойчивое сочетание</li>
+    </ol>
+</div>
+
+<!-- УПРАЖНЕНИЕ 1 -->
+<h2>Упражнение 1. Сортировка</h2>
+
+<div class="task-instruction">
+    <strong>Задание:</strong> Распредели 20 слов по двум колонкам. В первую — те, где суффикс можно вывести по смыслу (метод корня). Во вторую — те, где суффикс нужно просто запомнить.
+</div>
+
+<div class="word-list">
+    <div><strong>1.</strong> comfortable <em>(comfort)</em></div>
+    <div><strong>2.</strong> creative <em>(create)</em></div>
+    <div><strong>3.</strong> dangerous <em>(danger)</em></div>
+    <div><strong>4.</strong> helpful <em>(help)</em></div>
+    <div><strong>5.</strong> attractive <em>(attract)</em></div>
+    <div><strong>6.</strong> useless <em>(use)</em></div>
+    <div><strong>7.</strong> traditional <em>(tradition)</em></div>
+    <div><strong>8.</strong> boring <em>(bore)</em></div>
+    <div><strong>9.</strong> scientific <em>(science)</em></div>
+    <div><strong>10.</strong> possible <em>(possibility)</em></div>
+    <div><strong>11.</strong> energetic <em>(energy)</em></div>
+    <div><strong>12.</strong> successful <em>(success)</em></div>
+    <div><strong>13.</strong> natural <em>(nature)</em></div>
+    <div><strong>14.</strong> interested <em>(interest)</em></div>
+    <div><strong>15.</strong> famous <em>(fame)</em></div>
+    <div><strong>16.</strong> supportive <em>(support)</em></div>
+    <div><strong>17.</strong> hopeless <em>(hope)</em></div>
+    <div><strong>18.</strong> dramatic <em>(drama)</em></div>
+    <div><strong>19.</strong> readable <em>(read)</em></div>
+    <div><strong>20.</strong> various <em>(vary)</em></div>
+</div>
+
+<div class="columns-table">
+    <div class="column think">
+        <h4>✓ Вывожу по смыслу</h4>
+        <ul>
+            <li>1. </li>
+            <li>2. </li>
+            <li>3. </li>
+            <li>4. </li>
+            <li>5. </li>
+            <li>6. </li>
+            <li>7. </li>
+            <li>8. </li>
+            <li>9. </li>
+            <li>10. </li>
+        </ul>
+    </div>
+    <div class="column memorize">
+        <h4>✗ Запоминаю</h4>
+        <ul>
+            <li>1. </li>
+            <li>2. </li>
+            <li>3. </li>
+            <li>4. </li>
+            <li>5. </li>
+            <li>6. </li>
+            <li>7. </li>
+            <li>8. </li>
+            <li>9. </li>
+            <li>10. </li>
+        </ul>
+    </div>
+</div>
+
+<!-- УПРАЖНЕНИЕ 2 -->
+<h2>Упражнение 2. Алгоритм вслух</h2>
+
+<div class="task-instruction">
+    <strong>Задание:</strong> Перед тем как вставить слово в пропуск, проговори (или запиши) все 4 шага алгоритма. Только потом пиши ответ.
+</div>
+
+<div class="gap-text">
+    <p><strong>1.</strong> The documentary about climate change was very <span class="gap"></span><span class="root">(DEPRESS).</span> I felt <span class="gap"></span><span class="root">(DEPRESS)</span> after watching it.</p>
+
+    <p><strong>2.</strong> Learning a new language is a <span class="gap"></span><span class="root">(CHALLENGE)</span> task, but it is also highly <span class="gap"></span><span class="root">(REWARD).</span></p>
+
+    <p><strong>3.</strong> His answer was completely <span class="gap"></span><span class="root">(ACCEPT)</span> — the teacher asked him to rewrite it.</p>
+
+    <p><strong>4.</strong> The instructions were <span class="gap"></span><span class="root">(UNDERSTAND),</span> so nobody could finish the work on time.</p>
+
+    <p><strong>5.</strong> She is a very <span class="gap"></span><span class="root">(CREATE)</span> person — she always comes up with <span class="gap"></span><span class="root">(SOLVE)</span> ideas.</p>
+
+    <p><strong>6.</strong> The hotel room was <span class="gap"></span><span class="root">(COMFORT)</span> and the service was <span class="gap"></span><span class="root">(FRIEND).</span></p>
+
+    <p><strong>7.</strong> It is <span class="gap"></span><span class="root">(POSSIBLE)</span> to finish the project in one day — we need at least a week.</p>
+
+    <p><strong>8.</strong> The view from the mountain was <span class="gap"></span><span class="root">(BREATHE).</span> We were absolutely <span class="gap"></span><span class="root">(AMAZE).</span></p>
+</div>
+
+<!-- УПРАЖНЕНИЕ 3 -->
+<h2>Упражнение 3. Дуэль суффиксов</h2>
+
+<div class="task-instruction">
+    <strong>Задание:</strong> Для каждого корня даны 2–3 варианта суффикса. Выбери правильный. Если можешь объяснить выбор по смыслу — объясни. Если нет — пометь звёздочкой (*) как «только память».
+</div>
+
+<div class="criteria-card">
+    <div class="duel-row">
+        <span class="number">1.</span>
+        <span class="root-word">ATTRACT →</span>
+        <span class="options"><span>attract<strong>ive</strong></span> <span>attract<strong>able</strong></span> <span>attract<strong>al</strong></span></span>
+    </div>
+    <div class="duel-row">
+        <span class="number">2.</span>
+        <span class="root-word">COMFORT →</span>
+        <span class="options"><span>comfort<strong>able</strong></span> <span>comfort<strong>ive</strong></span> <span>comfort<strong>ous</strong></span></span>
+    </div>
+    <div class="duel-row">
+        <span class="number">3.</span>
+        <span class="root-word">SCIENCE →</span>
+        <span class="options"><span>scienc<strong>ic</strong></span> <span>scient<strong>ific</strong></span> <span>scienc<strong>al</strong></span></span>
+    </div>
+    <div class="duel-row">
+        <span class="number">4.</span>
+        <span class="root-word">DANGER →</span>
+        <span class="options"><span>danger<strong>ful</strong></span> <span>danger<strong>ous</strong></span> <span>danger<strong>ive</strong></span></span>
+    </div>
+    <div class="duel-row">
+        <span class="number">5.</span>
+        <span class="root-word">CREATE →</span>
+        <span class="options"><span>creat<strong>ive</strong></span> <span>creat<strong>able</strong></span> <span>creat<strong>al</strong></span></span>
+    </div>
+    <div class="duel-row">
+        <span class="number">6.</span>
+        <span class="root-word">NATURE →</span>
+        <span class="options"><span>natur<strong>al</strong></span> <span>natur<strong>ous</strong></span> <span>natur<strong>ive</strong></span></span>
+    </div>
+    <div class="duel-row">
+        <span class="number">7.</span>
+        <span class="root-word">ENJOY →</span>
+        <span class="options"><span>enjoy<strong>able</strong></span> <span>enjoy<strong>ive</strong></span> <span>enjoy<strong>ful</strong></span></span>
+    </div>
+    <div class="duel-row">
+        <span class="number">8.</span>
+        <span class="root-word">ENERGY →</span>
+        <span class="options"><span>energ<strong>ic</strong></span> <span>energ<strong>ous</strong></span> <span>energ<strong>al</strong></span></span>
+    </div>
+    <div class="duel-row">
+        <span class="number">9.</span>
+        <span class="root-word">SUPPORT →</span>
+        <span class="options"><span>support<strong>ive</strong></span> <span>support<strong>able</strong></span> <span>support<strong>ful</strong></span></span>
+    </div>
+    <div class="duel-row">
+        <span class="number">10.</span>
+        <span class="root-word">FAME →</span>
+        <span class="options"><span>fam<strong>ous</strong></span> <span>fam<strong>ful</strong></span> <span>fam<strong>al</strong></span></span>
+    </div>
+</div>
+
+<!-- УПРАЖНЕНИЕ 4 -->
+<h2>Упражнение 4. Мини-тексты в формате ЕГЭ</h2>
+
+<div class="task-instruction">
+    <strong>Задание:</strong> Преобразуй слова, написанные заглавными буквами в конце строк, так, чтобы они грамматически и лексически соответствовали содержанию текста. Без подсказок и алгоритма — как на экзамене.
+</div>
+
+<h3>Текст 1. The Modern Workplace <em>(8 пропусков)</em></h3>
+
+<div class="gap-text">
+    <p>Nowadays the world of work is changing <span class="gap"></span><span class="root">(RAPID).</span> More and more companies allow their employees to work <span class="gap"></span><span class="root">(FLEX).</span> This means that people can choose their own hours and work from home.</p>
+
+    <p>There are many <span class="gap"></span><span class="root">(ADVANTAGE)</span> to this approach. For example, employees feel more <span class="gap"></span><span class="root">(RESPONSE)</span> for their tasks and can balance work and family life <span class="gap"></span><span class="root">(EFFECT).</span> However, remote work also has some <span class="gap"></span><span class="root">(DRAWBACK).</span> Some people find it difficult to stay <span class="gap"></span><span class="root">(MOTIVATE)</span> without direct supervision. Others miss <span class="gap"></span><span class="root">(SOCIETY)</span> interaction with colleagues.</p>
+</div>
+
+<h3>Текст 2. Learning Through Travel <em>(7 пропусков)</em></h3>
+
+<div class="gap-text">
+    <p>Traveling is one of the most <span class="gap"></span><span class="root">(EDUCATE)</span> experiences a person can have. When we visit a new country, we are <span class="gap"></span><span class="root">(FORCE)</span> to step out of our comfort zone.</p>
+
+    <p>We learn to communicate with people who speak a <span class="gap"></span><span class="root">(DIFFER)</span> language, we try <span class="gap"></span><span class="root">(USUAL)</span> food, and we discover <span class="gap"></span><span class="root">(TRADITION)</span> that we have never heard of before. Many travelers say that such experiences are more <span class="gap"></span><span class="root">(VALUE)</span> than any textbook. They make us more <span class="gap"></span><span class="root">(TOLERATE)</span> and open-minded.</p>
+</div>
+
+<div class="source-note">
+    Материалы составлены на основе открытого банка заданий ФИПИ (ЕГЭ по английскому языку, раздел «Грамматика и лексика»). Все тексты и лексика соответствуют уровню B1–B2.
+</div>
+
+</body>
+</html>

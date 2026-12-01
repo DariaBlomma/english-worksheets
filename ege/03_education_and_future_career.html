@@ -19,12 +19,11 @@
             font-family: Georgia, 'Times New Roman', serif;
             color: #003366;
             border-bottom: 2px solid #003366;
-            padding-bottom: 10px;
+            padding: 15px 20px;
             margin-bottom: 30px;
             font-size: 28px;
             font-weight: normal;
             background-color: #ffffff;
-            padding: 15px 20px;
             border-radius: 4px;
             border-bottom: 3px solid #003366;
         }
@@ -108,6 +107,20 @@
             color: #444;
         }
 
+        .level {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-left: 5px;
+            vertical-align: middle;
+        }
+
+        .level.a2 { background-color: #e8f5e9; color: #2c6e52; }
+        .level.b1 { background-color: #e3f2fd; color: #003366; }
+        .level.b2 { background-color: #fff3e0; color: #8a4f22; }
+
         ul {
             list-style-type: none;
             padding-left: 0;
@@ -154,11 +167,41 @@
             border-radius: 3px;
             border-left: 3px solid #8fa4c4;
         }
+
+        .strategy-box {
+            background-color: #fff8f0;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #c47a4a;
+            font-size: 14.5px;
+        }
+
+        .strategy-box strong {
+            color: #8a4f22;
+        }
+
+        .strategy-box ul {
+            margin-top: 10px;
+            padding-left: 20px;
+            list-style-type: disc;
+        }
+
+        .strategy-box li {
+            background: none;
+            padding: 4px 0;
+            border-bottom: none;
+            font-size: 14px;
+        }
     </style>
 </head>
 <body>
 
 <h1>Education, School, Future Career</h1>
+
+<div class="strategy-box">
+    <strong>Стратегия блока:</strong> сначала простые коллокации (A2–B1), которые реально используются в устной речи. Сложные B2-выражения — только как опция для разнообразия. Эксперт ценит точность, а не редкость слов.
+</div>
 
 <h2>Vocabulary</h2>
 
@@ -166,85 +209,153 @@
 <table>
     <thead>
     <tr>
-        <th width="25%">Word / Phrase</th>
-        <th width="25%">Transcription</th>
-        <th width="20%">Translation</th>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
         <th width="30%">Example</th>
     </tr>
     </thead>
     <tbody>
     <tr>
-        <td class="target-word">Higher education</td>
+        <td class="target-word">To pass / fail an exam <span class="level a2">A2</span></td>
+        <td class="transcription">/pɑːs/ /feɪl/</td>
+        <td>сдать / провалить экзамен</td>
+        <td class="example">I studied hard and managed <span class="target-word">to pass all my exams</span>.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To do homework <span class="level a2">A2</span></td>
+        <td class="transcription">/duː ˈhəʊmwɜːk/</td>
+        <td>делать домашнее задание</td>
+        <td class="example">I usually <span class="target-word">do my homework</span> right after school.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Higher education <span class="level b1">B1</span></td>
         <td class="transcription">/ˌhaɪər ˌedʒuˈkeɪʃn/</td>
         <td>высшее образование</td>
         <td class="example">Many teenagers believe that <span class="target-word">higher education</span> is essential for a successful future.</td>
     </tr>
     <tr>
-        <td class="target-word">Core subjects</td>
+        <td class="target-word">Core subjects <span class="level b1">B1</span></td>
         <td class="transcription">/kɔːr ˈsʌbdʒekts/</td>
         <td>основные предметы</td>
         <td class="example">Maths and English are considered <span class="target-word">core subjects</span> in most schools.</td>
     </tr>
     <tr>
-        <td class="target-word">Extracurricular activities</td>
+        <td class="target-word">Extracurricular activities <span class="level b2">B2</span></td>
         <td class="transcription">/ˌekstrəkəˈrɪkjələ(r) ækˈtɪvətiz/</td>
         <td>внеклассные занятия</td>
         <td class="example">Taking part in <span class="target-word">extracurricular activities</span> helps students develop new skills.</td>
     </tr>
     <tr>
-        <td class="target-word">To acquire knowledge / skills</td>
-        <td class="transcription">/əˈkwaɪər ˈnɒlɪdʒ/</td>
-        <td>приобретать знания / навыки</td>
-        <td class="example">School is not just about memorizing facts; it is about <span class="target-word">acquiring practical skills</span>.</td>
-    </tr>
-    <tr>
-        <td class="target-word">To cope with academic pressure</td>
+        <td class="target-word">To cope with academic pressure <span class="level b2">B2</span></td>
         <td class="transcription">/kəʊp wɪð ˌækəˈdemɪk ˈpreʃə(r)/</td>
-        <td>справляться с академической нагрузкой</td>
-        <td class="example">It is important for teenagers to know how <span class="target-word">to cope with academic pressure</span>.</td>
+        <td>справляться с нагрузкой</td>
+        <td class="example">It is important to know how <span class="target-word">to cope with academic pressure</span> before exams.</td>
     </tr>
     </tbody>
 </table>
 
-<h3>Future Career</h3>
+<h3>Future Career — Simple Collocations <span class="level a2">A2–B1</span></h3>
+
+<div class="note">Эти слова Фатима должна использовать в 80% ответов. Они простые, естественные и не требуют сложных конструкций.</div>
+
 <table>
     <thead>
     <tr>
-        <th width="25%">Word / Phrase</th>
-        <th width="25%">Transcription</th>
-        <th width="20%">Translation</th>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
         <th width="30%">Example</th>
     </tr>
     </thead>
     <tbody>
     <tr>
-        <td class="target-word">Career prospects</td>
+        <td class="target-word">To work as a... <span class="level a2">A2</span></td>
+        <td class="transcription">/wɜːk əz ə/</td>
+        <td>работать в качестве...</td>
+        <td class="example">I would like <span class="target-word">to work as a</span> designer because I enjoy drawing.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To be good at... <span class="level a2">A2</span></td>
+        <td class="transcription">/bi ɡʊd æt/</td>
+        <td>быть хорошим в...</td>
+        <td class="example">I <span class="target-word">am good at</span> languages, so I think I will become a translator.</td>
+    </tr>
+    <tr>
+        <td class="target-word">A full-time / part-time job <span class="level a2">A2</span></td>
+        <td class="transcription">/fʊl taɪm/ /pɑːt taɪm/</td>
+        <td>полная / частичная занятость</td>
+        <td class="example">Some students have <span class="target-word">a part-time job</span> to earn extra money.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To earn money <span class="level a2">A2</span></td>
+        <td class="transcription">/ɜːn ˈmʌni/</td>
+        <td>зарабатывать деньги</td>
+        <td class="example">I want <span class="target-word">to earn money</span> myself and not depend on my parents.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Work experience <span class="level b1">B1</span></td>
+        <td class="transcription">/wɜːk ɪkˈspɪəriəns/</td>
+        <td>опыт работы</td>
+        <td class="example">Many employers ask for <span class="target-word">work experience</span>, which is hard for school leavers to get.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To apply for a job <span class="level b1">B1</span></td>
+        <td class="transcription">/əˈplaɪ fɔː(r) ə dʒɒb/</td>
+        <td>подавать заявку на работу</td>
+        <td class="example">After graduation, I will <span class="target-word">apply for a job</span> in a local company.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Dream job <span class="level b1">B1</span></td>
+        <td class="transcription">/driːm dʒɒb/</td>
+        <td>работа мечты</td>
+        <td class="example">For me, <span class="target-word">my dream job</span> is to work with children.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To make a living <span class="level b1">B1</span></td>
+        <td class="transcription">/meɪk ə ˈlɪvɪŋ/</td>
+        <td>зарабатывать на жизнь</td>
+        <td class="example">It is difficult <span class="target-word">to make a living</span> as a freelance artist.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h3>Future Career — Advanced Options <span class="level b2">B2</span></h3>
+
+<div class="note">Использовать только если слово произносится уверенно и в правильном контексте. 1–2 таких фразы на ответ — достаточно.</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">Career prospects <span class="level b2">B2</span></td>
         <td class="transcription">/kəˈrɪə(r) ˈprɒspekts/</td>
         <td>карьерные перспективы</td>
-        <td class="example">IT specialists usually have excellent <span class="target-word">career prospects</span> in the modern world.</td>
+        <td class="example">IT specialists usually have excellent <span class="target-word">career prospects</span>.</td>
     </tr>
     <tr>
-        <td class="target-word">To pursue a career in...</td>
-        <td class="transcription">/pəˈsjuː ə kəˈrɪə(r) ɪn/</td>
-        <td>строить карьеру в...</td>
-        <td class="example">After school, I would like <span class="target-word">to pursue a career in</span> medicine.</td>
-    </tr>
-    <tr>
-        <td class="target-word">A well-paid job</td>
+        <td class="target-word">A well-paid job <span class="level b1">B1</span></td>
         <td class="transcription">/ə wel peɪd dʒɒb/</td>
         <td>высокооплачиваемая работа</td>
-        <td class="example">Many people choose their profession based on the desire to get <span class="target-word">a well-paid job</span>.</td>
+        <td class="example">Many people choose a profession to get <span class="target-word">a well-paid job</span>.</td>
     </tr>
     <tr>
-        <td class="target-word">To be in high demand</td>
+        <td class="target-word">To be in high demand <span class="level b2">B2</span></td>
         <td class="transcription">/bi ɪn haɪ dɪˈmɑːnd/</td>
-        <td>быть очень востребованным</td>
-        <td class="example">Currently, engineers and programmers <span class="target-word">are in high demand</span> all over the world.</td>
+        <td>быть востребованным</td>
+        <td class="example">Engineers <span class="target-word">are in high demand</span> all over the world.</td>
     </tr>
     <tr>
-        <td class="target-word">Job satisfaction</td>
+        <td class="target-word">Job satisfaction <span class="level b1">B1</span></td>
         <td class="transcription">/dʒɒb ˌsætɪsˈfækʃn/</td>
-        <td>удовлетворенность работой</td>
+        <td>удовлетворённость работой</td>
         <td class="example">For me, <span class="target-word">job satisfaction</span> is more important than a high salary.</td>
     </tr>
     </tbody>
@@ -254,42 +365,42 @@
 <table>
     <thead>
     <tr>
-        <th width="25%">Word / Phrase</th>
-        <th width="25%">Transcription</th>
-        <th width="20%">Translation</th>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
         <th width="30%">Example</th>
     </tr>
     </thead>
     <tbody>
     <tr>
-        <td class="target-word">To make a conscious choice</td>
-        <td class="transcription">/meɪk ə ˈkɒnʃəs tʃɔɪs/</td>
-        <td>сделать осознанный выбор</td>
-        <td class="example">Choosing a university is a serious step, so teenagers should <span class="target-word">make a conscious choice</span>.</td>
+        <td class="target-word">To choose carefully <span class="level a2">A2</span></td>
+        <td class="transcription">/tʃuːz ˈkeəfəli/</td>
+        <td>выбирать тщательно</td>
+        <td class="example">You should <span class="target-word">choose carefully</span> which university to enter.</td>
     </tr>
     <tr>
-        <td class="target-word">To develop soft skills</td>
+        <td class="target-word">A first step <span class="level a2">A2</span></td>
+        <td class="transcription">/ə fɜːst step/</td>
+        <td>первый шаг</td>
+        <td class="example">Learning English is <span class="target-word">a first step</span> towards my dream career.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To develop soft skills <span class="level b1">B1</span></td>
         <td class="transcription">/dɪˈveləp sɒft skɪlz/</td>
         <td>развивать гибкие навыки</td>
-        <td class="example">Group projects at school help students <span class="target-word">to develop soft skills</span> like teamwork.</td>
+        <td class="example">Group projects help students <span class="target-word">develop soft skills</span> like teamwork.</td>
     </tr>
     <tr>
-        <td class="target-word">Lifelong learning</td>
+        <td class="target-word">Lifelong learning <span class="level b2">B2</span></td>
         <td class="transcription">/ˈlaɪflɒŋ ˈlɜːnɪŋ/</td>
         <td>непрерывное обучение</td>
-        <td class="example">In today’s fast-changing world, <span class="target-word">lifelong learning</span> is the key to staying competitive.</td>
+        <td class="example">In a fast-changing world, <span class="target-word">lifelong learning</span> is the key to staying competitive.</td>
     </tr>
     <tr>
-        <td class="target-word">A stepping stone</td>
-        <td class="transcription">/ə ˈstepɪŋ stəʊn/</td>
-        <td>ступенька, трамплин</td>
-        <td class="example">For many young people, a gap year is <span class="target-word">a stepping stone</span> to understanding their goals.</td>
-    </tr>
-    <tr>
-        <td class="target-word">To meet the requirements</td>
+        <td class="target-word">To meet the requirements <span class="level b1">B1</span></td>
         <td class="transcription">/miːt ðə rɪˈkwaɪəmənts/</td>
         <td>соответствовать требованиям</td>
-        <td class="example">To get this job, candidates must <span class="target-word">meet the requirements</span>, such as having a degree.</td>
+        <td class="example">Candidates must <span class="target-word">meet the requirements</span>, such as having a degree.</td>
     </tr>
     </tbody>
 </table>
@@ -298,16 +409,16 @@
 
 <div class="question-block">
     <h3>Speaking Task 3 (Interview)</h3>
-    <p class="note">Objective: Give full answers (2–3 sentences) to each question.</p>
+    <p class="note">Objective: Give full answers (2–3 sentences) to each question. Use simple collocations first, advanced words only if confident.</p>
     <ul>
-        <li><strong>1.</strong> What is your favourite school subject, and why do you like it?</li>
-        <li><strong>2.</strong> What extracurricular activities are popular in your school?</li>
-        <li><strong>3.</strong> How do you usually prepare for school exams?</li>
-        <li><strong>4.</strong> How do you cope with academic pressure before an important test?</li>
-        <li><strong>5.</strong> What profession would you like to pursue a career in, and why?</li>
-        <li><strong>6.</strong> Do you think it is necessary to get higher education to be successful nowadays?</li>
-        <li><strong>7.</strong> What skills do you think are in high demand in the modern job market?</li>
-        <li><strong>8.</strong> Is job satisfaction or a high salary more important to you? Explain your choice.</li>
+        <li><strong>1.</strong> What is your favourite school subject, and why do you like it? <em>(to be good at, core subjects)</em></li>
+        <li><strong>2.</strong> What extracurricular activities are popular in your school? <em>(extracurricular activities)</em></li>
+        <li><strong>3.</strong> How do you usually prepare for school exams? <em>(to pass an exam, to do homework)</em></li>
+        <li><strong>4.</strong> How do you cope with academic pressure before an important test? <em>(to cope with academic pressure)</em></li>
+        <li><strong>5.</strong> What profession would you like to work as in the future, and why? <em>(to work as a, dream job)</em></li>
+        <li><strong>6.</strong> Do you think it is necessary to get higher education to be successful nowadays? <em>(higher education, career prospects)</em></li>
+        <li><strong>7.</strong> What skills do you think are in high demand in the modern job market? <em>(to be in high demand, soft skills)</em></li>
+        <li><strong>8.</strong> Is job satisfaction or a high salary more important to you? <em>(job satisfaction, well-paid job)</em></li>
     </ul>
 </div>
 
@@ -316,10 +427,10 @@
     <p class="note">Objective: Describe, compare, evaluate advantages/disadvantages, and express opinion.</p>
     <ul>
         <li><strong>Topic A: Ways of studying (Classroom vs. Online)</strong><br>
-            Focus: developing soft skills, academic pressure, acquiring practical skills, stepping stone to future goals.
+            Focus: to pass an exam, to develop soft skills, academic pressure, a first step towards goals.
         </li>
         <li><strong>Topic B: Choosing a future profession (Manual labour vs. Office work)</strong><br>
-            Focus: job satisfaction, career prospects, well-paid job, being in high demand, lifelong learning.
+            Focus: to work as, to earn money, work experience, dream job, job satisfaction.
         </li>
     </ul>
 </div>
@@ -331,9 +442,9 @@
         <li><strong>Prompt: School life</strong><br>
             ...What extracurricular activities do you enjoy the most? How many lessons do you usually have a day? What is your favourite core subject?</li>
         <li><strong>Prompt: Future plans</strong><br>
-            ...Are you going to enter a university to get higher education? What profession are you planning to pursue a career in? Why did you choose this sphere?</li>
+            ...Are you going to enter a university to get higher education? What profession are you planning to work as? Why did you choose this sphere?</li>
         <li><strong>Prompt: Part-time jobs</strong><br>
-            ...Have you ever had a part-time job? Do you think it is easy for teenagers to find a well-paid job? What skills can teenagers acquire from working?</li>
+            ...Have you ever had a part-time job? Do you think it is easy for teenagers to earn money? What work experience can teenagers get?</li>
     </ul>
 </div>
 
