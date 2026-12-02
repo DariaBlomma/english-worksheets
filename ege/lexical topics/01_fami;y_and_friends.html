@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family and Friends</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c2c2c;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f4f6fa;
+        }
+
+        h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: normal;
+            background-color: #ffffff;
+            border-radius: 4px;
+            border-bottom: 3px solid #003366;
+        }
+
+        h2 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 22px;
+            font-weight: normal;
+            border-left: 4px solid #003366;
+            padding-left: 15px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color: #e8edf5;
+            border-radius: 0 4px 4px 0;
+        }
+
+        h3 {
+            font-family: 'Segoe UI', sans-serif;
+            color: #003366;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #c8d1e0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 15px;
+            background-color: #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.08);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e8edf5;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #003366;
+            color: #ffffff;
+            font-weight: 600;
+            border-bottom: none;
+            letter-spacing: 0.5px;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafd;
+        }
+
+        tbody tr:hover {
+            background-color: #eef3fb;
+        }
+
+        .target-word {
+            font-weight: 600;
+            color: #003366;
+        }
+
+        .transcription {
+            font-family: 'Lucida Sans Unicode', 'Arial Unicode MS', sans-serif;
+            color: #6b7b8d;
+            font-style: italic;
+            font-size: 14px;
+        }
+
+        .example {
+            font-style: italic;
+            color: #444;
+        }
+
+        .level {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-left: 5px;
+            vertical-align: middle;
+        }
+
+        .level.a2 { background-color: #e8f5e9; color: #2c6e52; }
+        .level.b1 { background-color: #e3f2fd; color: #003366; }
+        .level.b2 { background-color: #fff3e0; color: #8a4f22; }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        }
+
+        li {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e8edf5;
+            font-size: 15px;
+            background-color: #ffffff;
+        }
+
+        li:last-child {
+            border-bottom: none;
+        }
+
+        li strong {
+            color: #003366;
+        }
+
+        .question-block {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .question-block h3 {
+            margin-top: 0;
+            border-bottom: none;
+        }
+
+        .note {
+            font-size: 13px;
+            color: #6b7b8d;
+            font-style: italic;
+            margin-bottom: 15px;
+            padding: 8px 12px;
+            background-color: #f4f6fa;
+            border-radius: 3px;
+            border-left: 3px solid #8fa4c4;
+        }
+
+        .strategy-box {
+            background-color: #fff8f0;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #c47a4a;
+            font-size: 14.5px;
+        }
+
+        .strategy-box strong {
+            color: #8a4f22;
+        }
+
+        .strategy-box ul {
+            margin-top: 10px;
+            padding-left: 20px;
+            list-style-type: disc;
+        }
+
+        .strategy-box li {
+            background: none;
+            padding: 4px 0;
+            border-bottom: none;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Family and Friends</h1>
+
+<div class="strategy-box">
+    <strong>Стратегия блока:</strong> базовые коллокации A2–B1 для описания отношений с семьёй и друзьями. Эти фразы используются в 80% ответов на экзамене. Продвинутые выражения (B2) — только как опция для разнообразия.
+</div>
+
+<h2>Vocabulary</h2>
+
+<h3>Verbs & Actions <span class="level a2">A2–B1</span></h3>
+
+<div class="note">Основные глаголы для описания отношений и взаимодействия с людьми.</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">Share <span class="level a2">A2</span></td>
+        <td class="transcription">/ʃeə(r)/</td>
+        <td>делиться</td>
+        <td class="example">I always <span class="target-word">share my problems and secrets</span> with my best friend.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Miss <span class="level a2">A2</span></td>
+        <td class="transcription">/mɪs/</td>
+        <td>скучать</td>
+        <td class="example">I really <span class="target-word">miss</span> my grandparents when I don't see them for a long time.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Argue <span class="level a2">A2</span></td>
+        <td class="transcription">/ˈɑːɡjuː/</td>
+        <td>спорить</td>
+        <td class="example">Sometimes I <span class="target-word">argue</span> with my parents, but we always make up quickly.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Support <span class="level b1">B1</span></td>
+        <td class="transcription">/səˈpɔːt/</td>
+        <td>поддерживать</td>
+        <td class="example">Good friends always <span class="target-word">support</span> each other in difficult times.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Admire <span class="level b1">B1</span></td>
+        <td class="transcription">/ədˈmaɪə(r)/</td>
+        <td>восхищаться, уважать</td>
+        <td class="example">I really <span class="target-word">admire</span> my older sister for her kindness.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Care about <span class="level a2">A2</span></td>
+        <td class="transcription">/keər əˈbaʊt/</td>
+        <td>заботиться о, волноваться о</td>
+        <td class="example">I know my friends <span class="target-word">care about</span> me because they always help.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Ask for advice <span class="level a2">A2</span></td>
+        <td class="transcription">/ɑːsk fɔː(r) ədˈvaɪs/</td>
+        <td>просить совета</td>
+        <td class="example">When I have a problem, I usually <span class="target-word">ask for advice</span> from my mom.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Give advice <span class="level a2">A2</span></td>
+        <td class="transcription">/ɡɪv ədˈvaɪs/</td>
+        <td>давать совет</td>
+        <td class="example">My best friend always <span class="target-word">gives</span> me good <span class="target-word">advice</span> about school.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h3>Phrases & Collocations <span class="level a2">A2–B1</span></h3>
+
+<div class="note">Устойчивые фразы для описания близости и качества отношений.</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">Get on well with <span class="level a2">A2</span></td>
+        <td class="transcription">/ɡet ɒn wel wɪð/</td>
+        <td>хорошо ладить с</td>
+        <td class="example">I <span class="target-word">get on well with</span> most of my classmates.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Have a lot in common <span class="level a2">A2</span></td>
+        <td class="transcription">/hæv ə lɒt ɪn ˈkɒmən/</td>
+        <td>иметь много общего</td>
+        <td class="example">My best friend and I <span class="target-word">have a lot in common</span> — we both love music.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Be close to someone <span class="level a2">A2</span></td>
+        <td class="transcription">/bi kləʊs tuː ˈsʌmwʌn/</td>
+        <td>быть близким с кем-то</td>
+        <td class="example">I <span class="target-word">am very close to</span> my younger brother.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Be a role model <span class="level b2">B2</span></td>
+        <td class="transcription">/bi ə rəʊl ˈmɒdl/</td>
+        <td>быть примером для подражания</td>
+        <td class="example">My father <span class="target-word">is a role model</span> for me because he works hard.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h3>Nouns <span class="level b1">B1</span></h3>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">A peer <span class="level b1">B1</span></td>
+        <td class="transcription">/pɪə(r)/</td>
+        <td>сверстник</td>
+        <td class="example">It is important to have good relationships with your <span class="target-word">peers</span> at school.</td>
+    </tr>
+    </tbody>
+</table>
+
+
+<h3>Family Relationships & Conflicts <span class="level b1">B1</span></h3>
+
+<div class="note">Слова и фразы для описания отношений между поколениями, конфликтов и их решения.</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">Generation gap <span class="level b1">B1</span></td>
+        <td class="transcription">/ˌdʒenəˈreɪʃn ɡæp/</td>
+        <td>разрыв поколений</td>
+        <td class="example">The <span class="target-word">generation gap</span> often causes misunderstandings between parents and teenagers.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Stubborn <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈstʌbən/</td>
+        <td>упрямый</td>
+        <td class="example">My grandfather is very <span class="target-word">stubborn</span> — he never changes his mind.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Open-minded <span class="level b1">B1</span></td>
+        <td class="transcription">/ˌəʊpən ˈmaɪndɪd/</td>
+        <td>с широкими взглядами</td>
+        <td class="example">My parents are quite <span class="target-word">open-minded</span>, so I can talk to them about anything.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Mutual respect <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈmjuːtʃuəl rɪˈspekt/</td>
+        <td>взаимное уважение</td>
+        <td class="example">A strong friendship is built on <span class="target-word">mutual respect</span> and trust.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To bridge the gap <span class="level b1">B1</span></td>
+        <td class="transcription">/brɪdʒ ðə ɡæp/</td>
+        <td>преодолевать разногласия</td>
+        <td class="example">Spending time together helps families <span class="target-word">to bridge the gap</span> between generations.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To see eye to eye <span class="level b1">B1</span></td>
+        <td class="transcription">/siː aɪ tuː aɪ/</td>
+        <td>быть одного мнения</td>
+        <td class="example">My best friend and I always <span class="target-word">see eye to eye</span> on important matters.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Curfew <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈkɜːfjuː/</td>
+        <td>комендантский час; время, до которого нужно быть дома</td>
+        <td class="example">My parents set a <span class="target-word">curfew</span> of 10 pm on school nights.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Strict <span class="level b1">B1</span></td>
+        <td class="transcription">/strɪkt/</td>
+        <td>строгий</td>
+        <td class="example">My mom is quite <span class="target-word">strict</span> about homework — I must finish it before going out.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Supportive <span class="level b1">B1</span></td>
+        <td class="transcription">/səˈpɔːtɪv/</td>
+        <td>поддерживающий</td>
+        <td class="example">I'm lucky to have a <span class="target-word">supportive</span> family who always believes in me.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Understanding <span class="level b1">B1</span></td>
+        <td class="transcription">/ˌʌndəˈstændɪŋ/</td>
+        <td>понимающий</td>
+        <td class="example">My teacher is very <span class="target-word">understanding</span> when I'm late because of the bus.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To reach a compromise <span class="level b1">B1</span></td>
+        <td class="transcription">/riːtʃ ə ˈkɒmprəmaɪz/</td>
+        <td>достичь компромисса</td>
+        <td class="example">After a long discussion, we managed <span class="target-word">to reach a compromise</span>.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Argument <span class="level a2">A2</span></td>
+        <td class="transcription">/ˈɑːɡjʊmənt/</td>
+        <td>ссора, спор</td>
+        <td class="example">We had a small <span class="target-word">argument</span> about what film to watch, but soon made up.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h2>Exam Questions Practice</h2>
+
+<div class="question-block">
+    <h3>Speaking Task 3 (Interview)</h3>
+    <p class="note">Objective: Give full answers (2–3 sentences) to each question. Use simple collocations first, advanced words only if confident.</p>
+    <ul>
+        <li><strong>1.</strong> How do you get on with your peers? <em>(get on well with, peers)</em></li>
+        <li><strong>2.</strong> What are the benefits of friendship? <em>(support, care about, share)</em></li>
+        <li><strong>3.</strong> Where did you meet your best friend? How long have you known each other? <em>(have a lot in common, be close to)</em></li>
+        <li><strong>4.</strong> How do you communicate with your friends? <em>(share problems and secrets, ask for advice)</em></li>
+        <li><strong>5.</strong> How do you spend time together? <em>(argue, miss, admire)</em></li>
+    </ul>
+</div>
+
+<div class="question-block">
+    <h3>Speaking Task 4 (Monologue with photos)</h3>
+    <p class="note">Objective: Describe, compare, evaluate advantages/disadvantages, and express opinion.</p>
+    <ul>
+        <li><strong>Topic A: Ways of spending free time (With friends vs. Alone)</strong><br>
+            Focus: get on well with, have a lot in common, share, support, care about.
+        </li>
+        <li><strong>Topic B: Family relationships (Parents vs. Siblings)</strong><br>
+            Focus: be close to, argue, miss, be a role model, give advice.
+        </li>
+    </ul>
+</div>
+
+<div class="question-block">
+    <h3>Writing Task 37 (Email)</h3>
+    <p class="note">Objective: Formulate 3 accurate questions to your pen-friend based on the prompt.</p>
+    <ul>
+        <li><strong>Prompt: Friends</strong><br>
+            ...Do you get on well with your classmates? Who do you usually share your problems with? How often do you ask your friends for advice?</li>
+        <li><strong>Prompt: Family</strong><br>
+            ...Are you close to your parents? Who is a role model for you in your family? Do you often argue with your siblings?</li>
+        <li><strong>Prompt: Free time</strong><br>
+            ...What do you and your friends have in common? How do you support each other? Do you miss your friends when you don't see them?</li>
+    </ul>
+</div>
+
+</body>
+</html>

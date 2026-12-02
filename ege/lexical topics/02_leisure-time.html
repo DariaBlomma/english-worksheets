@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leisure Time</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c2c2c;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f4f6fa;
+        }
+
+        h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: normal;
+            background-color: #ffffff;
+            border-radius: 4px;
+            border-bottom: 3px solid #003366;
+        }
+
+        h2 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 22px;
+            font-weight: normal;
+            border-left: 4px solid #003366;
+            padding-left: 15px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color: #e8edf5;
+            border-radius: 0 4px 4px 0;
+        }
+
+        h3 {
+            font-family: 'Segoe UI', sans-serif;
+            color: #003366;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #c8d1e0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 15px;
+            background-color: #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.08);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e8edf5;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #003366;
+            color: #ffffff;
+            font-weight: 600;
+            border-bottom: none;
+            letter-spacing: 0.5px;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafd;
+        }
+
+        tbody tr:hover {
+            background-color: #eef3fb;
+        }
+
+        .target-word {
+            font-weight: 600;
+            color: #003366;
+        }
+
+        .transcription {
+            font-family: 'Lucida Sans Unicode', 'Arial Unicode MS', sans-serif;
+            color: #6b7b8d;
+            font-style: italic;
+            font-size: 14px;
+        }
+
+        .example {
+            font-style: italic;
+            color: #444;
+        }
+
+        .level {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-left: 5px;
+            vertical-align: middle;
+        }
+
+        .level.a2 { background-color: #e8f5e9; color: #2c6e52; }
+        .level.b1 { background-color: #e3f2fd; color: #003366; }
+        .level.b2 { background-color: #fff3e0; color: #8a4f22; }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        }
+
+        li {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e8edf5;
+            font-size: 15px;
+            background-color: #ffffff;
+        }
+
+        li:last-child {
+            border-bottom: none;
+        }
+
+        li strong {
+            color: #003366;
+        }
+
+        .question-block {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .question-block h3 {
+            margin-top: 0;
+            border-bottom: none;
+        }
+
+        .note {
+            font-size: 13px;
+            color: #6b7b8d;
+            font-style: italic;
+            margin-bottom: 15px;
+            padding: 8px 12px;
+            background-color: #f4f6fa;
+            border-radius: 3px;
+            border-left: 3px solid #8fa4c4;
+        }
+
+        .strategy-box {
+            background-color: #fff8f0;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #c47a4a;
+            font-size: 14.5px;
+        }
+
+        .strategy-box strong {
+            color: #8a4f22;
+        }
+
+        .strategy-box ul {
+            margin-top: 10px;
+            padding-left: 20px;
+            list-style-type: disc;
+        }
+
+        .strategy-box li {
+            background: none;
+            padding: 4px 0;
+            border-bottom: none;
+            font-size: 14px;
+        }
+
+        .rule-block {
+            background-color: #ffffff;
+            padding: 22px 28px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border: 2px solid #003366;
+            box-shadow: 0 2px 6px rgba(0, 51, 102, 0.1);
+        }
+
+        .rule-block h3 {
+            margin-top: 0;
+            font-size: 16px;
+            border-bottom: 1px solid #c8d1e0;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+
+        .rule-block .three-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .rule-block .column {
+            padding: 14px 16px;
+            border-radius: 4px;
+        }
+
+        .rule-block .column.play {
+            background-color: #e8f5e9;
+            border-left: 3px solid #2c6e52;
+        }
+
+        .rule-block .column.go {
+            background-color: #e3f2fd;
+            border-left: 3px solid #003366;
+        }
+
+        .rule-block .column.do {
+            background-color: #fff3e0;
+            border-left: 3px solid #c47a4a;
+        }
+
+        .rule-block .column h4 {
+            margin: 0 0 8px 0;
+            font-size: 18px;
+            font-family: Georgia, serif;
+            color: #003366;
+        }
+
+        .rule-block .column .rule-text {
+            font-size: 13px;
+            color: #444;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+
+        .rule-block .column ul {
+            margin: 0;
+            padding-left: 18px;
+            list-style-type: disc;
+        }
+
+        .rule-block .column li {
+            background: none;
+            padding: 3px 0;
+            border-bottom: none;
+            font-size: 14px;
+        }
+
+        .rule-block .column li strong {
+            color: #003366;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Leisure Time</h1>
+
+<div class="strategy-box">
+    <strong>Стратегия блока:</strong> базовые коллокации A2–B1 для описания хобби и свободного времени. Эти фразы используются в 80% ответов на экзамене. Продвинутые выражения (B2) — только как опция для разнообразия.
+</div>
+
+<h2>Vocabulary</h2>
+
+<h3>Verbs & Actions <span class="level a2">A2–B1</span></h3>
+
+<div class="note">Глаголы для описания того, чем человек занимается в свободное время.</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">To devote time to <span class="level b1">B1</span></td>
+        <td class="transcription">/dɪˈvəʊt taɪm tuː/</td>
+        <td>посвящать время</td>
+        <td class="example">I <span class="target-word">devote</span> two hours a day <span class="target-word">to</span> practicing the guitar.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To chill out <span class="level b1">B1</span></td>
+        <td class="transcription">/tʃɪl aʊt/</td>
+        <td>расслабляться, отдыхать</td>
+        <td class="example">At weekends I just <span class="target-word">chill out</span> at home and watch films.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To broaden one's horizons <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈbrɔːdn wʌnz həˈraɪznz/</td>
+        <td>расширять кругозор</td>
+        <td class="example">Travelling helps to <span class="target-word">broaden your horizons</span> and learn about new cultures.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To develop skills <span class="level b1">B1</span></td>
+        <td class="transcription">/dɪˈveləp skɪlz/</td>
+        <td>развивать навыки</td>
+        <td class="example">Playing chess helps children <span class="target-word">to develop skills</span> like patience and logic.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To be fond of / to be keen on <span class="level b1">B1</span></td>
+        <td class="transcription">/fɒnd ɒv/ /kiːn ɒn/</td>
+        <td>увлекаться</td>
+        <td class="example">I <span class="target-word">am keen on</span> photography — I take photos every weekend.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To make friends <span class="level a2">A2</span></td>
+        <td class="transcription">/meɪk frendz/</td>
+        <td>заводить друзей</td>
+        <td class="example">Joining a sports club is a great way <span class="target-word">to make friends</span>.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To escape from routine <span class="level b1">B1</span></td>
+        <td class="transcription">/ɪˈskeɪp frɒm ruːˈtiːn/</td>
+        <td>отвлечься от рутины</td>
+        <td class="example">Hobbies help people <span class="target-word">to escape from routine</span> after a long working day.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To relieve stress <span class="level b1">B1</span></td>
+        <td class="transcription">/rɪˈliːv stres/</td>
+        <td>снимать стресс</td>
+        <td class="example">Yoga is a perfect way <span class="target-word">to relieve stress</span> after exams.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To take part in <span class="level b1">B1</span></td>
+        <td class="transcription">/teɪk pɑːt ɪn/</td>
+        <td>участвовать в</td>
+        <td class="example">I <span class="target-word">take part in</span> a school drama club every Thursday.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To join a club / team <span class="level b1">B1</span></td>
+        <td class="transcription">/dʒɔɪn ə klʌb/ /tiːm/</td>
+        <td>вступить в клуб / команду</td>
+        <td class="example">Last year I <span class="target-word">joined a swimming club</span> and now I train twice a week.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To practice <span class="level a2">A2</span></td>
+        <td class="transcription">/ˈpræktɪs/</td>
+        <td>тренироваться, практиковаться</td>
+        <td class="example">I <span class="target-word">practice</span> the piano for an hour every evening.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To collect <span class="level a2">A2</span></td>
+        <td class="transcription">/kəˈlekt/</td>
+        <td>коллекционировать</td>
+        <td class="example">My grandfather likes <span class="target-word">to collect</span> old coins.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To play an instrument <span class="level a2">A2</span></td>
+        <td class="transcription">/pleɪ ən ˈɪnstrʊmənt/</td>
+        <td>играть на инструменте</td>
+        <td class="example">I <span class="target-word">play the guitar</span> — it helps me relax.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h3>Nouns & Types of Activities <span class="level a2">A2–B1</span></h3>
+
+<div class="note">Существительные для названий занятий и видов досуга.</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">Pastime <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈpɑːstaɪm/</td>
+        <td>времяпрепровождение, хобби</td>
+        <td class="example">Reading is my favourite <span class="target-word">pastime</span> on rainy days.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Leisure activity <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈleʒər ækˈtɪvəti/</td>
+        <td>досуговое занятие</td>
+        <td class="example">Walking in the park is a popular <span class="target-word">leisure activity</span> among teenagers.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Indoor / outdoor activities <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈɪndɔː(r)/ /ˌaʊtˈdɔː(r)/</td>
+        <td>занятия дома / на улице</td>
+        <td class="example">In winter I prefer <span class="target-word">indoor activities</span>, but in summer I enjoy <span class="target-word">outdoor</span> ones.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Entertainment <span class="level b1">B1</span></td>
+        <td class="transcription">/ˌentəˈteɪnmənt/</td>
+        <td>развлечения</td>
+        <td class="example">There are many forms of <span class="target-word">entertainment</span> in our city: cinemas, parks, museums.</td>
+    </tr>
+    <tr>
+        <td class="target-word">A club <span class="level a2">A2</span></td>
+        <td class="transcription">/klʌb/</td>
+        <td>клуб, секция</td>
+        <td class="example">I go to a dance <span class="target-word">club</span> twice a week.</td>
+    </tr>
+    <tr>
+        <td class="target-word">A team <span class="level a2">A2</span></td>
+        <td class="transcription">/tiːm/</td>
+        <td>команда</td>
+        <td class="example">Our school <span class="target-word">team</span> won the football tournament last month.</td>
+    </tr>
+    <tr>
+        <td class="target-word">A match / a game <span class="level a2">A2</span></td>
+        <td class="transcription">/mætʃ/ /ɡeɪm/</td>
+        <td>матч, игра</td>
+        <td class="example">We watched an exciting football <span class="target-word">match</span> on Saturday.</td>
+    </tr>
+    <tr>
+        <td class="target-word">A competition <span class="level b1">B1</span></td>
+        <td class="transcription">/ˌkɒmpəˈtɪʃn/</td>
+        <td>соревнование, конкурс</td>
+        <td class="example">She took part in a singing <span class="target-word">competition</span> and won first place.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h3>Adjectives to Describe Hobbies <span class="level a2">A2–B1</span></h3>
+
+<div class="note">Прилагательные для описания хобби и занятий. Используются в ответах на вопросы "Why do you like it?" и "What is it like?".</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">Relaxing / calming <span class="level a2">A2</span></td>
+        <td class="transcription">/rɪˈlæksɪŋ/ /ˈkɑːmɪŋ/</td>
+        <td>расслабляющий / успокаивающий</td>
+        <td class="example">I find yoga very <span class="target-word">relaxing</span> after a stressful day.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Exciting / thrilling <span class="level b1">B1</span></td>
+        <td class="transcription">/ɪkˈsaɪtɪŋ/ /ˈθrɪlɪŋ/</td>
+        <td>захватывающий / волнующий</td>
+        <td class="example">Mountain biking is a <span class="target-word">thrilling</span> sport — you feel adrenaline!</td>
+    </tr>
+    <tr>
+        <td class="target-word">Creative <span class="level b1">B1</span></td>
+        <td class="transcription">/kriˈeɪtɪv/</td>
+        <td>творческий</td>
+        <td class="example">Painting is a <span class="target-word">creative</span> hobby that lets you express yourself.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Rewarding <span class="level b1">B1</span></td>
+        <td class="transcription">/rɪˈwɔːdɪŋ/</td>
+        <td>приносящий удовлетворение</td>
+        <td class="example">Volunteering is a <span class="target-word">rewarding</span> experience — you help others and feel happy.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Time-consuming <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈtaɪm kənˌsjuːmɪŋ/</td>
+        <td>требующий много времени</td>
+        <td class="example">Learning a new language is <span class="target-word">time-consuming</span>, but it's worth it.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Expensive <span class="level a2">A2</span></td>
+        <td class="transcription">/ɪkˈspensɪv/</td>
+        <td>дорогой</td>
+        <td class="example">Photography can be quite <span class="target-word">expensive</span> because of the equipment.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h2>Grammar Note: Play / Go / Do + Sports</h2>
+
+<div class="rule-block">
+    <h3>Правило выбора глагола перед видом спорта</h3>
+    <p>В английском языке перед названием спорта используется один из трёх глаголов — <strong>play</strong>, <strong>go</strong> или <strong>do</strong>. Выбор зависит от типа активности.</p>
+
+    <div class="three-columns">
+        <div class="column play">
+            <h4>PLAY</h4>
+            <div class="rule-text">+ командные игры с мячом / соперником</div>
+            <ul>
+                <li>play football</li>
+                <li>play basketball</li>
+                <li>play tennis</li>
+                <li>play volleyball</li>
+                <li>play chess</li>
+            </ul>
+        </div>
+        <div class="column go">
+            <h4>GO</h4>
+            <div class="rule-text">+ активности на <strong>-ing</strong> (обычно движение куда-то)</div>
+            <ul>
+                <li>go swimming</li>
+                <li>go running</li>
+                <li>go cycling</li>
+                <li>go hiking</li>
+                <li>go skiing</li>
+            </ul>
+        </div>
+        <div class="column do">
+            <h4>DO</h4>
+            <div class="rule-text">+ индивидуальные / боевые виды спорта</div>
+            <ul>
+                <li>do yoga</li>
+                <li>do karate</li>
+                <li>do gymnastics</li>
+                <li>do athletics</li>
+                <li>do judo</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<h2>Exam Questions Practice</h2>
+
+<div class="question-block">
+    <h3>Speaking Task 3 (Interview)</h3>
+    <p class="note">Objective: Give full answers (2–3 sentences) to each question. Use simple collocations first, advanced words only if confident.</p>
+    <ul>
+        <li><strong>1.</strong> What do you usually do in your free time? <em>(pastime, leisure activity, devote time to)</em></li>
+        <li><strong>2.</strong> Do you prefer indoor or outdoor activities? Why? <em>(indoor / outdoor activities, relaxing, exciting)</em></li>
+        <li><strong>3.</strong> What sports do you play or do? <em>(play / go / do + sports, take part in, a team)</em></li>
+        <li><strong>4.</strong> How do your hobbies help you in daily life? <em>(relieve stress, escape from routine, develop skills)</em></li>
+        <li><strong>5.</strong> Is it important for teenagers to have hobbies? <em>(broaden one's horizons, rewarding, make friends)</em></li>
+    </ul>
+</div>
+
+<div class="question-block">
+    <h3>Speaking Task 4 (Monologue with photos)</h3>
+    <p class="note">Objective: Describe, compare, evaluate advantages/disadvantages, and express opinion.</p>
+    <ul>
+        <li><strong>Topic A: Ways of spending free time (Active vs. Passive)</strong><br>
+            Focus: leisure activity, indoor / outdoor activities, relaxing, exciting, time-consuming, relieve stress.
+        </li>
+        <li><strong>Topic B: Hobbies (Team sports vs. Individual hobbies)</strong><br>
+            Focus: to take part in, to join a club, to make friends, rewarding, expensive, broaden one's horizons.
+        </li>
+    </ul>
+</div>
+
+<div class="question-block">
+    <h3>Writing Task 37 (Email)</h3>
+    <p class="note">Objective: Formulate 3 accurate questions to your pen-friend based on the prompt.</p>
+    <ul>
+        <li><strong>Prompt: Free time</strong><br>
+            ...What is your favourite leisure activity? Do you prefer indoor or outdoor activities? How much time do you devote to your hobby?</li>
+        <li><strong>Prompt: Sports</strong><br>
+            ...What sports do you play or do? Are you a member of any team or club? How often do you take part in competitions?</li>
+        <li><strong>Prompt: Hobbies</strong><br>
+            ...What hobby are you keen on? Is it expensive or time-consuming? How does it help you to relieve stress?</li>
+    </ul>
+</div>
+
+</body>
+</html>

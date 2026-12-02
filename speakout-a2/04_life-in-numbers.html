@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life in Numbers</title>
+    <style>
+        :root {
+            --primary-green: #005a32; /* Oxford dark green */
+            --light-green: #e8f5e9;
+            --accent-green: #2e7d32;
+            --text-dark: #2c3e50;
+            --text-light: #546e7a;
+            --bg-color: #ffffff;
+            --border-color: #c8e6c9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--bg-color);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        header {
+            border-bottom: 4px solid var(--primary-green);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--primary-green);
+            font-size: 2.2em;
+            margin: 0;
+            font-weight: 700;
+        }
+
+        h1 span {
+            color: var(--text-light);
+            font-weight: 400;
+            font-size: 0.6em;
+            display: block;
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            color: var(--primary-green);
+            font-size: 1.4em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-left: 5px solid var(--primary-green);
+            padding-left: 12px;
+        }
+
+        h3 {
+            color: var(--accent-green);
+            font-size: 1.1em;
+            margin-top: 20px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        .rule-box {
+            background-color: var(--light-green);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+
+        .rule-box strong {
+            color: var(--primary-green);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th, td {
+            padding: 10px 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        th {
+            background-color: var(--light-green);
+            color: var(--primary-green);
+            font-weight: 600;
+        }
+
+        .exercise {
+            background-color: #fafafa;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .exercise-title {
+            background-color: var(--primary-green);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+
+        .instruction {
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 15px;
+        }
+
+        .number-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .number-item {
+            background: white;
+            border: 1px solid var(--border-color);
+            padding: 10px;
+            text-align: center;
+            border-radius: 4px;
+            font-size: 1.1em;
+            font-weight: 500;
+        }
+
+        .text-block {
+            background: white;
+            padding: 20px;
+            border-radius: 6px;
+            border: 1px solid #eee;
+            line-height: 1.8;
+            font-size: 1.05em;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Life in Numbers <span>Grammar & Vocabulary Reference</span></h1>
+    </header>
+
+    <!-- THEORY SECTION -->
+    <section>
+        <h2>1. Cardinal Numbers (How many?)</h2>
+        <p>We use cardinal numbers to count things and say how many there are.</p>
+
+        <table>
+            <tr>
+                <th>Range</th>
+                <th>Rule & Examples</th>
+            </tr>
+            <tr>
+                <td>1 – 12</td>
+                <td>Learn by heart: <i>one, two, three... eleven, twelve</i>.</td>
+            </tr>
+            <tr>
+                <td>13 – 19</td>
+                <td>Add <strong>-teen</strong>: <i>thirteen, fourteen, fifteen... nineteen</i>.</td>
+            </tr>
+            <tr>
+                <td>20 – 90</td>
+                <td>Add <strong>-ty</strong>: <i>twenty, thirty, forty, fifty... ninety</i>.</td>
+            </tr>
+            <tr>
+                <td>21 – 99</td>
+                <td>Use a hyphen: <i>twenty-one, thirty-five, ninety-nine</i>.</td>
+            </tr>
+        </table>
+
+        <h3>Large Numbers</h3>
+        <ul>
+            <li>100 = <strong>a / one hundred</strong></li>
+            <li>1,000 = <strong>a / one thousand</strong></li>
+            <li>1,000,000 = <strong>a / one million</strong></li>
+            <li>1,000,000,000 = <strong>a / one billion</strong></li>
+        </ul>
+
+        <div class="rule-box">
+            <strong>⚠️ Important Rule:</strong> When a specific number comes before <em>hundred, thousand, million,</em> or <em>billion</em>, we do NOT add an '-s'.<br>
+            ✅ <em>Two hundred people</em> (NOT ~~two hundreds~~)<br>
+            ✅ <em>Five million dollars</em> (NOT ~~five millions~~)
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Ordinal Numbers (Which position?)</h2>
+        <p>We use ordinal numbers for dates, floors, birthdays, and positions.</p>
+
+        <table>
+            <tr>
+                <th>Cardinal</th>
+                <th>Ordinal</th>
+                <th>Notes</th>
+            </tr>
+            <tr>
+                <td>one, two, three</td>
+                <td><strong>1st, 2nd, 3rd</strong></td>
+                <td>First, second, third (Exceptions!)</td>
+            </tr>
+            <tr>
+                <td>four, six, seven...</td>
+                <td><strong>4th, 6th, 7th...</strong></td>
+                <td>Add <strong>-th</strong>.</td>
+            </tr>
+            <tr>
+                <td>five, twelve</td>
+                <td><strong>5th, 12th</strong></td>
+                <td>Change 've' to 'f': fif<strong>th</strong>, twelf<strong>th</strong>.</td>
+            </tr>
+            <tr>
+                <td>nine</td>
+                <td><strong>9th</strong></td>
+                <td>Drop the 'e': nin<strong>th</strong>.</td>
+            </tr>
+            <tr>
+                <td>twenty, thirty...</td>
+                <td><strong>20th, 30th...</strong></td>
+                <td>Change 'y' to 'ie': twent<strong>ieth</strong>.</td>
+            </tr>
+            <tr>
+                <td>twenty-one</td>
+                <td><strong>21st</strong></td>
+                <td>Only the last word changes: twenty-<strong>first</strong>.</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>3. Years</h2>
+        <p>We usually split the year into two parts and read them as two separate numbers.</p>
+        <ul>
+            <li>1995 → <em>nineteen ninety-five</em></li>
+            <li>2012 → <em>twenty twelve</em></li>
+            <li>1750 → <em>seventeen fifty</em></li>
+        </ul>
+
+        <div class="rule-box">
+            <strong>Exceptions for 2000s:</strong><br>
+            • 2000 = <em>two thousand</em><br>
+            • 2001 to 2009 = <em>two thousand (and) one ... two thousand (and) nine</em><br>
+            • 2010 onwards = <em>twenty ten, twenty twenty-four</em>
+        </div>
+    </section>
+
+    <section>
+        <h2>4. Phone Numbers</h2>
+        <p>We read phone numbers digit by digit. The number <strong>0</strong> is pronounced as <strong>"oh"</strong>.</p>
+        <ul>
+            <li>+7 (903) 123-45-67 → <em>plus seven, nine oh three, one two three, four five, six seven</em></li>
+            <li>If two numbers are the same, we can say "double": 55 → <em>double five</em>.</li>
+        </ul>
+    </section>
+
+    <!-- EXERCISES SECTION -->
+    <div class="exercise">
+        <div class="exercise-title">Exercise 1</div>
+        <p class="instruction">Read the following numbers, years, and phone numbers out loud.</p>
+
+        <h3>Cardinal Numbers</h3>
+        <div class="number-list">
+            <div class="number-item">42</div>
+            <div class="number-item">115</div>
+            <div class="number-item">80</div>
+            <div class="number-item">3,000,000</div>
+            <div class="number-item">14</div>
+            <div class="number-item">250</div>
+        </div>
+
+        <h3>Ordinal Numbers</h3>
+        <div class="number-list">
+            <div class="number-item">1st</div>
+            <div class="number-item">3rd</div>
+            <div class="number-item">12th</div>
+            <div class="number-item">21st</div>
+            <div class="number-item">30th</div>
+            <div class="number-item">102nd</div>
+        </div>
+
+        <h3>Years</h3>
+        <div class="number-list">
+            <div class="number-item">1984</div>
+            <div class="number-item">2005</div>
+            <div class="number-item">2012</div>
+            <div class="number-item">1776</div>
+            <div class="number-item">2000</div>
+        </div>
+
+        <h3>Phone Numbers</h3>
+        <div class="number-list" style="grid-template-columns: 1fr 1fr;">
+            <div class="number-item">+7 (903) 123-45-67</div>
+            <div class="number-item">020 7946 0958</div>
+        </div>
+    </div>
+
+    <div class="exercise">
+        <div class="exercise-title">Exercise 2</div>
+        <p class="instruction">Read the text below. Pay attention to how the numbers are used in context.</p>
+
+        <div class="text-block">
+            <h3 style="margin-top: 0; color: var(--primary-green);">A Life in Numbers: The Story of a Tech Founder</h3>
+            <p>
+                Meet David, a <strong>38-year-old</strong> software developer. He was born on the <strong>15th</strong> of March, <strong>1986</strong>, in a small town in the north of England. He was the <strong>2nd</strong> child in his family.
+            </p>
+            <p>
+                In <strong>2004</strong>, when he was just <strong>18</strong>, he moved to London to study computer science. He lived in a tiny flat on the <strong>4th</strong> floor of an old building. After graduation, he worked for a large corporation for <strong>5</strong> years, but he always wanted to start his own business.
+            </p>
+            <p>
+                In <strong>2012</strong>, David launched his first mobile app with only <strong>3</strong> employees. The first year was difficult, but by <strong>2015</strong>, the company had grown to <strong>150</strong> people. In <strong>2018</strong>, they released their most popular product, which was downloaded over <strong>2 million</strong> times in just one month!
+            </p>
+            <p>
+                Last year, on his <strong>37th</strong> birthday, David sold his company for <strong>5 million</strong> pounds. Today, he lives in a beautiful house with his wife and their <strong>2</strong> dogs. If you want to contact him, you can call his office at <strong>+44 (20) 7946 0199</strong>.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
