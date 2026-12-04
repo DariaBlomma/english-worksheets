@@ -315,6 +315,159 @@
             font-size: 16px;
             border-top: 2px solid #1a4535;
         }
+
+        .fipi-template {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 2px solid #1a4535;
+            font-family: 'Georgia', serif;
+            font-size: 15px;
+            line-height: 1.9;
+            color: #2c3e36;
+            box-shadow: 0 2px 6px rgba(26, 69, 53, 0.1);
+        }
+
+        .fipi-template p {
+            margin: 0 0 12px 0;
+        }
+
+        .fipi-template .template-label {
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #2c6e52;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .fipi-template .template-line {
+            border-bottom: 1px dashed #c8dcd2;
+            display: inline-block;
+            min-width: 200px;
+            margin: 0 5px;
+        }
+
+        .expert-blank {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            font-size: 14px;
+            box-shadow: 0 1px 3px rgba(26, 69, 53, 0.08);
+            margin-bottom: 30px;
+        }
+
+        .expert-blank td,
+        .expert-blank th {
+            border: 1px solid #1a4535;
+            padding: 9px 12px;
+            vertical-align: top;
+            text-align: left;
+        }
+
+        .expert-blank .vol {
+            background-color: #f4f9f7;
+            font-weight: 600;
+            color: #1a4535;
+        }
+
+        .expert-blank .section-label {
+            width: 30px;
+            text-align: center;
+            font-weight: 600;
+            color: #1a4535;
+            background-color: #f4f9f7;
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            white-space: nowrap;
+            padding: 10px 6px;
+        }
+
+        .expert-blank .desc {
+            width: 55%;
+        }
+
+        .expert-blank .desc strong {
+            color: #1a4535;
+        }
+
+        .expert-blank .mark {
+            width: 24px;
+            min-width: 24px;
+            height: 100%;
+            background-color: #ffffff;
+        }
+
+        .expert-blank .total-row td {
+            background-color: #e7ede8;
+            font-weight: 700;
+            color: #1a4535;
+        }
+
+        .expert-blank .grand-total td {
+            background-color: #1a4535;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        .expert-blank .bold-item {
+            font-weight: 700;
+            color: #1a4535;
+        }
+
+        .structure-list {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0 0 25px 0;
+            background-color: #ffffff;
+            border: 1px solid #d0e6dc;
+            border-left: 4px solid #1a4535;
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(26, 69, 53, 0.05);
+        }
+
+        .structure-list li {
+            padding: 14px 20px 14px 45px;
+            position: relative;
+            font-size: 15px;
+            line-height: 1.65;
+            border-bottom: 1px solid #f4f9f7;
+        }
+
+        .structure-list li:last-child {
+            border-bottom: none;
+        }
+
+        .structure-list li::before {
+            content: "✉";
+            position: absolute;
+            left: 16px;
+            top: 14px;
+            color: #2c6e52;
+            font-size: 14px;
+        }
+
+        .structure-list li strong {
+            color: #1a4535;
+        }
+
+        .structure-list .en {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-style: italic;
+            color: #2c6e52;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .structure-list .note {
+            display: block;
+            margin-top: 4px;
+            font-size: 13.5px;
+            color: #5a6b62;
+        }
     </style>
 </head>
 <body>
@@ -478,7 +631,64 @@
     • Более <strong>132 слов</strong> → эксперт проверяет <strong>только первые 120 слов</strong>. Если в них не хватает ответов на вопросы или нарушена структура — баллы снижаются.
 </div>
 
-<h2>Допустимые шаблоны и клише (Шпаргалка)</h2>
+<h2>Что должно содержать электронное письмо (по правилам ФИПИ)</h2>
+
+<div class="info-box">
+    В соответствии с правилами оформления электронное личное письмо <strong>должно содержать</strong> следующие элементы:
+</div>
+
+<ul class="structure-list">
+    <li>
+        <strong>Обращение</strong> (слева, на отдельной строке), например <span class="en">Dear Jane,</span> <span class="en">Hello/Hi Ben,</span>.
+        <span class="note">Обратите внимание: после обращения ставится <strong>запятая</strong>.</span>
+    </li>
+    <li>
+        <strong>Благодарность</strong> за полученное письмо (<span class="en">Thank you for your email.</span>) <strong>или/и</strong> выражение положительных эмоций от его получения.
+        <span class="note">Достаточно одного из этих элементов, но можно дать оба.</span>
+    </li>
+    <li>
+        <strong>Ответы на три вопроса</strong> друга по переписке.
+        <span class="note">Ответы могут быть даны в одном абзаце, или каждый ответ может быть выделен в отдельный абзац, — но в этом случае в каждом абзаце должно быть <strong>не менее двух предложений</strong>.</span>
+    </li>
+    <li>
+        <strong>Упоминание о дальнейших контактах</strong>, например <span class="en">Write back soon.</span> / <span class="en">Hope to hear from you soon.</span>
+    </li>
+    <li>
+        <strong>Завершающая фраза</strong>, например <span class="en">Best wishes,</span> / <span class="en">All the best,</span>.
+        <span class="note">На отдельной строке; после завершающей фразы ставится <strong>запятая</strong>.</span>
+    </li>
+    <li>
+        <strong>Подпись автора</strong> (только имя, на отдельной строке).
+        <span class="note">После подписи (имени) точка <strong>не ставится</strong>.</span>
+    </li>
+</ul>
+
+<div class="warning-box">
+    <strong>⚠️ Частая ошибка:</strong> указывать дату и адрес автора письма в электронном письме <strong>не нужно</strong> — это считается ошибкой в организации текста (снижает балл по К2).
+</div>
+
+<h2>Официальный шаблон письма (по ФИПИ)</h2>
+
+<div class="info-box">
+    <strong>Источник:</strong> Методические рекомендации ФИПИ для обучающихся по подготовке к ОГЭ 2026. Английский язык. Раздел «Рекомендации по выполнению задания 35».
+</div>
+
+<div class="fipi-template">
+    <div class="template-label">Шаблон ФИПИ — выучить наизусть</div>
+    <p>Dear <span class="template-line"></span>,</p>
+    <p>Thanks for writing to me. Great to hear from you.</p>
+    <p>I'd like to answer your questions. <span class="template-line"></span><br>
+        <span class="template-line"></span>.</p>
+    <p>That's all for now. Keep in touch.</p>
+    <p>Best wishes,<br>
+        Svetlana</p>
+</div>
+
+<div class="info-box">
+    <strong>Важно:</strong> Рамку электронного письма (строки <em>To: / From: / Subject:</em>), а также адрес и дату переписывать <strong>не нужно</strong> — они не входят в подсчёт слов.
+</div>
+
+<h2>Допустимые фразы (строго по ФИПИ)</h2>
 
 <div class="info-box">
     <strong>Важно:</strong> Использование этих проверенных фраз гарантирует получение максимальных баллов по аспектам 4 и 5 критерия К1 (нормы вежливости и стилевое оформление), а также помогает избежать ошибок в организации текста (К2). Выучите один вариант для каждого пункта.
@@ -494,31 +704,31 @@
     <tbody>
     <tr>
         <td class="highlight">1. Обращение</td>
-        <td>Dear Tom,<br>Hi Alex,</td>
+        <td>Dear Tom,<br>Hi Alex,<br>Hello Ben,</td>
     </tr>
     <tr>
-        <td class="highlight">2. Благодарность / Радость</td>
-        <td>Thanks for your recent email. I was really glad to hear from you.<br>Thank you for your message. It's always great to get news from you.</td>
+        <td class="highlight">2. Благодарность / Радость<br><em>(достаточно одной фразы, можно обе)</em></td>
+        <td>Thanks for your recent email.<br>Thanks for your message.<br>Thanks for writing to me.<br>Great to hear from you.<br>I'm always glad to get messages from you.<br>I was very glad to hear from you (again).</td>
     </tr>
     <tr>
         <td class="highlight">3. Переход к ответам</td>
-        <td>In your email you asked me about your hobbies.<br>Now I am going to answer your questions.</td>
+        <td>I'd like to answer your questions.</td>
     </tr>
     <tr>
-        <td class="highlight">4. Ответы на вопросы (связки)</td>
-        <td>Well, I usually...<br>As for your second question, ...<br>Finally, my favourite...<br><em>(Используйте по 1–2 полных предложения на каждый вопрос)</em></td>
+        <td class="highlight">4. Ответы на вопросы<br><em>(по 1–2 полных предложения на каждый вопрос)</em></td>
+        <td>Well, I usually...<br>As for your second question, ...<br>Finally, my favourite...<br><em>(средства логической связи выбираются по ситуации)</em></td>
     </tr>
     <tr>
-        <td class="highlight">5. Причина завершения</td>
-        <td>Anyway, I have to go now to do my homework.<br>Sorry, I have to go now as my mum is calling me.</td>
+        <td class="highlight">5. Завершение основной части</td>
+        <td>That's all for now.</td>
     </tr>
     <tr>
         <td class="highlight">6. Надежда на контакты</td>
-        <td>Write back soon.<br>Hope to hear from you soon.</td>
+        <td>Write back soon.<br>Hope to hear from you soon.<br>Keep in touch.<br>Please, write to me soon.<br>Drop me a line.<br>I'm looking forward to your email / to hearing from you.<br>Looking forward to your email / to hearing from you.</td>
     </tr>
     <tr>
         <td class="highlight">7. Завершающая фраза</td>
-        <td>Best wishes,<br>All the best,</td>
+        <td>Best wishes,<br>All the best,<br>With love, / Love,<br>Yours,</td>
     </tr>
     <tr>
         <td class="highlight">8. Подпись</td>
@@ -527,14 +737,24 @@
     </tbody>
 </table>
 
+<div class="warning-box">
+    <strong>🚫 НЕ принимаются ФИПИ:</strong><br>
+    • <strong>Hey, Kevin!</strong> — междометие для устной речи, показывает плохое владение языком.<br>
+    • <strong>Dear friend,</strong> — звучит неестественно и шаблонно.<br>
+    • <strong>I look forward to...</strong> — используется только в официальных письмах.<br>
+    • <strong>I will write you soon / See you soon</strong> — это обещание автора, а не надежда на ответ друга.<br>
+    • <strong>Yours sincerely</strong> — формула для официальных писем.<br>
+    • Подпись с фамилией или с точкой в конце.<br>
+    • Восклицательный знак после обращения (<em>Dear Ann!</em>) или после завершающей фразы.
+</div>
+
 <div class="criteria-card">
-    <h3>🚫 Типичные ошибки в шаблонах (за которые снижают баллы)</h3>
+    <h3>📌 Правила пунктуации (по ФИПИ)</h3>
     <ul>
-        <li><strong>Yours sincerely,</strong> — это формула для <em>официальных</em> писем. В ОГЭ нужен строго неофициальный стиль (<em>Best wishes</em>).</li>
-        <li><strong>Dear friend,</strong> — звучит неестественно и шаблонно. Лучше использовать имя из задания (<em>Dear Tom,</em>).</li>
-        <li>Отсутствие запятой после обращения и завершающей фразы (нужно именно: <em>Best wishes,</em>).</li>
-        <li>Подпись с фамилией (<em>Best wishes, Ivan Ivanov</em>) или с точкой (<em>Sasha.</em>) — это грубая ошибка формата, снижающая балл за стиль.</li>
-        <li>Написание всего текста одним сплошным абзацем. Обязательно делите текст минимум на 3–4 абзаца (обращение, благодарность, ответы, завершение).</li>
+        <li>После обращения — <strong>только запятая</strong> (<em>Dear Tom,</em>). Точка и восклицательный знак — ошибка.</li>
+        <li>После завершающей фразы — <strong>только запятая</strong> (<em>Best wishes,</em>).</li>
+        <li>После подписи — <strong>точка НЕ ставится</strong> (<em>Sasha</em>, а не <em>Sasha.</em>).</li>
+        <li>Восклицательные знаки внутри предложений допустимы (<em>Thank you for your email!</em>).</li>
     </ul>
 </div>
 
@@ -567,13 +787,11 @@
 <div class="sample-letter">
     <p>Dear Tom,</p>
 
-    <p>Thanks for your recent email. I was really glad to hear from you again. Your photography club sounds amazing!</p>
+    <p>Thanks for your recent email. I was very glad to hear from you again.</p>
 
-    <p>In your email you asked me about my free time. Well, I usually spend it with my friends. We often go for a walk in the park or play football. As for my hobbies, I am really into drawing and I attend an art studio twice a week. Finally, my favourite school subject is English because it is very useful and helps me dream about travelling.</p>
+    <p>In your message you asked me about my free time. Well, I usually hang out with my friends or play football in the park near my house. As for my hobbies, I am really into drawing and I attend a local art studio twice a week to improve my skills. Finally, my favourite school subject is English because it is very useful and helps me dream about travelling around the world in the future.</p>
 
-    <p>Anyway, I have to go now to do my homework.</p>
-
-    <p>Write back soon.</p>
+    <p>That’s all for now. Hope to hear from you soon.</p>
 
     <p>Best wishes,<br>
         Sasha</p>
@@ -581,13 +799,13 @@
 
 <div class="word-count">
     <strong>Подсчёт слов:</strong><br>
-    • Обращение (<em>Dear Tom</em>) — 2 слова<br>
-    • Первый абзац — 16 слов<br>
-    • Второй абзац (ответы на 3 вопроса) — 58 слов<br>
-    • Третий абзац (причина завершения) — 9 слов<br>
-    • Четвёртый абзац (надежда на контакты) — 4 слова<br>
+    • Обращение (<em>Dear Tom,</em>) — 2 слова<br>
+    • Первый абзац (благодарность) — 14 слов<br>
+    • Второй абзац (переход + полные ответы на 3 вопроса) — 74 слова<br>
+    • Третий абзац (завершение + надежда на контакты) — 10 слов<br>
     • Завершающая фраза + подпись (<em>Best wishes, Sasha</em>) — 3 слова<br><br>
-    <strong>Итого:</strong> <span class="total">92 слова</span> — объём соответствует требуемому (90–132).
+    <strong>Итого:</strong> <span class="total">103 слова</span> <br>
+    <em>💡 Идеальный объём: письмо безопасно находится в целевом диапазоне 100–120 слов (допустимый коридор для проверки 90–132 слова). Все 3 вопроса раскрыты подробно, с использованием причинно-следственных связей (<em>because</em>) и деталей.</em>
 </div>
 
 <h3>Разбор по критериям</h3>
@@ -603,22 +821,22 @@
     <tbody>
     <tr>
         <td><strong>К1.</strong> Решение коммуникативной задачи</td>
-        <td>Все 5 аспектов раскрыты: 3 ответа на вопросы даны, благодарность и надежда на контакты есть, стиль неофициальный, обращение и подпись в правильной форме.</td>
+        <td>Все 5 аспектов раскрыты: даны полные и точные ответы на 3 вопроса, есть благодарность и надежда на будущие контакты, выдержан неофициальный стиль, обращение и подпись оформлены верно.</td>
         <td><strong>3 / 3</strong></td>
     </tr>
     <tr>
         <td><strong>К2.</strong> Организация текста</td>
-        <td>Текст логичен, разделён на абзацы, использованы средства связи (<em>Well, As for my hobbies, Finally, Anyway</em>), обращение/завершающая фраза/подпись — каждое с новой строки. Ошибок нет.</td>
+        <td>Текст логичен, чётко разделён на абзацы. Использованы средства логической связи (<em>Well, As for my hobbies, Finally</em>). Обращение, завершающая фраза и подпись написаны с новой строки. Ошибок нет.</td>
         <td><strong>2 / 2</strong></td>
     </tr>
     <tr>
         <td><strong>К3.</strong> Лексико-грамматическое оформление</td>
-        <td>Лексика и грамматика соответствуют уровню A2. Ошибок нет.</td>
+        <td>Лексика и грамматика полностью соответствуют уровню А2. Использованы разнообразные конструкции (<em>am really into, helps me dream about</em>). Ошибок нет.</td>
         <td><strong>3 / 3</strong></td>
     </tr>
     <tr>
         <td><strong>К4.</strong> Орфография и пунктуация</td>
-        <td>Ошибок нет. Запятые после обращения и завершающей фразы стоят верно.</td>
+        <td>Орфографических и пунктуационных ошибок нет. Запятые после обращения и завершающей фразы стоят верно, точка после подписи отсутствует.</td>
         <td><strong>2 / 2</strong></td>
     </tr>
     <tr class="total-row">
@@ -628,12 +846,124 @@
     </tbody>
 </table>
 
-<h2>Официальный документ</h2>
+<h2>Бланк эксперта: лист оценивания задания 35</h2>
+
+<div class="info-box">
+    <strong>Как пользоваться бланком:</strong> в пустых клетках справа эксперт отмечает допущенные ошибки или выставленные баллы по каждому аспекту. Строки с серым фоном — итоговые баллы по критерию. Работа оценивается только при условии, что объём письма находится в диапазоне <strong>90–132 слова</strong>.
+</div>
+
+<h2>Бланк эксперта: лист оценивания задания 35</h2>
+
+<div class="info-box">
+    <strong>Как пользоваться бланком:</strong> в пустых клетках справа эксперт отмечает допущенные ошибки или выставленные баллы по каждому аспекту. Строки с серым фоном — итоговые баллы по критерию. Работа оценивается только при условии, что объём письма находится в диапазоне <strong>90–132 слова</strong>.
+</div>
+
+<table class="expert-blank">
+    <thead>
+    <tr>
+        <th colspan="2" class="vol">Объём высказывания соответствует поставленной задаче: 90–132 слова</th>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td rowspan="5" class="section-label">1. Решение коммуникативной задачи</td>
+        <td class="desc"><strong>Аспект 1.</strong> Ответ на вопрос 1 дан</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc"><strong>Аспект 2.</strong> Ответ на вопрос 2 дан</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc"><strong>Аспект 3.</strong> Ответ на вопрос 3 дан</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc"><strong>Аспект 4.</strong> Нормы вежливости соблюдены: благодарность за полученное письмо или/и выражение положительных эмоций от его получения, надежда на последующие контакты</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc"><strong>Аспект 5.</strong> Стилевое оформление выбрано правильно: обращение, завершающая фраза, подпись автора (только имя) в соответствии с неофициальным стилем</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr class="total-row">
+        <td colspan="2">ИТОГОВЫЙ БАЛЛ (максимальный балл – 3)</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td rowspan="6" class="section-label">2. Организация</td>
+        <td class="desc">Логичность</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc">Деление на абзацы</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc">Средства логической связи</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc bold-item">Обращение на отдельной строке</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc bold-item">Завершающая фраза на отдельной строке</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc bold-item">Подпись на отдельной строке</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr class="total-row">
+        <td colspan="2">ИТОГОВЫЙ БАЛЛ (максимальный балл – 2)</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td colspan="2" class="desc"><strong>3.</strong> Лексико-грамматическое оформление (максимальный балл – 3)</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td colspan="2" class="desc"><strong>4.</strong> Орфография и пунктуация (максимальный балл – 2)</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr class="grand-total">
+        <td colspan="2">ИТОГО</td>
+        <td class="mark" style="background-color:#ffffff;"></td><td class="mark" style="background-color:#ffffff;"></td>
+        <td class="mark" style="background-color:#ffffff;"></td><td class="mark" style="background-color:#ffffff;"></td>
+        <td class="mark" style="background-color:#ffffff;"></td><td class="mark" style="background-color:#ffffff;"></td>
+        <td class="mark" style="background-color:#ffffff;"></td><td class="mark" style="background-color:#ffffff;"></td>
+    </tr>
+    </tbody>
+</table>
+
+<h2>Официальные документы ФИПИ</h2>
 
 <div class="link-box">
-    📄 <strong>Источник:</strong> Методические материалы ФИПИ для предметных комиссий ОГЭ 2025. Английский язык (письменная часть).<br><br>
-    🔗 <a href="https://doc.fipi.ru/oge/dlya-predmetnyh-komissiy-subektov-rf/2025/mr_oge_angl_pism_2025.pdf" target="_blank">https://doc.fipi.ru/oge/dlya-predmetnyh-komissiy-subektov-rf/2025/mr_oge_angl_pism_2025.pdf</a><br><br>
-    <em>Критерии оценивания задания 35 — см. стр. 96–99, Приложения 1 и 2.</em>
+    📄 <strong>Источник 1:</strong> Методические рекомендации для предметных комиссий ОГЭ 2025. Английский язык (письменная часть). Критерии оценивания задания 35 — стр. 96–99.<br><br>
+    🔗 <a href="https://doc.fipi.ru/oge/dlya-predmetnyh-komissiy-subektov-rf/2025/mr_oge_angl_pism_2025.pdf" target="_blank">https://doc.fipi.ru/oge/dlya-predmetnyh-komissiy-subektov-rf/2025/mr_oge_angl_pism_2025.pdf</a>
+</div>
+
+<div class="link-box">
+    📄 <strong>Источник 2:</strong> Методические рекомендации обучающимся по организации самостоятельной подготовки к ОГЭ 2026. Английский язык. Раздел «Рекомендации по выполнению задания 35» — список допустимых фраз и образец оформления.<br><br>
+    🔗 <a href="https://doc.fipi.ru/navigator-podgotovki/navigator-oge/MR_angl_yaz_oge_2026.pdf" target="_blank">https://doc.fipi.ru/navigator-podgotovki/navigator-oge/MR_angl_yaz_oge_2026.pdf</a>
 </div>
 
 </body>
