@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eating Out - Grammar Practice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FAF7F2;
+            color: #2D2D2D;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #E8E4DF;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #2D2D2D;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .header .subtitle {
+            font-size: 16px;
+            color: #8B8680;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #2D2D2D;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title .number {
+            background: #D4A5A5;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .rule-box {
+            background: #F9F6F1;
+            border-left: 4px solid #D4A5A5;
+            padding: 25px 30px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 30px;
+        }
+
+        .rule-box h3 {
+            font-size: 18px;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .rule-box .rule-item {
+            margin-bottom: 12px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .rule-box .rule-item strong {
+            color: #8B6F6F;
+            font-weight: 600;
+        }
+
+        .rule-box .example {
+            font-style: italic;
+            color: #6B6B6B;
+            margin-left: 20px;
+            margin-top: 5px;
+        }
+
+        .exercise {
+            background: #FFFFFF;
+            border: 1px solid #E8E4DF;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .exercise-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2D2D2D;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .exercise-item {
+            margin-bottom: 15px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .exercise-item .gap {
+            display: inline-block;
+            min-width: 80px;
+            border-bottom: 2px solid #D4A5A5;
+            margin: 0 5px;
+        }
+
+        .speaking {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .speaking-card {
+            background: linear-gradient(135deg, #F9F6F1 0%, #F0EBE3 100%);
+            border-radius: 12px;
+            padding: 25px;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .speaking-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .speaking-card .icon {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .speaking-card .label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #8B6F6F;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .speaking-card .question {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+        }
+
+        .speaking-card .focus {
+            background: #FFFFFF;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #8B6F6F;
+            font-weight: 500;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #E8E4DF;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: #2D2D2D;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            color: #8B8680;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .speaking-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Eating Out</h1>
+        <div class="subtitle">Grammar Practice</div>
+    </div>
+
+    <!-- SECTION 1: ARTICLES -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">1</div>
+            <div>Articles: a / an / the</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>Quick Rules</h3>
+            <div class="rule-item">
+                <strong>a / an</strong> — any one item from a group (first mention, general)
+                <div class="example">I'd like <em>a</em> pizza. (any pizza)</div>
+            </div>
+            <div class="rule-item">
+                <strong>the</strong> — specific item (known to both, unique, second mention)
+                <div class="example">I'd like <em>the</em> pizza with mushrooms. (that specific one)</div>
+            </div>
+            <div class="rule-item">
+                <strong>no article</strong> — general concepts, meals, places (in some cases)
+                <div class="example">I love <em>pizza</em>. / Let's go to <em>school</em>.</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Exercise 1: Fill in a/an/the or leave blank</div>
+            <div class="exercise-item">1. Penny can play <span class="gap"></span> piano.</div>
+            <div class="exercise-item">2. <span class="gap"></span> Smiths left for their annual holiday to <span class="gap"></span> USA from <span class="gap"></span> Heathrow Airport.</div>
+            <div class="exercise-item">3. My parents go to <span class="gap"></span> cinema once <span class="gap"></span> week.</div>
+            <div class="exercise-item">4. While we were in <span class="gap"></span> Paris, we went on <span class="gap"></span> boat trip down <span class="gap"></span> River Seine.</div>
+            <div class="exercise-item">5. Emma won't be coming to <span class="gap"></span> party. She has got <span class="gap"></span> really bad cold.</div>
+            <div class="exercise-item">6. When <span class="gap"></span> car crashed it was travelling at 100 miles <span class="gap"></span> hour.</div>
+        </div>
+
+        <div class="speaking">
+            <div class="speaking-card">
+                <div class="icon">💬</div>
+                <div class="label">Personal</div>
+                <div class="question">Think about your last meal at a restaurant. What did you order? Was it a popular dish or something unusual?</div>
+                <div class="focus">🎯 Use: a/an/the</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🌍</div>
+                <div class="label">General</div>
+                <div class="question">Many teenagers say that the food at school canteens is terrible. Do you agree? What would you change about the menu?</div>
+                <div class="focus">🎯 Use: a/an/the</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 2: QUANTIFIERS -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">2</div>
+            <div>Quantifiers: much / many / few / little / a lot of</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>Quick Rules</h3>
+            <div class="rule-item">
+                <strong>much</strong> — uncountable nouns (questions & negatives)
+                <div class="example">How <em>much</em> money do you spend?</div>
+            </div>
+            <div class="rule-item">
+                <strong>many</strong> — countable nouns (questions & negatives)
+                <div class="example">How <em>many</em> friends do you have?</div>
+            </div>
+            <div class="rule-item">
+                <strong>a lot of</strong> — both (affirmative)
+                <div class="example">I have <em>a lot of</em> homework.</div>
+            </div>
+            <div class="rule-item">
+                <strong>few</strong> — countable (not many, almost none)
+                <div class="example"><em>Few</em> people came to the party.</div>
+            </div>
+            <div class="rule-item">
+                <strong>little</strong> — uncountable (not much, almost none)
+                <div class="example">I have <em>little</em> time.</div>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Exercise 2: Choose the correct option</div>
+            <div class="exercise-item">1. Teen girls spend <strong>a lot of / a little</strong> money on clothes.</div>
+            <div class="exercise-item">2. <strong>Very few / Very little</strong> boys spend money on jewellery.</div>
+            <div class="exercise-item">3. Girls spend as <strong>much / few</strong> money on lunch as boys.</div>
+            <div class="exercise-item">4. Teen girls buy very <strong>few / little</strong> video games.</div>
+            <div class="exercise-item">5. Boys don't buy as <strong>many / much</strong> sweets as girls do.</div>
+        </div>
+
+        <div class="speaking">
+            <div class="speaking-card">
+                <div class="icon">💬</div>
+                <div class="label">Personal</div>
+                <div class="question">How much junk food do you eat in a week? Do you try to eat healthy food?</div>
+                <div class="focus">🎯 Use: much/many/a lot of/little</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🌍</div>
+                <div class="label">General</div>
+                <div class="question">According to surveys, very few teenagers cook for themselves, and a lot of them spend too much money on snacks. Why do you think this is?</div>
+                <div class="focus">🎯 Use: much/many/a lot of/little</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="logo">Daria<span>Blomma</span></div>
+    </div>
+</div>
+</body>
+</html>
