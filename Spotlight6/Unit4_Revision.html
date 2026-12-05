@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Lifestyle — Grammar Practice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FAF7F2;
+            color: #2D2D2D;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #F5D5B5;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #2D2D2D;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .header .subtitle {
+            font-size: 16px;
+            color: #8B8680;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #2D2D2D;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title .number {
+            background: #E8833A;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .rule-box {
+            background: #FFF5EB;
+            border-left: 4px solid #E8833A;
+            padding: 25px 30px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 30px;
+        }
+
+        .rule-box h3 {
+            font-size: 18px;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .rule-box .rule-item {
+            margin-bottom: 12px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .rule-box .rule-item strong {
+            color: #C4652A;
+            font-weight: 600;
+        }
+
+        .rule-box .example {
+            font-style: italic;
+            color: #6B6B6B;
+            margin-left: 20px;
+            margin-top: 5px;
+        }
+
+        .exercise {
+            background: #FFFFFF;
+            border: 1px solid #F5D5B5;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .exercise-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2D2D2D;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .exercise-item {
+            margin-bottom: 15px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .exercise-item .gap {
+            display: inline-block;
+            min-width: 80px;
+            border-bottom: 2px solid #E8833A;
+            margin: 0 5px;
+        }
+
+        .text-block {
+            background: #FFF5EB;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .text-block .gap-verb {
+            display: inline-block;
+            min-width: 100px;
+            border-bottom: 2px solid #E8833A;
+            margin: 0 3px;
+            font-weight: 500;
+        }
+
+        .text-block .gap-suffix {
+            display: inline-block;
+            min-width: 90px;
+            border-bottom: 2px dashed #C4652A;
+            margin: 0 3px;
+            font-weight: 600;
+            color: #C4652A;
+        }
+
+        .text-block .gap-adverb {
+            display: inline-block;
+            min-width: 80px;
+            border-bottom: 2px dotted #8B8680;
+            margin: 0 3px;
+            font-style: italic;
+        }
+
+        .legend {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+            font-size: 13px;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .legend-line {
+            width: 30px;
+            height: 2px;
+        }
+
+        .legend-line.solid {
+            background: #E8833A;
+        }
+
+        .legend-line.dashed {
+            border-top: 2px dashed #C4652A;
+            height: 0;
+        }
+
+        .legend-line.dotted {
+            border-top: 2px dotted #8B8680;
+            height: 0;
+        }
+
+        .speaking {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .speaking-card {
+            background: linear-gradient(135deg, #FFF5EB 0%, #FDEBD0 100%);
+            border-radius: 12px;
+            padding: 25px;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .speaking-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .speaking-card .icon {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .speaking-card .label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #C4652A;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .speaking-card .question {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+        }
+
+        .speaking-card .focus {
+            background: #FFFFFF;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #C4652A;
+            font-weight: 500;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #F5D5B5;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: #2D2D2D;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            color: #8B8680;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .speaking-card:hover {
+                transform: none;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 25px;
+            }
+            .header h1 {
+                font-size: 32px;
+            }
+            .speaking {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Healthy Lifestyle</h1>
+        <div class="subtitle">Present Simple · Adverbs · Adjective Suffixes</div>
+    </div>
+
+    <!-- SECTION 1: LEAD-IN -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">1</div>
+            <div>Lead-in: How Healthy Are You?</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Discuss the questions</div>
+            <div class="exercise-item">1. How many hours of sleep do you usually get? Is it enough?</div>
+            <div class="exercise-item">2. How often do you eat vegetables and fruit?</div>
+            <div class="exercise-item">3. Do you exercise or keep fit regularly? What do you do?</div>
+            <div class="exercise-item">4. On a scale from 1 to 10, how healthy is your lifestyle? Why?</div>
+        </div>
+    </div>
+
+    <!-- SECTION 2: READING + GRAMMAR -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">2</div>
+            <div>Read & Complete: Alex's Day</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>Task Instructions</h3>
+            <div class="rule-item">
+                <strong>Solid line</strong> — put the verb in Present Simple (don't forget <em>-s</em>!)
+                <div class="example">He <em>(wake up)</em> → He <em>wakes up</em></div>
+            </div>
+            <div class="rule-item">
+                <strong>Dashed line</strong> — add the correct suffix (-ful, -ing, -less, -able, -ic, -ive) to the root word
+                <div class="example"><em>(WONDER)</em> → <em>wonderful</em></div>
+            </div>
+            <div class="rule-item">
+                <strong>Dotted line</strong> — put the adverb of frequency in the correct place (before the verb / after <em>to be</em>)
+                <div class="example">He <em>(usually)</em> eats → He <em>usually</em> eats</div>
+            </div>
+        </div>
+
+        <div class="text-block">
+            <div class="legend">
+                <div class="legend-item"><div class="legend-line solid"></div> Verb</div>
+                <div class="legend-item"><div class="legend-line dashed"></div> Suffix</div>
+                <div class="legend-item"><div class="legend-line dotted"></div> Adverb</div>
+            </div>
+
+            Meet Alex. He is a 14-year-old schoolboy who wants to keep fit. His day starts early. He always <span class="gap-verb">(wake up)</span> at 6:30 AM and <span class="gap-verb">(get dressed)</span> quickly. Then he <span class="gap-adverb">(usually)</span> <span class="gap-verb">(have)</span> a breakfast full of vegetables and fruit. He thinks it is <span class="gap-suffix">(ENJOY)</span> and <span class="gap-suffix">(DELICIOUS)</span>, and it gives him a lot of <span class="gap-suffix">(ENERGY)</span>.
+
+            After school, Alex <span class="gap-verb">(do)</span> his homework first. Then he <span class="gap-adverb">(often)</span> <span class="gap-verb">(go)</span> to the sports club. He <span class="gap-verb">(exercise)</span> three times a week because he wants to be <span class="gap-suffix">(ACT)</span> and strong. His favourite sport is swimming — he finds it <span class="gap-suffix">(EXCITE)</span> and <span class="gap-suffix">(RELAX)</span> at the same time.
+
+            But Alex is not perfect. He <span class="gap-adverb">(sometimes)</span> <span class="gap-verb">(eat)</span> junk food with his friends. He knows it is <span class="gap-suffix">(USE)</span> and even <span class="gap-suffix">(HARM)</span>, but he can't resist. His mum says his room is always <span class="gap-suffix">(MESS)</span> — socks on the floor, books everywhere. She calls it <span class="gap-suffix">(END)</span> chaos!
+
+            In the evening, Alex <span class="gap-adverb">(rarely)</span> <span class="gap-verb">(watch)</span> TV. He prefers reading or listening to music. He <span class="gap-verb">(usually)</span> <span class="gap-verb">(go)</span> to bed at 10 PM. He believes that a good sleep is <span class="gap-suffix">(WONDER)</span> for your health.
+
+            Alex's best friend is Tom. Tom is a <span class="gap-suffix">(HERO)</span> for Alex because he is a young gymnast. Tom trains every day and never misses a session. Alex thinks Tom's discipline is truly <span class="gap-suffix">(IMPRESS)</span>.
+
+            What about you? Is your lifestyle similar to Alex's?
+        </div>
+    </div>
+
+    <!-- SECTION 3: QUESTIONS TO THE TEXT -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">3</div>
+            <div>Questions to the Text</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Ask questions about Alex's routine</div>
+            <div class="exercise-item">1. What time <span class="gap"></span>?</div>
+            <div class="exercise-item">2. How often <span class="gap"></span>?</div>
+            <div class="exercise-item">3. Why <span class="gap"></span>?</div>
+            <div class="exercise-item">4. What <span class="gap"></span>?</div>
+            <div class="exercise-item">5. Who <span class="gap"></span>?</div>
+        </div>
+    </div>
+
+    <!-- SECTION 4: SPEAKING -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">4</div>
+            <div>Speaking: You vs Alex</div>
+        </div>
+
+        <div class="speaking">
+            <div class="speaking-card">
+                <div class="icon">⏰</div>
+                <div class="label">Daily Routine</div>
+                <div class="question">What time do you usually get up, and how is it different from Alex?</div>
+                <div class="focus">🎯 Use: adverbs of frequency + Present Simple</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🏃</div>
+                <div class="label">Exercise</div>
+                <div class="question">How often do you exercise or keep fit? Is it enough?</div>
+                <div class="focus">🎯 Use: how often + adverbs</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">⚖️</div>
+                <div class="label">Habits</div>
+                <div class="question">What is one <em>useless</em> habit you have, and what is one <em>wonderful</em> habit you want to start?</div>
+                <div class="focus">🎯 Use: adjectives with suffixes</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">💭</div>
+                <div class="label">Opinion</div>
+                <div class="question">Do you think Alex's routine is <em>impressive</em> or <em>boring</em>? Why?</div>
+                <div class="focus">🎯 Use: because + adjective</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🌙</div>
+                <div class="label">Evening</div>
+                <div class="question">What do you usually do before you go to bed, and is it healthy or harmful?</div>
+                <div class="focus">🎯 Use: adverbs + adjectives with suffixes</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🎯</div>
+                <div class="label">Wrap-up</div>
+                <div class="question">Name 3 things from the text that are also true about you.</div>
+                <div class="focus">🎯 Use: full sentences with adverbs</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="logo">Daria<span>Blomma</span></div>
+    </div>
+</div>
+</body>
+</html>

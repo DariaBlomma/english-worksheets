@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questions in Present Simple — Grammar Practice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FAF7F2;
+            color: #2D2D2D;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 45px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #F5D5B5;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            color: #2D2D2D;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .header .subtitle {
+            font-size: 15px;
+            color: #8B8680;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section {
+            margin-bottom: 45px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            color: #2D2D2D;
+            margin-bottom: 22px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title .number {
+            background: #E8833A;
+            color: white;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 19px;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .rule-box {
+            background: #FFF5EB;
+            border-left: 4px solid #E8833A;
+            padding: 22px 28px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 28px;
+        }
+
+        .rule-box h3 {
+            font-size: 17px;
+            color: #2D2D2D;
+            margin-bottom: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .rule-item {
+            margin-bottom: 14px;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .rule-item .type {
+            font-weight: 600;
+            color: #C4652A;
+        }
+
+        .rule-item .formula {
+            background: #FFFFFF;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            color: #2D2D2D;
+        }
+
+        .rule-item .highlight {
+            background: #E8833A;
+            color: white;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+
+        .rule-item .example {
+            font-style: italic;
+            color: #6B6B6B;
+            margin-left: 20px;
+            margin-top: 4px;
+            font-size: 13px;
+        }
+
+        .rule-box .alert {
+            margin-top: 16px;
+            padding-top: 14px;
+            border-top: 1px dashed #F5D5B5;
+        }
+
+        .exercise {
+            background: #FFFFFF;
+            border: 1px solid #F5D5B5;
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 28px;
+        }
+
+        .exercise-title {
+            font-size: 15px;
+            font-weight: 600;
+            color: #2D2D2D;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .exercise-item {
+            margin-bottom: 14px;
+            font-size: 14px;
+            line-height: 1.8;
+            padding-bottom: 14px;
+            border-bottom: 1px dotted #F5D5B5;
+        }
+
+        .exercise-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .word-chain {
+            display: inline-block;
+            background: #FFF5EB;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+            color: #C4652A;
+            font-weight: 500;
+            margin-left: 8px;
+        }
+
+        .answer-line {
+            display: block;
+            margin-top: 6px;
+            border-bottom: 2px solid #E8833A;
+            min-height: 22px;
+        }
+
+        .answer-line.short {
+            display: inline-block;
+            min-width: 120px;
+            border-bottom: 2px solid #E8833A;
+            margin: 0 5px;
+        }
+
+        .bold-part {
+            font-weight: 700;
+            color: #C4652A;
+            background: #FFF5EB;
+            padding: 1px 5px;
+            border-radius: 3px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px solid #F5D5B5;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: #2D2D2D;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            color: #8B8680;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+                padding: 30px;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 25px;
+            }
+            .header h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Questions in Present Simple</h1>
+        <div class="subtitle">All Types · Adverbs of Frequency</div>
+    </div>
+
+    <!-- RULES -->
+    <div class="rule-box">
+        <h3>The Golden Rules</h3>
+        <div class="rule-item">
+            <span class="type">• Wh- Questions:</span>
+            <span class="formula">Question Word + <span class="highlight">do/does</span> + subject + <span class="highlight">verb</span>?</span>
+            <div class="example">What time does the bus leave?</div>
+        </div>
+        <div class="rule-item">
+            <span class="type">• Yes/No Questions:</span>
+            <span class="formula"><span class="highlight">Do/Does</span> + subject + <span class="highlight">verb</span>?</span>
+            <div class="example">Does your father work here?</div>
+        </div>
+        <div class="rule-item">
+            <span class="type">• Tag Questions:</span>
+            <span class="formula">Positive statement + , <span class="highlight">don't/doesn't</span> + subject?</span>
+            <div class="example">She drives carefully, doesn't she?</div>
+        </div>
+        <div class="rule-item alert">
+            <span class="type">⚠️ Subject Questions (Who/What):</span>
+            <span class="formula">Question Word + <span class="highlight">verb (-s)</span> + ...?</span>
+            <div class="example">No do/does needed! Example: Who checks the tickets?</div>
+        </div>
+    </div>
+
+    <!-- EXERCISE 1 -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">1</div>
+            <div>Put the words in the correct order</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Build a question from the word chain. The verb is always in the infinitive.</div>
+
+            <div class="exercise-item">
+                1. <span class="word-chain">you / usually / do / get up / early / ?</span>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                2. <span class="word-chain">often / how / does / she / exercise / ?</span>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                3. <span class="word-chain">they / do / never / junk food / eat / ?</span>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                4. <span class="word-chain">your brother / does / how often / keep fit / ?</span>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                5. <span class="word-chain">vegetables / does / always / she / eat / ?</span>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                6. <span class="word-chain">you / do / sometimes / watch / TV / late / ?</span>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                7. <span class="word-chain">what time / does / he / usually / go to bed / ?</span>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                8. <span class="word-chain">your parents / do / rarely / cook / dinner / ?</span>
+                <span class="answer-line"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXERCISE 2 -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">2</div>
+            <div>Complete the tag question</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Add the correct tag to each statement. Watch the polarity (+/−)!</div>
+
+            <div class="exercise-item">
+                1. Alex exercises every day, <span class="answer-line short"></span>?
+            </div>
+
+            <div class="exercise-item">
+                2. You usually eat vegetables, <span class="answer-line short"></span>?
+            </div>
+
+            <div class="exercise-item">
+                3. She never watches TV late, <span class="answer-line short"></span>?
+            </div>
+
+            <div class="exercise-item">
+                4. They keep fit regularly, <span class="answer-line short"></span>?
+            </div>
+
+            <div class="exercise-item">
+                5. He always gets up early, <span class="answer-line short"></span>?
+            </div>
+
+            <div class="exercise-item">
+                6. We rarely eat junk food, <span class="answer-line short"></span>?
+            </div>
+        </div>
+    </div>
+
+    <!-- EXERCISE 3 -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">3</div>
+            <div>Ask a question to the bold part</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Choose the right question word. Watch out for Subject Questions (Who/What) — no do/does!</div>
+
+            <div class="exercise-item">
+                1. He <span class="bold-part">never</span> eats junk food.
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                2. She exercises <span class="bold-part">three times a week</span>.
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                3. <span class="bold-part">Tom</span> checks the tickets.
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                4. They go to bed <span class="bold-part">at 10 PM</span>.
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                5. He eats vegetables <span class="bold-part">because they are healthy</span>.
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                6. <span class="bold-part">His mum</span> cooks dinner.
+                <span class="answer-line"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- EXERCISE 4 -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">4</div>
+            <div>Translate into English</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Use all types of questions and adverbs of frequency.</div>
+
+            <div class="exercise-item">
+                1. Как часто ты занимаешься спортом?
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                2. Ты обычно ложишься поздно, не так ли?
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                3. Кто следит за режимом?
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                4. Она всегда ест овощи?
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                5. Они редко смотрят телевизор по вечерам, не так ли?
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                6. Во сколько он обычно встаёт?
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                7. Почему ты никогда не ешь фастфуд?
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                8. Твой брат часто тренируется, не так ли?
+                <span class="answer-line"></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="logo">Daria<span>Blomma</span></div>
+    </div>
+</div>
+</body>
+</html>
