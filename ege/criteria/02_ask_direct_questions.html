@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЕГЭ Устная часть — Задание 2: Условный диалог-расспрос</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c2c2c;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f4f6fa;
+        }
+
+        h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: normal;
+            background-color: #ffffff;
+            border-radius: 4px;
+            border-bottom: 3px solid #003366;
+        }
+
+        h2 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 22px;
+            font-weight: normal;
+            border-left: 4px solid #003366;
+            padding-left: 15px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color: #f8fafd;
+            border-radius: 0 4px 4px 0;
+        }
+
+        h3 {
+            font-family: 'Segoe UI', sans-serif;
+            color: #003366;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #c8d1e0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 15px;
+            background-color: #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.08);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e8edf5;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #003366;
+            color: #ffffff;
+            font-weight: 600;
+            border-bottom: none;
+            letter-spacing: 0.5px;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafd;
+        }
+
+        tbody tr:hover {
+            background-color: #eef3fb;
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: #003366;
+        }
+
+        .criteria-card {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .criteria-card h3 {
+            margin-top: 0;
+            border-bottom: none;
+            color: #003366;
+            font-size: 16px;
+        }
+
+        .criteria-card .points {
+            display: inline-block;
+            background-color: #003366;
+            color: #ffffff;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+
+        .criteria-card ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 15px 0 0 0;
+        }
+
+        .criteria-card li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+            font-size: 14.5px;
+            border-bottom: 1px solid #f4f6fa;
+        }
+
+        .criteria-card li:last-child {
+            border-bottom: none;
+        }
+
+        .criteria-card li::before {
+            content: "▸";
+            position: absolute;
+            left: 8px;
+            color: #004080;
+            font-weight: bold;
+        }
+
+        .criteria-card li strong {
+            color: #003366;
+        }
+
+        .info-box {
+            background-color: #f8fafd;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #004080;
+            font-size: 15px;
+        }
+
+        .info-box strong {
+            color: #003366;
+        }
+
+        .warning-box {
+            background-color: #fff8f0;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #c47a4a;
+            font-size: 15px;
+        }
+
+        .warning-box strong {
+            color: #8a4f22;
+        }
+
+        .sample-text {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            font-family: 'Georgia', serif;
+            font-size: 16px;
+            line-height: 2.0;
+            color: #2c2c2c;
+        }
+
+        .sample-text .wrong {
+            color: #b03030;
+            text-decoration: line-through;
+        }
+
+        .sample-text .right {
+            font-weight: bold;
+            color: #003366;
+        }
+
+        .source-note {
+            font-size: 13px;
+            color: #6b7b8d;
+            font-style: italic;
+            margin-top: 10px;
+            padding: 8px 12px;
+            background-color: #f4f6fa;
+            border-radius: 3px;
+            border-left: 3px solid #8fa4c4;
+        }
+
+        .link-box {
+            background-color: #ffffff;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin: 25px 0;
+            border: 1px dashed #004080;
+            font-size: 15px;
+        }
+
+        .link-box a {
+            color: #004080;
+            text-decoration: none;
+            font-weight: 600;
+            word-break: break-all;
+        }
+
+        .link-box a:hover {
+            text-decoration: underline;
+            color: #003366;
+        }
+    </style>
+</head>
+<body>
+
+<h1>ЕГЭ Устная часть — Задание 2<br>«Условный диалог-расспрос»</h1>
+
+<div class="info-box">
+    <strong>Краткое ТЗ:</strong> Ознакомившись с рекламным объявлением (картинка + слоган) и четырьмя опорными словами, задать <strong>четыре прямых вопроса</strong>, чтобы узнать информацию.<br>
+    <strong>Время:</strong> 1,5 минуты на подготовку (про себя) + 20 секунд на каждый вопрос.<br>
+    <strong>Цель:</strong> Спросят ровно то, на что указывает опорное слово. Формулировка из демоверсии: <em>«In 1.5 minutes you are to ask four direct questions... You have 20 seconds to ask each question»</em>.
+</div>
+
+<table>
+    <thead>
+    <tr>
+        <th>Параметр</th>
+        <th>Значение</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>Номер задания в КИМ</td>
+        <td>Устная часть, Задание 2</td>
+    </tr>
+    <tr>
+        <td>Опора</td>
+        <td>Рекламное объявление (визуальная опора) + 4 опорных слова</td>
+    </tr>
+    <tr>
+        <td>Количество вопросов</td>
+        <td>4 прямых вопроса</td>
+    </tr>
+    <tr>
+        <td>Уровень сложности</td>
+        <td>Базовый</td>
+    </tr>
+    <tr>
+        <td>Время на подготовку / ответ</td>
+        <td>1,5 минуты / 20 секунд на каждый вопрос</td>
+    </tr>
+    <tr>
+        <td style="font-weight: 700; color: #003366; font-size: 16px; border-top: 2px solid #003366;">Максимальный первичный балл</td>
+        <td style="font-weight: 700; color: #003366; font-size: 16px; border-top: 2px solid #003366;">4 балла (по 1 за каждый вопрос)</td>
+    </tr>
+    </tbody>
+</table>
+
+<div class="warning-box">
+    <strong>Внимание, расхождение в документах ФИПИ:</strong> в Приложении 2 методических рекомендаций 2026 (и для обучающихся, и для предметных комиссий) в критериях задания 2 до сих пор напечатано «максимум 5 баллов, пять задаваемых вопросов» — это остаток формата до 2022 года. Демоверсия 2026/2027 и аналитические материалы ФИПИ однозначно фиксируют <strong>4 вопроса и 4 балла</strong>. Ученику готовиться нужно к четырём вопросам.
+</div>
+
+<h2>Критерии оценивания (официальная формулировка)</h2>
+
+<div class="criteria-card">
+    <h3>Каждый вопрос оценивается отдельно <span class="points">макс. 1 балл</span></h3>
+    <ul>
+        <li><strong>1 балл:</strong> вопрос по содержанию отвечает поставленной задаче; имеет правильную грамматическую форму <strong>прямого вопроса</strong>; возможные фонетические и лексические погрешности не затрудняют восприятия.</li>
+        <li><strong>0 баллов:</strong> вопрос не задан, ИЛИ по содержанию не отвечает поставленной задаче, ИЛИ не имеет правильной грамматической формы прямого вопроса, ИЛИ фонетические и лексические ошибки препятствуют коммуникации.</li>
+    </ul>
+</div>
+
+<h2>Алгоритм подготовки (1,5 минуты)</h2>
+
+<div class="info-box">
+    <strong>Что делать, пока идёт таймер подготовки:</strong>
+    <ol style="margin-top: 10px; padding-left: 20px;">
+        <li><strong>Прочитай объявление и определи название места/организации</strong> (оно ясно из картинки и слогана, даже если не написано в инструкции). Это название пригодится в первом вопросе.</li>
+        <li><strong>Посмотри на опорные слова</strong> и для каждого реши тип вопроса: общий (<em>Do you...? Is there...?</em>) или специальный (<em>Where...? How much...? What...?</em>).</li>
+        <li><strong>Составь про себя все 4 вопроса целиком</strong> — до того, как заговорит таймер ответа.</li>
+        <li><strong>Проверь порядок слов:</strong> вспомогательный глагол + подлежащее + смысловой глагол. Никаких «Could you tell me...» и «What about...» — только прямая форма.</li>
+        <li><strong>Держи в голове артикли:</strong> спрашиваешь про конкретную организацию из объявления — ставь <em>the</em>.</li>
+    </ol>
+</div>
+
+<h2>Шаблоны вопросов по типичным опорным словам</h2>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Опорное слово</th>
+        <th width="42%">Безопасный шаблон</th>
+        <th width="30%">Пример</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="highlight">location</td>
+        <td>Where is the [название из объявления] located?</td>
+        <td>Where is the new clinic located?</td>
+    </tr>
+    <tr>
+        <td class="highlight">price</td>
+        <td>How much is a [услуга из объявления]? / How much does a [услуга] cost?</td>
+        <td>How much is one lesson?</td>
+    </tr>
+    <tr>
+        <td class="highlight">opening hours</td>
+        <td>What are the opening hours of the [место]?</td>
+        <td>What are the opening hours of the bookshop?</td>
+    </tr>
+    <tr>
+        <td class="highlight">public transport</td>
+        <td>What public transport can I take to get to the [место]?</td>
+        <td>What public transport can I take to get to the centre?</td>
+    </tr>
+    <tr>
+        <td class="highlight">age</td>
+        <td>What is the minimum age for joining the [клуб/курсы]?</td>
+        <td>What is the minimum age for joining the diving club?</td>
+    </tr>
+    <tr>
+        <td class="highlight">discounts</td>
+        <td>Are there any discounts for [кто из объявления]?</td>
+        <td>Are there any discounts for students?</td>
+    </tr>
+    <tr>
+        <td class="highlight">duration</td>
+        <td>How long does the [курс/экскурсия] last?</td>
+        <td>How long does the course last?</td>
+    </tr>
+    <tr>
+        <td class="highlight">booking</td>
+        <td>Do I need to book in advance?</td>
+        <td>Do I need to book in advance?</td>
+    </tr>
+    </tbody>
+</table>
+
+<h2>Типичные ошибки, ведущие к 0 баллов (из аналитических материалов ФИПИ)</h2>
+
+<div class="criteria-card">
+    <h3>Что реально теряет баллы на экзамене</h3>
+    <ul>
+        <li><strong>Артикль из объявления, перенесённый в вопрос.</strong> В рекламе «A new bookshop in your town!» — в вопросе спрашиваем про <em>конкретный</em> магазин: <span class="highlight">Where is the new bookshop located?</span> Вариант <em>Where is a new bookshop located?</em> — это вопрос о любом новом магазине, 0 баллов.</li>
+        <li><strong>Нулевой артикль из опорного слова.</strong> Опорное словосочетание <em>starting point</em> дано без артикля, но в вопросе он нужен: <span class="highlight">What is the starting point of the city tour?</span> Вариант <em>What is starting point?</em> звучит философски и не относится к ситуации — 0 баллов.</li>
+        <li><strong>Сокращённые вопросы.</strong> <em>What about the price?</em> / <em>Could you tell me about the price?</em> — это не прямая форма, 0 баллов. Только <em>direct questions</em>.</li>
+        <li><strong>Тактика «задать несколько вариантов подряд».</strong> Эксперт всегда оценивает <strong>последнюю</strong> произнесённую версию. Если первая была верной, а исправленная — нет, балл теряется.</li>
+        <li><strong>Вопрос не по задаче при опорном слове <em>minimum age</em>.</strong> <em>What is the minimum age of the trainers?</em> — неэтично и не по задаче. Нужен вопрос о возрастном ограничении для учеников/членов клуба.</li>
+        <li><strong>Первый вопрос без названия места.</strong> В вопросе о location название организации из объявления обязательно: <em>Where is the new language school located?</em>, а не абстрактное <em>Where is it located?</em></li>
+        <li><strong>Интонация.</strong> Общий вопрос — восходящая интонация, специальный — нисходящая. Монотонное «чтение» вопросов с неверной интонацией может расцениваться как погрешность, затрудняющая восприятие.</li>
+    </ul>
+</div>
+
+<h2>Пример из демоверсии с образцом ответа</h2>
+
+<div class="sample-text">
+    <p style="font-family:'Segoe UI',sans-serif; font-size:14px; color:#6b7b8d; margin-bottom:15px;">Объявление: <strong>"The best clinic in town!"</strong> Опорные слова: 1) location; 2) public transport; 3) dentist; 4) family discounts.</p>
+
+    <p>1. <span class="wrong">Where is a new clinic located?</span> → <span class="right">Where is the best clinic in town located?</span></p>
+
+    <p>2. <span class="right">What public transport can I take to get to the clinic?</span></p>
+
+    <p>3. <span class="right">Is there a dentist in your clinic?</span></p>
+
+    <p>4. <span class="right">Are there any family discounts in your clinic?</span></p>
+</div>
+
+<div class="info-box">
+    <strong>Тренировка до автоматизма:</strong> 4 опорных слова = 4 вопроса = 4 балла. Задание базовое, средний процент выполнения по ФИПИ — около 76, то есть балл здесь терять «непрощающе». Прогоняйте с учеником по 2–3 объявления за занятие, обязательно с таймером 20 секунд на вопрос и контролем артикля <em>the</em>.
+</div>
+
+<div class="link-box">
+    📄 <strong>Официальные источники ФИПИ:</strong><br><br>
+    Демоверсии, спецификации, кодификаторы (устная часть):<br>
+    🔗 <a href="https://fipi.ru/ege/demoversii-specifikacii-kodifikatory" target="_blank">https://fipi.ru/ege/demoversii-specifikacii-kodifikatory</a><br><br>
+    Методические рекомендации обучающимся (ЕГЭ 2026, раздел «Задание 2», с. 39):<br>
+    🔗 <a href="https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_angl_yaz_ege_2026.pdf" target="_blank">https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_angl_yaz_ege_2026.pdf</a><br><br>
+    Методические материалы для предметных комиссий (критерии, раздел «Говорение»):<br>
+    🔗 <a href="https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2026/angl_yaz_uch_mr_ege_2026.pdf" target="_blank">https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2026/angl_yaz_uch_mr_ege_2026.pdf</a><br><br>
+    Аналитические материалы для учителей (типичные ошибки участников ЕГЭ):<br>
+    🔗 <a href="https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/aya_mr_2026.pdf" target="_blank">https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/aya_mr_2026.pdf</a><br><br>
+    Открытый банк заданий (раздел «Говорение», диалог-расспрос):<br>
+    🔗 <a href="https://fipi.ru/ege/otkrytyy-bank-zadaniy-ege" target="_blank">https://fipi.ru/ege/otkrytyy-bank-zadaniy-ege</a>
+</div>
+
+<div class="source-note">
+    Формулировки критериев и примеры ошибок приведены по официальным документам ФИПИ (демоверсия устной части 2026, методические рекомендации для обучающихся и предметных комиссий, аналитические материалы для учителей). В 2027 году структура и содержание КИМ не менялись.
+</div>
+
+</body>
+</html>

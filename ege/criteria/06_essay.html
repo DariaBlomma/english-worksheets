@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЕГЭ — Задание 38 «Письменное высказывание с элементами рассуждения»</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c2c2c;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f4f6fa;
+        }
+
+        h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: normal;
+            background-color: #ffffff;
+            border-radius: 4px;
+            border-bottom: 3px solid #003366;
+        }
+
+        h2 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 22px;
+            font-weight: normal;
+            border-left: 4px solid #003366;
+            padding-left: 15px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color: #f8fafd;
+            border-radius: 0 4px 4px 0;
+        }
+
+        h3 {
+            font-family: 'Segoe UI', sans-serif;
+            color: #003366;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #c8d1e0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 15px;
+            background-color: #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.08);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e8edf5;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #003366;
+            color: #ffffff;
+            font-weight: 600;
+            border-bottom: none;
+            letter-spacing: 0.5px;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafd;
+        }
+
+        tbody tr:hover {
+            background-color: #eef3fb;
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: #003366;
+        }
+
+        .criteria-card {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .criteria-card h3 {
+            margin-top: 0;
+            border-bottom: none;
+            color: #003366;
+            font-size: 16px;
+        }
+
+        .criteria-card .points {
+            display: inline-block;
+            background-color: #003366;
+            color: #ffffff;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+
+        .criteria-card ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 15px 0 0 0;
+        }
+
+        .criteria-card li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+            font-size: 14.5px;
+            border-bottom: 1px solid #f4f6fa;
+        }
+
+        .criteria-card li:last-child {
+            border-bottom: none;
+        }
+
+        .criteria-card li::before {
+            content: "▸";
+            position: absolute;
+            left: 8px;
+            color: #004080;
+            font-weight: bold;
+        }
+
+        .criteria-card li strong {
+            color: #003366;
+        }
+
+        .task-block {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border: 1px solid #d8e0ec;
+            border-left: 5px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .task-block h3 {
+            margin-top: 0;
+            border-bottom: none;
+            color: #003366;
+            font-size: 16px;
+        }
+
+        .email-stimulus {
+            background-color: #f4f6fa;
+            padding: 18px 22px;
+            border-radius: 4px;
+            border-left: 3px solid #004080;
+            margin: 15px 0;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .email-stimulus .header {
+            color: #003366;
+            font-size: 13px;
+            margin-bottom: 10px;
+            font-family: 'Courier New', monospace;
+        }
+
+        .email-stimulus .body {
+            font-style: italic;
+            color: #444;
+        }
+
+        .email-stimulus .questions {
+            font-weight: 600;
+            color: #003366;
+            font-style: normal;
+        }
+
+        .email-stimulus .instruction {
+            margin-top: 12px;
+            font-weight: 600;
+            color: #004080;
+            font-style: normal;
+            font-size: 14px;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+            background-color: #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.08);
+        }
+
+        .data-table th, .data-table td {
+            padding: 9px 12px;
+            border-bottom: 1px solid #e8edf5;
+            text-align: left;
+        }
+
+        .data-table th {
+            background-color: #003366;
+            color: #ffffff;
+        }
+
+        .data-table td:last-child {
+            text-align: right;
+            font-weight: 600;
+            color: #003366;
+        }
+
+        .sample-letter {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            font-family: 'Georgia', serif;
+            font-size: 15px;
+            line-height: 1.9;
+            color: #2c2c2c;
+        }
+
+        .sample-letter p {
+            margin: 0 0 12px 0;
+        }
+
+        .word-count {
+            background-color: #f8fafd;
+            padding: 15px 20px;
+            border-radius: 4px;
+            border-left: 4px solid #004080;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .word-count strong {
+            color: #003366;
+        }
+
+        .word-count .total {
+            display: inline-block;
+            background-color: #003366;
+            color: #ffffff;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+
+        .info-box {
+            background-color: #f8fafd;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #004080;
+            font-size: 15px;
+        }
+
+        .info-box strong {
+            color: #003366;
+        }
+
+        .warning-box {
+            background-color: #fff8f0;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #c47a4a;
+            font-size: 15px;
+        }
+
+        .warning-box strong {
+            color: #8a4f22;
+        }
+
+        .link-box {
+            background-color: #ffffff;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin: 25px 0;
+            border: 1px dashed #004080;
+            font-size: 15px;
+        }
+
+        .link-box a {
+            color: #004080;
+            text-decoration: none;
+            font-weight: 600;
+            word-break: break-all;
+        }
+
+        .link-box a:hover {
+            text-decoration: underline;
+            color: #003366;
+        }
+
+        .summary-table td:first-child {
+            font-weight: 600;
+            color: #003366;
+            width: 55%;
+        }
+
+        .summary-table td:last-child {
+            text-align: center;
+            font-weight: 600;
+            color: #004080;
+            width: 20%;
+        }
+
+        .summary-table .total-row {
+            background-color: #f8fafd;
+            font-weight: 700;
+        }
+
+        .summary-table .total-row td {
+            color: #003366;
+            font-size: 16px;
+            border-top: 2px solid #003366;
+        }
+
+        .fipi-template {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 2px solid #003366;
+            font-family: 'Georgia', serif;
+            font-size: 15px;
+            line-height: 1.9;
+            color: #2c2c2c;
+            box-shadow: 0 2px 6px rgba(0, 51, 102, 0.1);
+        }
+
+        .fipi-template p {
+            margin: 0 0 12px 0;
+        }
+
+        .fipi-template .template-label {
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #004080;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .fipi-template .template-line {
+            border-bottom: 1px dashed #c8d1e0;
+            display: inline-block;
+            min-width: 200px;
+            margin: 0 5px;
+        }
+
+        .expert-blank {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            font-size: 14px;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.08);
+            margin-bottom: 30px;
+        }
+
+        .expert-blank td,
+        .expert-blank th {
+            border: 1px solid #003366;
+            padding: 9px 12px;
+            vertical-align: top;
+            text-align: left;
+        }
+
+        .expert-blank .vol {
+            background-color: #f4f6fa;
+            font-weight: 600;
+            color: #003366;
+        }
+
+        .expert-blank .section-label {
+            width: 30px;
+            text-align: center;
+            font-weight: 600;
+            color: #003366;
+            background-color: #f4f6fa;
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            white-space: nowrap;
+            padding: 10px 6px;
+        }
+
+        .expert-blank .desc {
+            width: 55%;
+        }
+
+        .expert-blank .desc strong {
+            color: #003366;
+        }
+
+        .expert-blank .mark {
+            width: 24px;
+            min-width: 24px;
+            height: 100%;
+            background-color: #ffffff;
+        }
+
+        .expert-blank .total-row td {
+            background-color: #eef3fb;
+            font-weight: 700;
+            color: #003366;
+        }
+
+        .expert-blank .grand-total td {
+            background-color: #003366;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 15px;
+        }
+
+        .expert-blank .bold-item {
+            font-weight: 700;
+            color: #003366;
+        }
+
+        .structure-list {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0 0 25px 0;
+            background-color: #ffffff;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .structure-list li {
+            padding: 14px 20px 14px 45px;
+            position: relative;
+            font-size: 15px;
+            line-height: 1.65;
+            border-bottom: 1px solid #f4f6fa;
+        }
+
+        .structure-list li:last-child {
+            border-bottom: none;
+        }
+
+        .structure-list li::before {
+            content: "✉";
+            position: absolute;
+            left: 16px;
+            top: 14px;
+            color: #004080;
+            font-size: 14px;
+        }
+
+        .structure-list li strong {
+            color: #003366;
+        }
+
+        .structure-list .en {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-style: italic;
+            color: #004080;
+            font-weight: 600;
+        }
+
+        .structure-list .note {
+            display: block;
+            margin-top: 4px;
+            font-size: 13.5px;
+            color: #6b7b8d;
+        }
+    </style>
+</head>
+<body>
+
+<h1>ЕГЭ по английскому языку — Задание 38<br>«Письменное высказывание с элементами рассуждения на основе таблицы / диаграммы»</h1>
+
+<div class="info-box">
+    <strong>Краткое ТЗ:</strong> написать развёрнутое письменное высказывание с элементами рассуждения на основе представленных статистических данных (таблица 38.1 или круговая диаграмма 38.2, ученик выбирает один вариант). Раскрыть <strong>4 аспекта содержания</strong>, соблюдая нейтральный стиль и лимит по словам.
+</div>
+
+<div class="warning-box">
+    <strong>⚠️ Терминология:</strong> по формулировке ФИПИ это <em>не эссе</em>, а «развёрнутое письменное высказывание с элементами рассуждения». Эссе предполагает свободную структуру, здесь же жёсткий план из 4 аспектов, каждый из которых проверяется отдельно.
+</div>
+
+<table class="summary-table">
+    <thead>
+    <tr>
+        <th>Параметр</th>
+        <th>Значение</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>Номер задания в КИМ</td>
+        <td>38 (варианты 38.1 / 38.2)</td>
+    </tr>
+    <tr>
+        <td>Тип задания</td>
+        <td>РО (развёрнутый ответ)</td>
+    </tr>
+    <tr>
+        <td>Раздел экзамена</td>
+        <td>Письменная речь</td>
+    </tr>
+    <tr>
+        <td>Требуемый объём</td>
+        <td>200–250 слов</td>
+    </tr>
+    <tr>
+        <td>Допустимый диапазон (для проверки)</td>
+        <td>180–275 слов</td>
+    </tr>
+    <tr>
+        <td>Уровень сложности</td>
+        <td>Высокий</td>
+    </tr>
+    <tr>
+        <td>Время на выполнение (вместе с заданием 37)</td>
+        <td>90 минут на раздел</td>
+    </tr>
+    <tr class="total-row">
+        <td>Максимальный первичный балл</td>
+        <td>14 баллов</td>
+    </tr>
+    </tbody>
+</table>
+
+<h2>Критерии оценивания</h2>
+
+<p>Работа оценивается по <strong>5 критериям</strong>. Проверка начинается с подсчёта слов. Если объём менее 180 слов — работа автоматически получает <strong>0 баллов</strong> по всем критериям.</p>
+
+<div class="warning-box">
+    <strong>⚠️ Важное правило:</strong> если по критерию К1 («Решение коммуникативной задачи») выставлено <strong>0 баллов</strong>, то по всем остальным критериям (К2–К5) тоже выставляется <strong>0 баллов</strong>, вне зависимости от качества работы.
+</div>
+
+<div class="criteria-card">
+    <h3>К1. Решение коммуникативной задачи (Содержание) <span class="points">макс. 3 балла</span></h3>
+    <p>Проверяется по <strong>4 аспектам</strong>. Каждый должен быть раскрыт полно и точно:</p>
+    <ul>
+        <li><strong>Аспект 1.</strong> Изложение основных фактов, представленных в данных (key features).</li>
+        <li><strong>Аспект 2.</strong> 2–3 сравнения с развёрнутым комментарием (почему выбрано это сравнение, причины, вывод).</li>
+        <li><strong>Аспект 3.</strong> Проблема, связанная с темой, и её решение.</li>
+        <li><strong>Аспект 4.</strong> Заключение с собственным мнением по теме.</li>
+    </ul>
+    <p style="margin-top: 15px; font-size: 14px;">
+        <strong>3 балла:</strong> все аспекты раскрыты полно и точно (допускается 1 неполный/неточный аспект и 1 нарушение нейтрального стиля).<br>
+        <strong>2 балла:</strong> 1 аспект не раскрыт (остальные полно), ИЛИ 1 не раскрыт + 1 неполно/неточно, ИЛИ 2–3 аспекта неполно/неточно; 2–3 нарушения стиля.<br>
+        <strong>1 балл:</strong> 1 не раскрыт + 2–3 неполно/неточно, ИЛИ 2 не раскрыты, ИЛИ 2 не раскрыты + 1 неполно, ИЛИ все аспекты неполно/неточно; 4 нарушения стиля.<br>
+        <strong>0 баллов:</strong> все остальные случаи, ИЛИ ответ не соответствует объёму, ИЛИ более 30% ответа непродуктивно (текстуально совпадает с источником).
+    </p>
+</div>
+
+<div class="criteria-card">
+    <h3>К2. Организация текста <span class="points">макс. 3 балла</span></h3>
+    <p>Проверяется:</p>
+    <ul>
+        <li>Соответствие структуры <strong>предложенному плану</strong> (4 аспекта).</li>
+        <li>Правильное деление на <strong>абзацы</strong> (каждый аспект — отдельный абзац).</li>
+        <li>Логичность и корректное использование <strong>средств логической связи</strong> между всеми частями.</li>
+    </ul>
+    <p style="margin-top: 15px; font-size: 14px;">
+        <strong>3 балла:</strong> логично, структура по плану, абзацы верны, средства связи использованы правильно.<br>
+        <strong>2 балла:</strong> 1–3 ошибки в организации.<br>
+        <strong>1 балл:</strong> 4–5 ошибок И/ИЛИ отсутствует вступление или заключение.<br>
+        <strong>0 баллов:</strong> 6 и более ошибок, И/ИЛИ отсутствуют и вступление, и заключение, И/ИЛИ план полностью не соблюдён, И/ИЛИ нет деления на абзацы.
+    </p>
+</div>
+
+<div class="criteria-card">
+    <h3>К3. Лексика <span class="points">макс. 3 балла</span></h3>
+    <p>Соответствие словарного запаса высокому уровню сложности:</p>
+    <ul>
+        <li><strong>3 балла:</strong> запас соответствует уровню, практически нет нарушений (допускается 1 лексическая ошибка).</li>
+        <li><strong>2 балла:</strong> 2–3 лексические ошибки, ИЛИ запас ограничен, но лексика использована верно.</li>
+        <li><strong>1 балл:</strong> запас не вполне соответствует уровню, 4 лексические ошибки.</li>
+        <li><strong>0 баллов:</strong> 5 и более лексических ошибок.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3>К4. Грамматика <span class="points">макс. 3 балла</span></h3>
+    <p>Соответствие грамматических средств высокому уровню:</p>
+    <ul>
+        <li><strong>3 балла:</strong> нарушений практически нет (допускаются 1–2 неповторяющиеся грамматические ошибки).</li>
+        <li><strong>2 балла:</strong> 3–4 грамматические ошибки.</li>
+        <li><strong>1 балл:</strong> средства не вполне соответствуют уровню, 5–7 ошибок.</li>
+        <li><strong>0 баллов:</strong> 8 и более грамматических ошибок.</li>
+    </ul>
+</div>
+
+<div class="criteria-card">
+    <h3>К5. Орфография и пунктуация <span class="points">макс. 2 балла</span></h3>
+    <ul>
+        <li><strong>2 балла:</strong> ошибок практически нет (допускается 1 орфографическая И/ИЛИ 1 пунктуационная ошибка).</li>
+        <li><strong>1 балл:</strong> 2–4 орфографические И/ИЛИ пунктуационные ошибки.</li>
+        <li><strong>0 баллов:</strong> 5 и более ошибок.</li>
+    </ul>
+    <p style="margin-top: 12px; font-size: 13.5px; color: #6b7b8d; font-style: italic;">Примечание ФИПИ: максимальный балл по критерию «Орфография и пунктуация» — 2 балла.</p>
+</div>
+
+<h2>Правила подсчёта слов</h2>
+
+<div class="info-box">
+    Считаются <strong>все слова</strong> — с первого до последнего, включая вспомогательные глаголы, предлоги, артикли и частицы.
+</div>
+
+<table>
+    <thead>
+    <tr>
+        <th>Элемент</th>
+        <th>Как считается</th>
+        <th>Пример</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>Стяжённые формы</td>
+        <td>1 слово</td>
+        <td><em>can't, didn't, isn't, I'm</em></td>
+    </tr>
+    <tr>
+        <td>Числительные цифрами</td>
+        <td>1 слово</td>
+        <td><em>1, 25, 2009, 126 204</em></td>
+    </tr>
+    <tr>
+        <td>Числительные с процентом</td>
+        <td>1 слово</td>
+        <td><em>25 %, 100 %</em></td>
+    </tr>
+    <tr>
+        <td>Числительные словами</td>
+        <td>по количеству слов</td>
+        <td><em>twenty-five</em> = 1 слово</td>
+    </tr>
+    <tr>
+        <td>Сложные слова с дефисом</td>
+        <td>1 слово</td>
+        <td><em>good-looking, English-speaking</em></td>
+    </tr>
+    <tr>
+        <td>Сокращения</td>
+        <td>1 слово</td>
+        <td><em>USA, e-mail, TV, CD-rom</em></td>
+    </tr>
+    </tbody>
+</table>
+
+<div class="warning-box">
+    <strong>Критические границы объёма:</strong><br>
+    • Менее <strong>180 слов</strong> → работа <strong>не проверяется</strong>, автоматически <strong>0 баллов</strong>.<br>
+    • Более <strong>275 слов</strong> → эксперт проверяет <strong>только первые 250 слов</strong>.<br>
+    • В задании 38 <strong>числительные пишутся цифрами</strong> (30 %, 55 %), а не словами — это требование формулировки.
+</div>
+
+<div class="warning-box">
+    <strong>Правило текстуальных совпадений (антиплагиат):</strong> если более <strong>30%</strong> ответа дословно совпадает с опубликованным источником (совпадение отрезка длиной <strong>10 и более слов</strong>), выставляется <strong>0 баллов по К1</strong>, а значит и за всё задание. Механическое переписывание подписей к таблице/диаграмме без переработки — главная ловушка.
+</div>
+
+<h2>Что должно содержать высказывание (по плану ФИПИ)</h2>
+
+<div class="info-box">
+    В соответствии с формулировкой задания текст <strong>должен содержать</strong> следующие элементы, каждый в отдельном абзаце:
+</div>
+
+<ul class="structure-list">
+    <li>
+        <strong>Вступление</strong> — обозначить тему проектной работы и сообщить, что вы собрали и анализируете статистические данные.
+        <span class="note">Заголовок эссе писать <strong>не нужно</strong> — достаточно указать номер задания (38.1 или 38.2) и сразу начать текст. Заголовок не войдёт в объём.</span>
+    </li>
+    <li>
+        <strong>Аспект 1 — факты.</strong> Изложить основные фактические данные (самые высокие и самые низкие показатели, большинство/меньшинство).
+        <span class="note">Используйте цифры и <span class="en">the majority of, the least popular, nearly half of</span> и т.п. Не пересказывайте все строки таблицы — выбирайте ключевые.</span>
+    </li>
+    <li>
+        <strong>Аспект 2 — сравнения.</strong> Сделать 2–3 сравнения между данными и дать к ним комментарий.
+        <span class="note">Комментарий = объяснение причин или вывод, а не просто констатация. Фразы <span class="en">Surprisingly / Interestingly</span> сами по себе <strong>комментарием не считаются</strong>.</span>
+    </li>
+    <li>
+        <strong>Аспект 3 — проблема и решение.</strong> Указать одну проблему, связанную с темой, и предложить способ её решения.
+        <span class="note">Проблема должна быть реальной для обозначенной в задании сферы/категории людей, но <strong>не обязана</strong> вытекать из данных таблицы.</span>
+    </li>
+    <li>
+        <strong>Аспект 4 — заключение.</strong> Выразить собственное мнение по теме.
+        <span class="note">Мнение должно быть аргументировано, а не сведено к <span class="en">I like it</span>.</span>
+    </li>
+</ul>
+
+<h2>Ориентировочный шаблон структуры (по ФИПИ)</h2>
+
+<div class="info-box">
+    <strong>Важно:</strong> в отличие от задания 37, ФИПИ <strong>не публикует обязательного списка клише</strong> для высказывания. Критерий К2 требует лишь корректного использования средств логической связи. Ниже — типовая рамка абзацев, которую можно свободно варьировать.
+</div>
+
+<div class="fipi-template">
+    <div class="template-label">Каркас высказывания (вариант 38.1 / 38.2)</div>
+    <p><span class="template-line" style="min-width:60px;"></span> (38.1 или 38.2)</p>
+    <p>Nowadays, the issue of <span class="template-line"></span> is of great importance. As part of my project, I have found some data in the form of a table / pie chart, and I am going to analyse it.</p>
+    <p>As can be seen from the data, <span class="template-line"></span>. The figures for <span class="template-line"></span> are also significant. The least popular option is <span class="template-line"></span>.</p>
+    <p>Comparing the data, it can be seen that <span class="template-line"></span> is much more popular than <span class="template-line"></span>. This is probably because <span class="template-line"></span>.</p>
+    <p>However, the issue of <span class="template-line"></span> can cause a serious problem. In my opinion, <span class="template-line"></span> is a good way to solve it.</p>
+    <p>In conclusion, I would like to say that <span class="template-line"></span>.</p>
+</div>
+
+<h2>Средства логической связи (рекомендации ФИПИ)</h2>
+
+<div class="info-box">
+    <strong>Примечание:</strong> это стандартные связки, принимаемые по критерию К2, а не жёсткий перечень. Выберите по 1–2 на каждый абзац и выучите.
+</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="30%">Абзац</th>
+        <th width="70%">Средства логической связи</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="highlight">Введение</td>
+        <td>Nowadays, the issue of ... is of great importance.<br>As part of my project, I have found some data in the form of a table / pie chart.<br>I am going to analyse the data and give my opinion.</td>
+    </tr>
+    <tr>
+        <td class="highlight">Факты</td>
+        <td>As can be seen from the data, ...<br>According to the table / pie chart, ...<br>The figures show that ...<br>The majority of respondents choose ...<br>The least popular option is ...</td>
+    </tr>
+    <tr>
+        <td class="highlight">Сравнения + комментарий</td>
+        <td>Comparing the data, it can be seen that ...<br>... is twice / three times as popular as ...<br>... is significantly higher / lower than ...<br>This is probably because ...<br>The reason for this may be that ...<br>This can be explained by the fact that ...</td>
+    </tr>
+    <tr>
+        <td class="highlight">Проблема + решение</td>
+        <td>However, ... can cause a serious problem.<br>One possible problem is that ...<br>In my opinion, the best way to solve it is to ...<br>... should take measures to ...</td>
+    </tr>
+    <tr>
+        <td class="highlight">Заключение</td>
+        <td>In conclusion, I would like to say that ...<br>To sum up, ...<br>Personally, I believe that ...</td>
+    </tr>
+    </tbody>
+</table>
+
+<div class="warning-box">
+    <strong>🚫 Ошибки, которые ФИПИ фиксирует отдельно (из FAQ методички):</strong><br>
+    • <strong>Слово «table» вместо «pie chart»</strong> (или наоборот) — это <strong>фактическая ошибка</strong>: формат данных указан в задании чётко. То же — если ученик путает их в тексте.<br>
+    • Фраза <strong>the table / pie chart below</strong> — ошибка в организации: в ответе ученика таблица не приводится.<br>
+    • <strong>Surprisingly / Interestingly / Strange as it may seem</strong> — выражают отношение автора, но <strong>не считаются комментарием к сравнению</strong>: нужен развёрнутый комментарий (причины или вывод).<br>
+    • Для обозначения опций рекомендуется <strong>option</strong> или <strong>response</strong>; <strong>answer</strong> ошибкой не считается, но не рекомендуется.<br>
+    • Две отдельные фразы с цифрами (30% choose X. Only 5% choose Y.) — <strong>не сравнение</strong>, а повтор фактов. Сравнение требует языковых средств высокого уровня («twice as many», «significantly fewer») и сравнения числа респондентов, а не самих опций.
+</div>
+
+<h2>Пример задания</h2>
+
+<div class="task-block">
+    <h3>Данные для анализа (задание для участника экзамена)</h3>
+    <div class="email-stimulus">
+        <div class="header">
+            Imagine that you are doing a project on the way teenagers in Zetland spend their free time. You have collected some data in the form of a pie chart and now you want to analyse it.
+        </div>
+        <div class="body">
+            Write 200–250 words.<br><br>
+            In your written statement:
+        </div>
+        <div class="questions">
+            – give an account of the key features of the data;<br>
+            – make 2–3 comparisons where relevant and give your comments;<br>
+            – outline a problem that can be caused by the issue and suggest a way of solving it;<br>
+            – conclude by giving your opinion on the topic.
+        </div>
+        <div class="instruction">
+            Write the number of the chosen task (38.1 or 38.2) and start your statement. Remember to write numerals in figures.
+        </div>
+    </div>
+
+    <table class="data-table">
+        <thead>
+        <tr>
+            <th>Ways of spending free time (Zetland teenagers)</th>
+            <th>Percentage</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr><td>Watching TV / online videos</td><td>35 %</td></tr>
+        <tr><td>Playing computer games</td><td>25 %</td></tr>
+        <tr><td>Sports and outdoor activities</td><td>18 %</td></tr>
+        <tr><td>Reading books</td><td>12 %</td></tr>
+        <tr><td>Spending time with friends</td><td>10 %</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<h2>Пример ответа (работа на 14 баллов)</h2>
+
+<div class="sample-letter">
+    <p>38.1</p>
+
+    <p>Nowadays, the way young people spend their free time is of great importance, because it affects their health and social skills. As part of my project on the leisure habits of teenagers in Zetland, I have collected some data in the form of a pie chart, and I am going to analyse it.</p>
+
+    <p>As can be seen from the data, the majority of teenagers prefer screen-based activities. Watching TV and online videos is the most popular option, chosen by 35 % of the respondents, while playing computer games comes second at 25 %. At the same time, spending time with friends is the least popular choice, accounting for only 10 % of the surveyed.</p>
+
+    <p>Comparing the data, it can be seen that watching videos is almost twice as popular as doing sports. The reason for this may be that online content is easily available and requires no effort, whereas physical activities demand time and energy. Furthermore, passive entertainment is significantly more popular than reading books, which is probably because many teenagers find reading less engaging than interactive media.</p>
+
+    <p>However, the issue of excessive screen time can cause a serious problem, such as a sedentary lifestyle and poor health. In my opinion, the best way to solve it is for schools and parents to encourage teenagers to join sports clubs and outdoor activities, so that they find an active alternative to screens.</p>
+
+    <p>In conclusion, I would like to say that although digital leisure is convenient, teenagers should keep a balance between screen time and real-life communication, because their well-being depends on it.</p>
+</div>
+
+<div class="word-count">
+    <strong>Подсчёт слов:</strong><br>
+    • Вступление — 44 слова<br>
+    • Аспект 1 (факты) — 51 слово<br>
+    • Аспект 2 (сравнения + комментарий) — 58 слов<br>
+    • Аспект 3 (проблема + решение) — 47 слов<br>
+    • Аспект 4 (заключение) — 34 слова<br><br>
+    <strong>Итого:</strong> <span class="total">≈ 234 слова</span><br>
+    <em>💡 Все 4 аспекта раскрыты, структура соответствует плану, 5 абзацев, числительные цифрами, средства связи использованы. Цифры вымышленные (пример), но формат данных соблюдён.</em>
+</div>
+
+<h3>Разбор по критериям</h3>
+
+<table>
+    <thead>
+    <tr>
+        <th width="30%">Критерий</th>
+        <th width="50%">Что проверено</th>
+        <th width="20%">Балл</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td><strong>К1.</strong> Решение коммуникативной задачи</td>
+        <td>Все 4 аспекта раскрыты полно и точно: изложены ключевые факты, сделаны 2 сравнения с развёрнутым комментарием, обозначена проблема и решение, высказано аргументированное мнение. Нейтральный стиль соблюдён.</td>
+        <td><strong>3 / 3</strong></td>
+    </tr>
+    <tr>
+        <td><strong>К2.</strong> Организация текста</td>
+        <td>Структура соответствует плану, текст разделён на абзацы, средства логической связи (<em>As can be seen, Comparing the data, Furthermore, However, In conclusion</em>) использованы верно.</td>
+        <td><strong>3 / 3</strong></td>
+    </tr>
+    <tr>
+        <td><strong>К3.</strong> Лексика</td>
+        <td>Словарный запас соответствует высокому уровню (<em>sedentary lifestyle, engaging, well-being, excessive</em>), лексических ошибок нет.</td>
+        <td><strong>3 / 3</strong></td>
+    </tr>
+    <tr>
+        <td><strong>К4.</strong> Грамматика</td>
+        <td>Грамматические средства соответствуют уровню, ошибок нет.</td>
+        <td><strong>3 / 3</strong></td>
+    </tr>
+    <tr>
+        <td><strong>К5.</strong> Орфография и пунктуация</td>
+        <td>Орфографических и пунктуационных ошибок нет.</td>
+        <td><strong>2 / 2</strong></td>
+    </tr>
+    <tr class="total-row">
+        <td colspan="2"><strong>ИТОГО</strong></td>
+        <td><strong>14 / 14</strong></td>
+    </tr>
+    </tbody>
+</table>
+
+<h2>Бланк эксперта: лист оценивания задания 38</h2>
+
+<div class="info-box">
+    <strong>Как пользоваться бланком:</strong> в пустых клетках справа эксперт отмечает допущенные ошибки или выставленные баллы по каждому аспекту. Строки с серым фоном — итоговые баллы по критерию. Работа оценивается только при условии, что объём находится в диапазоне <strong>180–275 слов</strong>.
+</div>
+
+<table class="expert-blank">
+    <thead>
+    <tr>
+        <th colspan="2" class="vol">Объём высказывания соответствует поставленной задаче: 180–275 слов</th>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td rowspan="4" class="section-label">1. Решение коммуникативной задачи</td>
+        <td class="desc"><strong>Аспект 1.</strong> Изложены основные факты данных</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc"><strong>Аспект 2.</strong> 2–3 сравнения с комментарием</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc"><strong>Аспект 3.</strong> Проблема и способ её решения</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc"><strong>Аспект 4.</strong> Заключение с мнением автора</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr class="total-row">
+        <td colspan="2">ИТОГОВЫЙ БАЛЛ (максимальный балл – 3)</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td rowspan="3" class="section-label">2. Организация</td>
+        <td class="desc">Соответствие структуре плана</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc">Деление на абзацы</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td class="desc">Средства логической связи</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr class="total-row">
+        <td colspan="2">ИТОГОВЫЙ БАЛЛ (максимальный балл – 3)</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td colspan="2" class="desc"><strong>3.</strong> Лексика (максимальный балл – 3)</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td colspan="2" class="desc"><strong>4.</strong> Грамматика (максимальный балл – 3)</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr>
+        <td colspan="2" class="desc"><strong>5.</strong> Орфография и пунктуация (максимальный балл – 2)</td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+        <td class="mark"></td><td class="mark"></td><td class="mark"></td><td class="mark"></td>
+    </tr>
+    <tr class="grand-total">
+        <td colspan="2">ИТОГО</td>
+        <td class="mark" style="background-color:#ffffff;"></td><td class="mark" style="background-color:#ffffff;"></td>
+        <td class="mark" style="background-color:#ffffff;"></td><td class="mark" style="background-color:#ffffff;"></td>
+        <td class="mark" style="background-color:#ffffff;"></td><td class="mark" style="background-color:#ffffff;"></td>
+        <td class="mark" style="background-color:#ffffff;"></td><td class="mark" style="background-color:#ffffff;"></td>
+    </tr>
+    </tbody>
+</table>
+
+<h2>Официальные документы ФИПИ</h2>
+
+<div class="link-box">
+    📄 <strong>Источник 1:</strong> Методические рекомендации обучающимся по организации самостоятельной подготовки к ЕГЭ 2026. Английский язык. Раздел «Рекомендации по выполнению задания 38» — критерии оценивания, FAQ, порядок подсчёта слов и текстуальных совпадений.<br><br>
+    🔗 <a href="https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_angl_yaz_ege_2026.pdf" target="_blank">https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_angl_yaz_ege_2026.pdf</a>
+</div>
+
+<div class="link-box">
+    📄 <strong>Источник 2:</strong> Методические рекомендации для предметных комиссий ЕГЭ 2026. Английский язык (письменная часть). Критерии оценивания задания 38 и дополнительная схема оценивания.<br><br>
+    🔗 <a href="https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2026/angl_yaz_pch_mr_ege_2026.pdf" target="_blank">https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2026/angl_yaz_pch_mr_ege_2026.pdf</a>
+</div>
+
+<div class="link-box">
+    📄 <strong>Источник 3:</strong> Демоверсии, спецификации, кодификаторы ЕГЭ 2027 по английскому языку (письменная часть, раздел «Письменная речь»).<br><br>
+    🔗 <a href="https://fipi.ru/ege/demoversii-specifikacii-kodifikatory" target="_blank">https://fipi.ru/ege/demoversii-specifikacii-kodifikatory</a>
+</div>
+
+<div class="info-box">
+    <strong>Честное примечание про «клише»:</strong> в отличие от письма 37, для задания 38 ФИПИ <strong>не даёт обязательного списка фраз</strong>. Критерии проверяют раскрытие 4 аспектов и корректность связок, а не конкретные формулировки. Таблица связок выше — это рекомендации из методических материалов, а не жёсткий перечень. Ученик может выразить те же мысли другими словами и получить те же баллы.
+</div>
+
+</body>
+</html>

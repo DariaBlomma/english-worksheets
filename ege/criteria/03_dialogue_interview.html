@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЕГЭ Устная часть — Задание 3: Диалог-интервью</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c2c2c;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f4f6fa;
+        }
+
+        h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: normal;
+            background-color: #ffffff;
+            border-radius: 4px;
+            border-bottom: 3px solid #003366;
+        }
+
+        h2 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 22px;
+            font-weight: normal;
+            border-left: 4px solid #003366;
+            padding-left: 15px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color: #f8fafd;
+            border-radius: 0 4px 4px 0;
+        }
+
+        h3 {
+            font-family: 'Segoe UI', sans-serif;
+            color: #003366;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #c8d1e0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 15px;
+            background-color: #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.08);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e8edf5;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #003366;
+            color: #ffffff;
+            font-weight: 600;
+            border-bottom: none;
+            letter-spacing: 0.5px;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafd;
+        }
+
+        tbody tr:hover {
+            background-color: #eef3fb;
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: #003366;
+        }
+
+        .criteria-card {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .criteria-card h3 {
+            margin-top: 0;
+            border-bottom: none;
+            color: #003366;
+            font-size: 16px;
+        }
+
+        .criteria-card .points {
+            display: inline-block;
+            background-color: #003366;
+            color: #ffffff;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+
+        .criteria-card ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 15px 0 0 0;
+        }
+
+        .criteria-card li {
+            padding: 8px 0 8px 25px;
+            position: relative;
+            font-size: 14.5px;
+            border-bottom: 1px solid #f4f6fa;
+        }
+
+        .criteria-card li:last-child {
+            border-bottom: none;
+        }
+
+        .criteria-card li::before {
+            content: "▸";
+            position: absolute;
+            left: 8px;
+            color: #004080;
+            font-weight: bold;
+        }
+
+        .criteria-card li strong {
+            color: #003366;
+        }
+
+        .info-box {
+            background-color: #f8fafd;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #004080;
+            font-size: 15px;
+        }
+
+        .info-box strong {
+            color: #003366;
+        }
+
+        .warning-box {
+            background-color: #fff8f0;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #c47a4a;
+            font-size: 15px;
+        }
+
+        .warning-box strong {
+            color: #8a4f22;
+        }
+
+        .sample-text {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            font-family: 'Georgia', serif;
+            font-size: 16px;
+            line-height: 2.0;
+            color: #2c2c2c;
+        }
+
+        .sample-text .wrong {
+            color: #b03030;
+            text-decoration: line-through;
+        }
+
+        .sample-text .right {
+            font-weight: bold;
+            color: #003366;
+        }
+
+        .sample-text .score {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+
+        .sample-text .score.correct {
+            background-color: #e8f5e9;
+            color: #2c6e52;
+        }
+
+        .sample-text .score.incorrect {
+            background-color: #ffebee;
+            color: #b03030;
+        }
+
+        .source-note {
+            font-size: 13px;
+            color: #6b7b8d;
+            font-style: italic;
+            margin-top: 10px;
+            padding: 8px 12px;
+            background-color: #f4f6fa;
+            border-radius: 3px;
+            border-left: 3px solid #8fa4c4;
+        }
+
+        .link-box {
+            background-color: #ffffff;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin: 25px 0;
+            border: 1px dashed #004080;
+            font-size: 15px;
+        }
+
+        .link-box a {
+            color: #004080;
+            text-decoration: none;
+            font-weight: 600;
+            word-break: break-all;
+        }
+
+        .link-box a:hover {
+            text-decoration: underline;
+            color: #003366;
+        }
+    </style>
+</head>
+<body>
+
+<h1>ЕГЭ Устная часть — Задание 3<br>«Диалог-интервью»</h1>
+
+<div class="info-box">
+    <strong>Краткое ТЗ:</strong> Ответить на <strong>5 вопросов интервьюера</strong> на актуальную тему. Каждый ответ должен содержать <strong>2–3 фразы</strong>.<br>
+    <strong>Время:</strong> 40 секунд на каждый ответ. Подготовка не предусмотрена — вопросы воспринимаются на слух.<br>
+    <strong>Цель:</strong> Продемонстрировать умение участвовать в диалоге, давать развёрнутые ответы, использовать разнообразную лексику и грамматику. Формулировка из демоверсии: <em>«You have to answer five questions. Give full answers to the questions (2–3 sentences). Remember that you have 40 seconds to answer each question»</em>.
+</div>
+
+<table>
+    <thead>
+    <tr>
+        <th>Параметр</th>
+        <th>Значение</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>Номер задания в КИМ</td>
+        <td>Устная часть, Задание 3</td>
+    </tr>
+    <tr>
+        <td>Тип задания</td>
+        <td>Условный диалог-интервью (высокий уровень сложности)</td>
+    </tr>
+    <tr>
+        <td>Количество вопросов</td>
+        <td>5 вопросов интервьюера</td>
+    </tr>
+    <tr>
+        <td>Требуемый объём ответа</td>
+        <td>2–3 фразы на каждый вопрос</td>
+    </tr>
+    <tr>
+        <td>Время на ответ</td>
+        <td>40 секунд на каждый вопрос</td>
+    </tr>
+    <tr>
+        <td style="font-weight: 700; color: #003366; font-size: 16px; border-top: 2px solid #003366;">Максимальный первичный балл</td>
+        <td style="font-weight: 700; color: #003366; font-size: 16px; border-top: 2px solid #003366;">5 баллов (по 1 за каждый ответ)</td>
+    </tr>
+    </tbody>
+</table>
+
+<div class="warning-box">
+    <strong>Важно:</strong> Задание 3 — <strong>самое проваливаемое в устной части</strong> по итогам ЕГЭ-2026. Основные причины: короткие ответы (менее 2 фраз), непонимание вопроса, элементарные грамматические ошибки.
+</div>
+
+<h2>Критерии оценивания (официальная формулировка ФИПИ)</h2>
+
+<div class="criteria-card">
+    <h3>Каждый ответ оценивается отдельно <span class="points">макс. 1 балл</span></h3>
+    <ul>
+        <li><strong>1 балл:</strong> Дан полный и точный ответ на запрос информации: <strong>2–3 коммуникативно обусловленные фразы</strong>, в которых отсутствуют элементарные лексико-грамматические и/или фонетические ошибки.</li>
+        <li><strong>0 баллов:</strong> Ответ на вопрос не дан, ИЛИ содержание ответа не соответствует запросу информации, ИЛИ ответ содержит <strong>менее 2 фраз</strong>, ИЛИ в ответе имеются <strong>элементарные лексико-грамматические и/или фонетические ошибки</strong> (в том числе, когда ответ носит характер набора слов).</li>
+    </ul>
+</div>
+
+<div class="info-box">
+    <strong>Ключевые моменты из методички ФИПИ для учителей:</strong><br>
+    • «Требуемый объём для ответа на задание 3 – <strong>2–3 фразы</strong> в ответе на каждую реплику интервьюера. Если экзаменуемый отвечает одним словом, одним словосочетанием или одной фразой, то такой ответ оценивается <strong>0 баллов</strong>.»<br>
+    • Задание проверяет умение «участвовать в такого рода диалоге, <strong>воспринимая вопросы интервьюера на слух</strong>».<br>
+    • Это задание <strong>высокого уровня сложности</strong> — требует не только знания языка, но и умения быстро формулировать мысли.
+</div>
+
+<h2>Алгоритм выполнения (40 секунд на ответ)</h2>
+
+<div class="info-box">
+    <strong>Что делать, когда звучит вопрос:</strong>
+    <ol style="margin-top: 10px; padding-left: 20px;">
+        <li><strong>Внимательно слушай вопрос.</strong> Вопросы не повторяются. Если не понял — отвечай на то, что услышал, не молчи.</li>
+        <li><strong>Начни с прямой реакции на вопрос.</strong> Используй вводные фразы: <em>I think..., In my opinion..., From my point of view..., Well,...</em></li>
+        <li><strong>Дай развёрнутый ответ (2–3 фразы).</strong> Первая фраза — прямой ответ, вторая — объяснение/пример/детали, третья (если есть время) — дополнительный комментарий.</li>
+        <li><strong>Следи за временем.</strong> 40 секунд — это примерно 4–6 предложений. Не торопись, но и не молчи.</li>
+        <li><strong>Избегай элементарных ошибок.</strong> Особенно: порядок слов в вопросе/ответе, окончание -s у глаголов в 3-м лице, артикли, предлоги.</li>
+    </ol>
+</div>
+
+<h2>Типичные ошибки, ведущие к 0 баллов (из методички ФИПИ)</h2>
+
+<div class="criteria-card">
+    <h3>Что реально теряет баллы на экзамене</h3>
+    <ul>
+        <li><strong>Короткий ответ (менее 2 фраз).</strong> <em>"Yes, I do."</em> или <em>"I like it."</em> — это 0 баллов, даже если грамматически верно. Нужно минимум 2 фразы.</li>
+        <li><strong>Непонимание вопроса.</strong> Если экзаменуемый отвечает не на тот вопрос — 0 баллов. Например, вопрос <em>"Do you like having your photo taken?"</em> (Нравится ли тебе фотографироваться?), а ответ про то, как он любит фотографировать других.</li>
+        <li><strong>Элементарные грамматические ошибки.</strong> <em>"I love my photo taking"</em> вместо <em>"I love being photographed"</em>; <em>"doing photos"</em> вместо <em>"taking photos"</em>; <em>"in social media"</em> вместо <em>"on social media"</em>.</li>
+        <li><strong>Ответ носит характер набора слов.</strong> Связный текст обязателен. Перечисление слов без грамматики — 0 баллов.</li>
+        <li><strong>Фонетические ошибки, искажающие смысл.</strong> Если слово неузнаваемо — это элементарная ошибка, ведущая к 0 баллов.</li>
+        <li><strong>Молчание или "I don't know".</strong> Даже если не знаешь, что сказать — говори что-то по теме. Молчание = 0 баллов.</li>
+    </ul>
+</div>
+
+<h2>Пример из методички ФИПИ с разбором</h2>
+
+<div class="sample-text">
+    <p style="font-family:'Segoe UI',sans-serif; font-size:14px; color:#6b7b8d; margin-bottom:15px;">Тема интервью: <strong>"Teenagers' attitude to photography"</strong> (Отношение подростков к фотографии)</p>
+
+    <p><strong>Вопрос 1:</strong> Why do you think people like taking photographs?</p>
+    <p><strong>Ответ:</strong> People like taking photographs because people can capture a lot of sights, a lot of beautiful places that they see. And photos bring memories, so people could remember places they visited and remember emotions that they felt that day when they took a picture.</p>
+    <p><span class="score correct">1 балл</span> <em>Ответ по содержанию соответствует вопросу, по объёму – соответствует требованиям; не содержит ошибок элементарного уровня.</em></p>
+
+    <p><strong>Вопрос 2:</strong> Do you like having your photo taken? Why or why not?</p>
+    <p><strong>Ответ:</strong> Yes, I love my photo taking it's a breathtaking process and I love capturing all the things that I see and things I consider very beautiful and fascinating. Also, I love pictures that I take usually because I have kind of a talent taking them.</p>
+    <p><span class="score incorrect">0 баллов</span> <em>Ответ по содержанию не соответствует вопросу, экзаменуемый не понял вопроса.</em> (Вопрос был о том, нравится ли ему фотографироваться, а он ответил про то, как он любит фотографировать сам.)</p>
+
+    <p><strong>Вопрос 3:</strong> How often do you take photos? What of?</p>
+    <p><strong>Ответ:</strong> I take photos almost every day, usually I take photos of nature, for example, flowers or beautiful trees, especially in the summertime or in the spring because all plants are green and colourful, so it is a big pleasure to take photos and then enjoy them.</p>
+    <p><span class="score correct">1 балл</span> <em>Ответ по содержанию соответствует вопросу, по объёму – соответствует требованиям; не содержит ошибок элементарного уровня.</em></p>
+
+    <p><strong>Вопрос 4:</strong> What is your favourite photo? Describe it.</p>
+    <p><strong>Ответ:</strong> My favourite photo is the photo of a big… big tree that I can see I can observe near my house. It is very beautiful and it's huge, so, its view fascinates me, and every season I like taking a photo of it. Every season.</p>
+    <p><span class="score correct">1 балл</span> <em>Ответ по содержанию соответствует вопросу, по объёму – соответствует требованиям; не содержит ошибок элементарного уровня.</em></p>
+
+    <p><strong>Вопрос 5:</strong> Why do you think so many people enjoy taking selfies?</p>
+    <p><strong>Ответ:</strong> I think they enjoy it because selfies are very easy to take. Also, people when they get dressed up or <span class="wrong">doing make-ups</span>, they love themselves and they like <span class="wrong">doing photos</span> of themselves, so they can enjoy their very beautiful look and of course upload these photos <span class="wrong">in social media</span> so they can get a lot of attention from other people.</p>
+    <p><span class="score incorrect">0 баллов</span> <em>Ответ по содержанию соответствует вопросу, по объёму – соответствует требованиям, но содержит ошибки элементарного уровня.</em> (Ошибки: <em>doing make-ups</em> → <em>doing make-up</em>; <em>doing photos</em> → <em>taking photos</em>; <em>in social media</em> → <em>on social media</em>.)</p>
+
+    <p style="margin-top:20px; font-weight:600; color:#003366;">Итого: 3 балла из 5</p>
+</div>
+
+<h2>Структура идеального ответа (2–3 фразы)</h2>
+
+<div class="info-box">
+    <strong>Формула развёрнутого ответа:</strong>
+    <ol style="margin-top: 10px; padding-left: 20px;">
+        <li><strong>Прямой ответ на вопрос</strong> (1 фраза)<br>
+            <em>I think that... / In my opinion... / From my point of view...</em></li>
+        <li><strong>Объяснение / причина / пример</strong> (1 фраза)<br>
+            <em>This is because... / For example... / The reason is that...</em></li>
+        <li><strong>Дополнительный комментарий / личный опыт</strong> (1 фраза, если есть время)<br>
+            <em>As for me... / In my case... / Personally, I...</em></li>
+    </ol>
+</div>
+
+<div class="sample-text">
+    <p style="font-family:'Segoe UI',sans-serif; font-size:14px; color:#6b7b8d; margin-bottom:15px;">Пример вопроса: <strong>"Why do you think people like taking photographs?"</strong></p>
+
+    <p><span class="right">Фраза 1 (прямой ответ):</span> I think people like taking photographs because it helps them capture important moments in their lives.</p>
+
+    <p><span class="right">Фраза 2 (объяснение):</span> Photos allow us to keep memories of special events, like birthdays, holidays, or trips with friends.</p>
+
+    <p><span class="right">Фраза 3 (дополнение):</span> Moreover, looking at old photos can bring back emotions and make us feel happy again.</p>
+</div>
+
+<h2>Полезные фразы для начала ответа</h2>
+
+<table>
+    <thead>
+    <tr>
+        <th width="40%">Тип вопроса</th>
+        <th width="60%">Начало ответа</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="highlight">Why...? (почему)</td>
+        <td>I think that... / The main reason is that... / This is because...</td>
+    </tr>
+    <tr>
+        <td class="highlight">Do you...? (да/нет)</td>
+        <td>Yes, I do, because... / No, I don't, because... / Well, it depends...</td>
+    </tr>
+    <tr>
+        <td class="highlight">How often...? (как часто)</td>
+        <td>I usually... / As a rule, I... / From time to time I...</td>
+    </tr>
+    <tr>
+        <td class="highlight">What...? (что)</td>
+        <td>In my opinion... / From my point of view... / I believe that...</td>
+    </tr>
+    <tr>
+        <td class="highlight">What is your favourite...?</td>
+        <td>My favourite... is... because... / I'm particularly fond of...</td>
+    </tr>
+    <tr>
+        <td class="highlight">Describe... (опиши)</td>
+        <td>Well, it's... / I would describe it as... / It looks like...</td>
+    </tr>
+    </tbody>
+</table>
+
+<div class="warning-box">
+    <strong>Критически важно:</strong>
+    <ul style="margin-top: 10px; padding-left: 20px; list-style-type: disc;">
+        <li><strong>Не молчи.</strong> Даже если не знаешь, что сказать — говори что-то по теме. Молчание = 0 баллов.</li>
+        <li><strong>Не отвечай одной фразой.</strong> <em>"Yes, I do."</em> или <em>"I like it."</em> — это автоматически 0 баллов. Нужно минимум 2 фразы.</li>
+        <li><strong>Слушай вопрос внимательно.</strong> Вопросы не повторяются. Если ответил не на тот вопрос — 0 баллов.</li>
+        <li><strong>Избегай элементарных ошибок.</strong> Особенно: <em>do/does</em>, окончания <em>-s</em>, артикли, предлоги (<em>in/on/at</em>), неправильные глаголы.</li>
+        <li><strong>Не бойся говорить медленно.</strong> Лучше медленно и правильно, чем быстро и с ошибками. У тебя 40 секунд — это много.</li>
+    </ul>
+</div>
+
+<div class="info-box">
+    <strong>Тренировка до автоматизма:</strong> Задание 3 — самое сложное в устной части, потому что требует быстрого реагирования. Тренируйтесь с таймером: включайте запись вопросов (из открытого банка ФИПИ) и отвечайте вслух, строго следя за объёмом (2–3 фразы) и временем (40 секунд). Записывайте свои ответы и слушайте — это лучший способ найти ошибки.
+</div>
+
+<div class="link-box">
+    📄 <strong>Официальные источники ФИПИ:</strong><br><br>
+    Демоверсии, спецификации, кодификаторы (устная часть):<br>
+    🔗 <a href="https://fipi.ru/ege/demoversii-specifikacii-kodifikatory" target="_blank">https://fipi.ru/ege/demoversii-specifikacii-kodifikatory</a><br><br>
+    Методические рекомендации обучающимся (ЕГЭ 2026, раздел «Задание 3», с. 40):<br>
+    🔗 <a href="https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_angl_yaz_ege_2026.pdf" target="_blank">https://doc.fipi.ru/navigator-podgotovki/navigator-ege/MR_angl_yaz_ege_2026.pdf</a><br><br>
+    Методические материалы для предметных комиссий (критерии, раздел «Говорение», Тема 3):<br>
+    🔗 <a href="https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2026/angl_yaz_uch_mr_ege_2026.pdf" target="_blank">https://doc.fipi.ru/ege/dlya-predmetnyh-komissiy-subektov-rf/2026/angl_yaz_uch_mr_ege_2026.pdf</a><br><br>
+    Аналитические материалы для учителей (типичные ошибки участников ЕГЭ):<br>
+    🔗 <a href="https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/aya_mr_2026.pdf" target="_blank">https://doc.fipi.ru/ege/analiticheskie-i-metodicheskie-materialy/2026/aya_mr_2026.pdf</a><br><br>
+    Открытый банк заданий (раздел «Говорение», диалог-интервью):<br>
+    🔗 <a href="https://fipi.ru/ege/otkrytyy-bank-zadaniy-ege" target="_blank">https://fipi.ru/ege/otkrytyy-bank-zadaniy-ege</a>
+</div>
+
+<div class="source-note">
+    Формулировки критериев и примеры ответов приведены по официальным документам ФИПИ (демоверсия устной части 2026, методические рекомендации для обучающихся и предметных комиссий, аналитические материалы для учителей). В 2027 году структура и содержание КИМ не менялись.
+</div>
+
+</body>
+</html>

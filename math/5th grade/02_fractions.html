@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fractions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #FAF7F2;
+            --paper: #FFFFFF;
+            --ink: #2E2A26;
+            --ink-soft: #5C5650;
+            --accent: #7A8471;
+            --accent-soft: #C9D1C0;
+            --line: #E8E1D4;
+            --highlight: #F3EDE1;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background: var(--bg);
+            color: var(--ink);
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            font-size: 14px;
+            line-height: 1.65;
+            padding: 40px 20px;
+        }
+
+        .page {
+            max-width: 820px;
+            margin: 0 auto;
+            background: var(--paper);
+            padding: 70px 70px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+            border: 1px solid var(--line);
+        }
+
+        h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 500;
+            font-size: 38px;
+            letter-spacing: 0.5px;
+            color: var(--ink);
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 18px;
+            color: var(--ink-soft);
+            padding-bottom: 28px;
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 500;
+            font-size: 26px;
+            color: var(--accent);
+            margin-top: 44px;
+            margin-bottom: 18px;
+            letter-spacing: 0.3px;
+        }
+
+        h2.page-break {
+            page-break-before: always;
+        }
+
+        h3 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--ink-soft);
+            margin-bottom: 14px;
+            margin-top: 30px;
+        }
+
+        p { margin-bottom: 14px; color: var(--ink); }
+
+        ol.plan {
+            list-style: none;
+            counter-reset: plan;
+            padding: 0;
+            margin-bottom: 10px;
+        }
+
+        ol.plan li {
+            counter-increment: plan;
+            padding: 12px 0 12px 48px;
+            position: relative;
+            border-bottom: 1px solid var(--line);
+            font-size: 14px;
+        }
+
+        ol.plan li:last-child { border-bottom: none; }
+
+        ol.plan li::before {
+            content: counter(plan, decimal-leading-zero);
+            position: absolute;
+            left: 0;
+            top: 12px;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 18px;
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        .definitions {
+            background: var(--highlight);
+            padding: 24px 28px;
+            border-left: 2px solid var(--accent);
+            margin: 20px 0 36px 0;
+        }
+
+        .definitions p {
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .definitions p:last-child { margin-bottom: 0; }
+
+        .definitions strong {
+            font-weight: 500;
+            color: var(--accent);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0 30px 0;
+            font-size: 13.5px;
+        }
+
+        thead th {
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--ink-soft);
+            text-align: left;
+            padding: 14px 12px;
+            border-bottom: 1px solid var(--ink);
+        }
+
+        tbody td {
+            padding: 14px 12px;
+            border-bottom: 1px solid var(--line);
+            vertical-align: top;
+        }
+
+        tbody tr:nth-child(even) { background: #FBF8F3; }
+
+        .term-en {
+            font-weight: 500;
+            color: var(--ink);
+        }
+
+        .ipa {
+            font-family: 'Inter', sans-serif;
+            color: var(--ink-soft);
+            font-size: 12.5px;
+            font-style: italic;
+        }
+
+        .note {
+            color: var(--ink-soft);
+            font-size: 12.5px;
+            font-style: italic;
+        }
+
+        .key-phrase {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--paper);
+            padding: 6px 14px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            margin-top: 10px;
+            border-radius: 2px;
+        }
+
+        .tasks {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .task {
+            border: 1px solid var(--line);
+            padding: 24px 28px;
+            background: var(--paper);
+        }
+
+        .task-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 14px;
+            color: var(--accent);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .task-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 22px;
+            font-weight: 500;
+            color: var(--ink);
+            margin-bottom: 12px;
+        }
+
+        .task p {
+            font-size: 13.5px;
+            color: var(--ink-soft);
+            margin-bottom: 0;
+        }
+
+        .fraction-list {
+            margin-top: 14px;
+            margin-left: 20px;
+            color: var(--ink);
+            list-style: none;
+        }
+
+        .fraction-list li {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .error-box {
+            background: #FBF4EF;
+            border-left: 2px solid #C9A48A;
+            padding: 12px 18px;
+            margin: 10px 0;
+            font-size: 13.5px;
+            color: var(--ink);
+        }
+
+        .error-box .student-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #C9A48A;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .page {
+                box-shadow: none;
+                border: none;
+                padding: 50px 60px;
+                max-width: none;
+            }
+            @page { size: A4; margin: 15mm; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <h1>Fractions</h1>
+    <div class="subtitle">Обыкновенные дроби</div>
+
+    <h3>Lesson Plan</h3>
+    <ol class="plan">
+        <li>Lesson 1 · Basics — what a fraction is, numerator and denominator, how to read fractions.</li>
+        <li>Lesson 2 · Mixed numbers — improper fractions, converting to and from mixed numbers.</li>
+    </ol>
+
+    <!-- =========================== LESSON 1 =========================== -->
+    <h2>Lesson 1 · Basics</h2>
+
+    <div class="definitions">
+        <p><strong>What a fraction is.</strong> A fraction represents equal parts of a whole.</p>
+        <p><strong>Numerator and denominator.</strong> The top number is the numerator (how many parts we have). The bottom number is the denominator (how many equal parts the whole is divided into).</p>
+    </div>
+
+    <h3>Word Bank</h3>
+    <table>
+        <thead>
+        <tr>
+            <th style="width:28%;">Русский</th>
+            <th style="width:26%;">English</th>
+            <th style="width:22%;">IPA</th>
+            <th style="width:24%;">Note</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>дробь</td>
+            <td class="term-en">fraction</td>
+            <td class="ipa">/ˈfræk.ʃən/</td>
+            <td class="note">Базовый термин. Часто уточняют: <em>common fraction</em>.</td>
+        </tr>
+        <tr>
+            <td>числитель</td>
+            <td class="term-en">numerator</td>
+            <td class="ipa">/ˈnjuː.mər.eɪ.tər/</td>
+            <td class="note">Ударение на второй слог. Верхнее число.</td>
+        </tr>
+        <tr>
+            <td>знаменатель</td>
+            <td class="term-en">denominator</td>
+            <td class="ipa">/dɪˈnɒm.ɪ.neɪ.tər/</td>
+            <td class="note">Ударение на второй слог. Нижнее число.</td>
+        </tr>
+        <tr>
+            <td>равные части</td>
+            <td class="term-en">equal parts</td>
+            <td class="ipa">/ˈiː.kwəl pɑːts/</td>
+            <td class="note">Ключевое понятие при введении темы.</td>
+        </tr>
+        <tr>
+            <td>правильная / неправильная дробь</td>
+            <td class="term-en">proper / improper fraction</td>
+            <td class="ipa">/ˈprɒp.ər/ <br> /ɪmˈprɒp.ər/</td>
+            <td class="note">Proper: числитель &lt; знаменателя.</td>
+        </tr>
+        <tr>
+            <td>читать дробь (напр., 3/5)</td>
+            <td class="term-en">three fifths</td>
+            <td class="ipa">/θriː fɪfθs/</td>
+            <td class="note">Числитель — количественное, знаменатель — порядковое + <em>s</em> (если числитель &gt; 1).</td>
+        </tr>
+        <tr>
+            <td>половина / четверть</td>
+            <td class="term-en">a half / a quarter</td>
+            <td class="ipa">/ə hɑːf/ <br> /ə ˈkwɔː.tər/</td>
+            <td class="note">Исключения: 1/2 и 1/4 (или <em>one fourth</em> в US).</td>
+        </tr>
+        </tbody>
+    </table>
+
+    <div class="key-phrase">Key phrase: The top number is the numerator, and the bottom number is the denominator.</div>
+
+    <div class="tasks">
+
+        <div class="task">
+            <div class="task-number">Task 01</div>
+            <div class="task-title">Read the fractions</div>
+            <p>Look at the fractions below. Imagine you are teaching your 5th-grade students how to read them aloud. Write the English word form for each fraction next to it.</p>
+            <ul class="fraction-list">
+                <li><strong>1/2</strong> → ____________________</li>
+                <li><strong>3/4</strong> → ____________________</li>
+                <li><strong>5/8</strong> → ____________________</li>
+                <li><strong>7/10</strong> → ____________________</li>
+                <li><strong>2/3</strong> → ____________________</li>
+            </ul>
+        </div>
+
+        <div class="task">
+            <div class="task-number">Task 02</div>
+            <div class="task-title">Check understanding</div>
+            <p>Formulate 3 to 5 clarifying questions to ask your students about fractions. Use the Present Simple tense. Your questions should check if the students understand the roles of the numerator and the denominator.</p>
+        </div>
+
+    </div>
+
+    <!-- =========================== LESSON 2 =========================== -->
+    <h2 class="page-break">Lesson 2 · Mixed Numbers</h2>
+
+    <div class="definitions">
+        <p><strong>What a mixed number is.</strong> A mixed number has two parts: a <strong>whole part</strong> and a <strong>fractional part</strong>. For example, 2 ¹/₃ (two and one third).</p>
+        <p><strong>How to read a mixed number.</strong> We always say "<em>and</em>" between the whole part and the fraction: 2 ¹/₃ → "two <em>and</em> one third".</p>
+        <p><strong>How to convert an improper fraction to a mixed number.</strong> We divide the numerator by the denominator. The quotient is the whole part. The remainder is the new numerator. The denominator stays the same.</p>
+        <p><strong>How to convert a mixed number to an improper fraction.</strong> We multiply the whole number by the denominator, add the numerator, and write the result over the denominator.</p>
+    </div>
+
+    <h3>Word Bank</h3>
+    <table>
+        <thead>
+        <tr>
+            <th style="width:28%;">Русский</th>
+            <th style="width:26%;">English</th>
+            <th style="width:22%;">IPA</th>
+            <th style="width:24%;">Note</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>смешанное число</td>
+            <td class="term-en">mixed number</td>
+            <td class="ipa">/mɪkst ˈnʌm.bər/</td>
+            <td class="note">Число из целой и дробной части.</td>
+        </tr>
+        <tr>
+            <td>неправильная дробь</td>
+            <td class="term-en">improper fraction</td>
+            <td class="ipa">/ɪmˈprɒp.ər ˈfræk.ʃən/</td>
+            <td class="note">Числитель ≥ знаменателя.</td>
+        </tr>
+        <tr>
+            <td>целая часть</td>
+            <td class="term-en">whole part</td>
+            <td class="ipa">/həʊl pɑːt/</td>
+            <td class="note">То, что стоит слева от дроби.</td>
+        </tr>
+        <tr>
+            <td>дробная часть</td>
+            <td class="term-en">fractional part</td>
+            <td class="ipa">/ˈfræk.ʃən.əl pɑːt/</td>
+            <td class="note">То, что осталось справа.</td>
+        </tr>
+        <tr>
+            <td>превращать / конвертировать</td>
+            <td class="term-en">to convert</td>
+            <td class="ipa">/kənˈvɜːt/</td>
+            <td class="note">Ключевой глагол темы. Всегда с <em>to</em> или <em>into</em>.</td>
+        </tr>
+        <tr>
+            <td>делить</td>
+            <td class="term-en">to divide</td>
+            <td class="ipa">/dɪˈvaɪd/</td>
+            <td class="note">Всегда с предлогом <em>by</em>.</td>
+        </tr>
+        <tr>
+            <td>частное</td>
+            <td class="term-en">quotient</td>
+            <td class="ipa">/ˈkwəʊ.ʃənt/</td>
+            <td class="note">Результат деления (целая часть).</td>
+        </tr>
+        <tr>
+            <td>остаток</td>
+            <td class="term-en">remainder</td>
+            <td class="ipa">/rɪˈmeɪn.dər/</td>
+            <td class="note">То, что осталось (новый числитель).</td>
+        </tr>
+        <tr>
+            <td>умножать</td>
+            <td class="term-en">to multiply</td>
+            <td class="ipa">/ˈmʌl.tɪ.plaɪ/</td>
+            <td class="note">Всегда с предлогом <em>by</em>.</td>
+        </tr>
+        <tr>
+            <td>прибавлять</td>
+            <td class="term-en">to add</td>
+            <td class="ipa">/æd/</td>
+            <td class="note"></td>
+        </tr>
+        <tr>
+            <td>знаменатель остаётся прежним</td>
+            <td class="term-en">the denominator stays the same</td>
+            <td class="ipa">/ðə dɪˈnɒm.ɪ.neɪ.tər steɪz ðə seɪm/</td>
+            <td class="note">Универсальная фраза для любых действий с дробями.</td>
+        </tr>
+        </tbody>
+    </table>
+
+    <div class="key-phrase">Key phrase: The quotient is the whole part, and the remainder is the new numerator.</div>
+
+    <div class="tasks">
+
+        <div class="task">
+            <div class="task-number">Task 01</div>
+            <div class="task-title">Describe the numbers</div>
+            <p>Look at the fractions and mixed numbers below. For each one, write 1–2 short sentences describing what it is: a proper fraction, an improper fraction, or a mixed number. Use the vocabulary from the Word Bank (e.g., <em>whole part</em>, <em>fractional part</em>, <em>numerator</em>, <em>denominator</em>).</p>
+            <ul class="fraction-list">
+                <li><strong>3/4</strong> → ____________________</li>
+                <li><strong>7/3</strong> → ____________________</li>
+                <li><strong>2 ¹/₃</strong> → ____________________</li>
+                <li><strong>11/4</strong> → ____________________</li>
+                <li><strong>3 ²/₅</strong> → ____________________</li>
+            </ul>
+        </div>
+
+        <div class="task">
+            <div class="task-number">Task 02</div>
+            <div class="task-title">Explain the conversion</div>
+            <p>Look at the conversions below. Imagine you are explaining each step to your 5th-grade students. For each conversion, write 3–4 short sentences describing the process. Use the vocabulary from the Word Bank (e.g., <em>divide by</em>, <em>multiply by</em>, <em>quotient</em>, <em>remainder</em>, <em>the denominator stays the same</em>).</p>
+            <ul class="fraction-list">
+                <li><strong>7/3 → 2 ¹/₃</strong> (improper fraction to mixed number)</li>
+                <li><strong>2 ¹/₃ → 7/3</strong> (mixed number to improper fraction)</li>
+                <li><strong>11/4 → 2 ³/₄</strong> (improper fraction to mixed number)</li>
+                <li><strong>3 ²/₅ → 17/₅</strong> (mixed number to improper fraction)</li>
+            </ul>
+        </div>
+
+        <div class="task">
+            <div class="task-number">Task 03</div>
+            <div class="task-title">Find the mistake</div>
+            <p>Below are answers from your students. Each one contains a mistake. For each answer, formulate 1–2 clarifying questions to ask the student. Then explain why the answer is wrong and what the correct answer should be. Use the Present Simple tense.</p>
+
+            <div class="error-box">
+                <div class="student-label">Student A</div>
+                "7/3 = 3 ¹/₃"
+            </div>
+
+            <div class="error-box">
+                <div class="student-label">Student B</div>
+                "2 ¹/₃ = 3/3"
+            </div>
+
+            <div class="error-box">
+                <div class="student-label">Student C</div>
+                "11/4 = 2 ¹/₄"
+            </div>
+        </div>
+
+    </div>
+
+</div>
+</body>
+</html>
