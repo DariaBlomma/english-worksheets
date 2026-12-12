@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grammar & Vocabulary Test</title>
+    <style>
+        :root {
+            --primary-green: #005a32;
+            --light-green: #e8f5e9;
+            --accent-green: #2e7d32;
+            --text-dark: #2c3e50;
+            --text-light: #546e7a;
+            --bg-color: #ffffff;
+            --border-color: #c8e6c9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--bg-color);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        header {
+            border-bottom: 4px solid var(--primary-green);
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--primary-green);
+            font-size: 2em;
+            margin: 0;
+            font-weight: 700;
+        }
+
+        h1 span {
+            color: var(--text-light);
+            font-weight: 400;
+            font-size: 0.55em;
+            display: block;
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            color: var(--primary-green);
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        .word-bank {
+            background-color: var(--light-green);
+            border: 2px solid var(--primary-green);
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 20px 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 1.05em;
+        }
+
+        .word-bank span {
+            background: white;
+            padding: 5px 12px;
+            border-radius: 4px;
+            border: 1px solid var(--border-color);
+        }
+
+        .exercise {
+            background-color: #fafafa;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        .exercise-number {
+            background-color: var(--primary-green);
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 10px;
+            font-size: 1.1em;
+        }
+
+        .exercise-title {
+            font-weight: bold;
+            color: var(--primary-green);
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+
+        .instruction {
+            font-style: italic;
+            color: var(--text-light);
+            margin-bottom: 15px;
+        }
+
+        .question-line {
+            margin: 12px 0;
+            padding: 8px 0;
+            border-bottom: 1px dashed #ddd;
+            font-size: 1.05em;
+        }
+
+        .blank {
+            display: inline-block;
+            min-width: 120px;
+            margin-right: 5px;
+        }
+
+        .text-block {
+            background: white;
+            padding: 25px;
+            border-radius: 6px;
+            border-left: 4px solid var(--primary-green);
+            line-height: 1.8;
+            font-size: 1.05em;
+            margin: 20px 0;
+        }
+
+        .text-block h3 {
+            color: var(--primary-green);
+            margin-top: 0;
+        }
+
+        .verb-blank {
+            display: inline-block;
+            min-width: 80px;
+            margin: 0 3px;
+            text-align: center;
+        }
+
+        .new-words {
+            background-color: #fff8e1;
+            border: 1px solid #ffe082;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 20px 0;
+            font-size: 0.95em;
+        }
+
+        .new-words strong {
+            color: var(--accent-green);
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .question-number {
+            color: var(--primary-green);
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        .hint {
+            color: var(--text-light);
+            font-style: italic;
+            font-size: 0.95em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Grammar & Vocabulary Test <span>Level A2</span></h1>
+    </header>
+
+    <!-- PRESENT SIMPLE -->
+    <div class="exercise">
+        <div class="exercise-title">
+            <span class="exercise-number">1</span>
+            Present Simple
+        </div>
+        <p class="instruction">Put the verb in brackets into the correct form.</p>
+
+        <div class="question-line">
+            <span class="question-number">1.</span> My brother usually <span class="blank">__________</span> <span class="hint">(drink)</span> coffee in the morning.
+        </div>
+        <div class="question-line">
+            <span class="question-number">2.</span> They <span class="blank">__________</span> <span class="hint">(not / like)</span> spicy food.
+        </div>
+        <div class="question-line">
+            <span class="question-number">3.</span> <span class="blank">__________</span> <span class="hint">(do)</span> your sister speak English?
+        </div>
+        <div class="question-line">
+            <span class="question-number">4.</span> We <span class="blank">__________</span> <span class="hint">(watch)</span> TV every evening.
+        </div>
+    </div>
+
+    <!-- VERB TO BE -->
+    <div class="exercise">
+        <div class="exercise-title">
+            <span class="exercise-number">2</span>
+            Verb "to be"
+        </div>
+        <p class="instruction">Put the verb "to be" in the correct form.</p>
+
+        <div class="question-line">
+            <span class="question-number">5.</span> I <span class="blank">__________</span> <span class="hint">(be)</span> a student at a local college.
+        </div>
+        <div class="question-line">
+            <span class="question-number">6.</span> My parents <span class="blank">__________</span> <span class="hint">(be)</span> doctors.
+        </div>
+        <div class="question-line">
+            <span class="question-number">7.</span> <span class="blank">__________</span> <span class="hint">(be)</span> it cold outside today?
+        </div>
+        <div class="question-line">
+            <span class="question-number">8.</span> This book <span class="blank">__________</span> <span class="hint">(be)</span> very interesting.
+        </div>
+    </div>
+
+    <!-- TIME PREPOSITIONS -->
+    <div class="exercise">
+        <div class="exercise-title">
+            <span class="exercise-number">3</span>
+            Time Prepositions
+        </div>
+        <p class="instruction">Fill in the gaps with <strong>in</strong>, <strong>on</strong> or <strong>at</strong>.</p>
+
+        <div class="question-line">
+            <span class="question-number">9.</span> I have an English lesson <span class="blank">__________</span> Monday.
+        </div>
+        <div class="question-line">
+            <span class="question-number">10.</span> We usually go to the cinema <span class="blank">__________</span> the weekend.
+        </div>
+        <div class="question-line">
+            <span class="question-number">11.</span> She was born <span class="blank">__________</span> 1995.
+        </div>
+        <div class="question-line">
+            <span class="question-number">12.</span> The meeting starts <span class="blank">__________</span> 9 o'clock.
+        </div>
+    </div>
+
+    <!-- ADVERBS OF FREQUENCY -->
+    <div class="exercise">
+        <div class="exercise-title">
+            <span class="exercise-number">4</span>
+            Adverbs of Frequency
+        </div>
+        <p class="instruction">Insert the correct adverb. The Russian hint is in brackets.</p>
+
+        <div class="question-line">
+            <span class="question-number">13.</span> I <span class="blank">__________</span> drink tea after lunch. <span class="hint">(всегда)</span>
+        </div>
+        <div class="question-line">
+            <span class="question-number">14.</span> He is <span class="blank">__________</span> late for work. <span class="hint">(никогда)</span>
+        </div>
+        <div class="question-line">
+            <span class="question-number">15.</span> We <span class="blank">__________</span> go to the park on Sundays. <span class="hint">(обычно)</span>
+        </div>
+        <div class="question-line">
+            <span class="question-number">16.</span> She <span class="blank">__________</span> reads books before bed. <span class="hint">(часто)</span>
+        </div>
+    </div>
+
+    <!-- ROOMS VOCABULARY -->
+    <div class="exercise">
+        <div class="exercise-title">
+            <span class="exercise-number">5</span>
+            Rooms: Furniture & Prepositions of Place
+        </div>
+        <p class="instruction">Fill in the gaps. For furniture — translate from Russian, for prepositions — choose the correct one.</p>
+
+        <div class="question-line">
+            <span class="question-number">17.</span> There is a big <span class="blank">__________</span> <span class="hint">(шкаф)</span> in my bedroom.
+        </div>
+        <div class="question-line">
+            <span class="question-number">18.</span> The book is <span class="blank">__________</span> the table. <span class="hint">(на)</span>
+        </div>
+        <div class="question-line">
+            <span class="question-number">19.</span> The cat is sleeping <span class="blank">__________</span> the chair. <span class="hint">(под)</span>
+        </div>
+        <div class="question-line">
+            <span class="question-number">20.</span> The lamp stands <span class="blank">__________</span> the two sofas. <span class="hint">(между)</span>
+        </div>
+    </div>
+
+    <!-- THERE IS / THERE ARE -->
+    <div class="exercise">
+        <div class="exercise-title">
+            <span class="exercise-number">6</span>
+            There is / There are
+        </div>
+        <p class="instruction">Put the verb "to be" in the correct form.</p>
+
+        <div class="question-line">
+            <span class="question-number">21.</span> <span class="blank">__________</span> <span class="hint">(there / be)</span> a supermarket near my house.
+        </div>
+        <div class="question-line">
+            <span class="question-number">22.</span> <span class="blank">__________</span> <span class="hint">(there / be)</span> many books on the shelf.
+        </div>
+        <div class="question-line">
+            <span class="question-number">23.</span> <span class="blank">__________</span> <span class="hint">(there / be)</span> any milk in the fridge?
+        </div>
+        <div class="question-line">
+            <span class="question-number">24.</span> There <span class="blank">__________</span> <span class="hint">(not / be)</span> a garden behind our flat.
+        </div>
+    </div>
+
+    <!-- INFINITIVE OR GERUND -->
+    <div class="exercise">
+        <div class="exercise-title">
+            <span class="exercise-number">7</span>
+            Infinitive or Gerund
+        </div>
+        <p class="instruction">Put the verb in brackets into the correct form — infinitive or gerund.</p>
+
+        <div class="question-line">
+            <span class="question-number">25.</span> I enjoy <span class="blank">__________</span> <span class="hint">(read)</span> detective stories.
+        </div>
+        <div class="question-line">
+            <span class="question-number">26.</span> She wants <span class="blank">__________</span> <span class="hint">(buy)</span> a new dress.
+        </div>
+        <div class="question-line">
+            <span class="question-number">27.</span> He is good at <span class="blank">__________</span> <span class="hint">(play)</span> the guitar.
+        </div>
+        <div class="question-line">
+            <span class="question-number">28.</span> We decided <span class="blank">__________</span> <span class="hint">(stay)</span> at home tonight.
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

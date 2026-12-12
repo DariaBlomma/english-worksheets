@@ -222,6 +222,27 @@
             margin: 0 0 12px 0;
         }
 
+        /* Стили для варианта с красной строкой */
+        .indented-style p {
+            text-indent: 40px;
+            margin-bottom: 0;
+        }
+        .indented-style .no-indent {
+            text-indent: 0;
+        }
+
+        .style-label {
+            display: inline-block;
+            background-color: #004080;
+            color: #ffffff;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
         .word-count {
             background-color: #f8fafd;
             padding: 15px 20px;
@@ -623,6 +644,24 @@
     • Более <strong>154 слов</strong> → эксперт проверяет <strong>только первые 140 слов</strong>. Если в них не хватает ответов на вопросы или нарушена структура — баллы снижаются.
 </div>
 
+<h2>Правила оформления абзацев (строго по ФИПИ)</h2>
+
+<div class="info-box">
+    Согласно официальным методическим рекомендациям ФИПИ, деление на абзацы может быть оформлено тремя способами. <strong>Важно:</strong> балл НЕ снижается ни за один из этих вариантов, главное — чтобы текст визуально делился на логические части.
+</div>
+
+<div class="criteria-card">
+    <ul>
+        <li><strong>Способ 1 (Рекомендуемый для email):</strong> Только пустая строка между абзацами, без отступа слева (блочный стиль).</li>
+        <li><strong>Способ 2:</strong> Только отступ от левого края («красная строка»), без пустых строк между абзацами.</li>
+        <li><strong>Способ 3:</strong> Одновременно и отступ, и пустая строка (допустимо, но менее аккуратно на бланке).</li>
+    </ul>
+    <div class="warning-box" style="margin-top: 15px; margin-bottom: 0;">
+        <strong>⚠️ ЖЕЛЕЗНОЕ ПРАВИЛО для всех способов:</strong><br>
+        Обращение (<em>Dear...</em>), завершающая фраза (<em>Best wishes,</em>) и подпись (имя) <strong>ВСЕГДА пишутся с самого левого края, без отступа</strong>. Между ними и основным текстом делается просто переход на новую строку (без пропуска пустой строки!).
+    </div>
+</div>
+
 <h2>Что должно содержать электронное письмо (по правилам ФИПИ)</h2>
 
 <div class="info-box">
@@ -788,9 +827,15 @@
     </div>
 </div>
 
-<h2>Пример ответа (работа на 6 баллов)</h2>
+<h2>Два варианта идеального оформления (работа на 6 баллов)</h2>
 
+<div class="info-box">
+    Ниже представлены два абсолютно правильных варианта оформления одного и того же письма. Выбирай тот, который ученику технически проще выполнить на бланке без помарок. <strong>Оба варианта дают 2/2 по К2.</strong>
+</div>
+
+<h3>Вариант 1: Блочный стиль (Рекомендуется для email)</h3>
 <div class="sample-letter">
+    <div class="style-label">Пустая строка между абзацами, без отступа</div>
     <p>Dear Chris,</p>
 
     <p>Thanks for your recent email. I was very glad to hear from you again.</p>
@@ -805,8 +850,20 @@
         Sasha</p>
 </div>
 
+<h3>Вариант 2: Стиль с красной строкой (Традиционный)</h3>
+<div class="sample-letter indented-style">
+    <div class="style-label">Отступ слева, без пустых строк между абзацами</div>
+    <p class="no-indent">Dear Chris,</p>
+    <p>Thanks for your recent email. I was very glad to hear from you again.</p>
+    <p>In your message you asked me about Russian science. Well, I think the most famous Russian invention is the radio, because it was invented by Alexander Popov and changed the world. As for studying science at school, it is important because it helps us understand how the world works and develops critical thinking. Finally, I believe a foreigner should learn about Dmitri Mendeleev, because his Periodic Table is used by scientists all over the world.</p>
+    <p>Now I'd like to ask you some questions about the present for your brother. What did you buy for him? Is it something he has wanted for a long time? How did he react when he saw it?</p>
+    <p>That's all for now. Hope to hear from you soon.</p>
+    <p class="no-indent">Best wishes,<br>
+        Sasha</p>
+</div>
+
 <div class="word-count">
-    <strong>Подсчёт слов:</strong><br>
+    <strong>Подсчёт слов (одинаков для обоих вариантов):</strong><br>
     • Обращение (<em>Dear Chris,</em>) — 2 слова<br>
     • Первый абзац (благодарность) — 14 слов<br>
     • Второй абзац (переход + полные ответы на 3 вопроса) — 74 слова<br>
@@ -835,7 +892,7 @@
     </tr>
     <tr>
         <td><strong>К2.</strong> Организация текста</td>
-        <td>Текст логичен, чётко разделён на абзацы. Использованы средства логической связи (<em>Well, As for, Finally, Now</em>). Обращение, завершающая фраза и подпись написаны с новой строки. Ошибок нет.</td>
+        <td>Текст логичен, чётко разделён на абзацы (одним из двух разрешённых способов). Использованы средства логической связи (<em>Well, As for, Finally, Now</em>). Обращение, завершающая фраза и подпись написаны с новой строки слева. Ошибок нет.</td>
         <td><strong>2 / 2</strong></td>
     </tr>
     <tr>

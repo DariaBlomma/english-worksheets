@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>-ed / -ing Adjectives</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif; color: #2D2D2D; line-height: 1.6;
+            padding: 40px 20px;
+            background: linear-gradient(180deg, #f5ecec 0%, #FAF7F2 35%, #FAF7F2 100%);
+            position: relative;
+        }
+        body::before {
+            content: ""; position: fixed; top:0; left:0; width:100%; height:100%;
+            pointer-events:none; z-index:0;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'><g fill='none' stroke='%23e5c2c2' stroke-width='0.8' stroke-linecap='round'><g opacity='0.35'><path d='M30 30 L30 50 M20 40 L40 40 M23 33 L37 47 M23 47 L37 33'/></g><g opacity='0.25'><path d='M150 60 L150 80 M140 70 L160 70 M143 63 L157 77 M143 77 L157 63'/></g><g opacity='0.4'><path d='M80 140 L80 160 M70 150 L90 150 M73 143 L87 157 M73 157 L87 143'/></g><g opacity='0.2'><path d='M170 160 L170 176 M162 168 L178 168 M164 162 L176 174 M164 174 L176 162'/></g><g opacity='0.3'><path d='M40 110 L40 122 M34 116 L46 116 M36 112 L44 120 M36 120 L44 112'/></g><g opacity='0.22'><path d='M120 30 L120 42 M114 36 L126 36 M116 32 L124 40 M116 40 L124 32'/></g></g></svg>");
+            background-size: 200px 200px;
+        }
+        .container {
+            max-width: 900px; margin: 0 auto; background: rgba(255,255,255,0.92);
+            backdrop-filter: blur(2px); border-radius: 20px; padding: 50px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05); position: relative; z-index:1;
+        }
+        .header { text-align:center; margin-bottom:50px; padding-bottom:30px; border-bottom:2px solid #ecd9d9; }
+        .header h1 { font-family:'Playfair Display',serif; font-size:42px; color:#2D2D2D; margin-bottom:10px; letter-spacing:-1px; }
+        .header .subtitle { font-size:16px; color:#8B8680; font-weight:300; letter-spacing:2px; text-transform:uppercase; }
+        .section { margin-bottom:50px; }
+        .section-title { font-family:'Playfair Display',serif; font-size:28px; color:#2D2D2D; margin-bottom:25px; display:flex; align-items:center; gap:15px; }
+        .section-title .number { background:#b5838d; color:white; width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:20px; font-weight:600; flex-shrink:0; }
+        .rule-box { background:#faf3f3; border-left:4px solid #b5838d; padding:25px 30px; border-radius:0 12px 12px 0; margin-bottom:30px; }
+        .rule-box h3 { font-size:18px; color:#2D2D2D; margin-bottom:15px; font-weight:600; letter-spacing:0.5px; }
+        .rule-box .rule-item { margin-bottom:12px; font-size:15px; line-height:1.7; }
+        .rule-box .rule-item strong { color:#b5838d; font-weight:600; }
+        .rule-box .example { font-style:italic; color:#6B6B6B; margin-left:20px; margin-top:5px; font-size:14px; }
+        .rule-box .alert { margin-top:16px; border-top:1px dashed #ecd9d9; background:#f6e9e9; padding:12px 15px; border-radius:6px; }
+        .rule-box .alert strong { color:#b5838d; }
+        .pronoun-table { width:100%; border-collapse:collapse; margin:20px 0; background:#fff; border-radius:8px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.05); }
+        .pronoun-table thead { background:#b5838d; color:white; }
+        .pronoun-table th { padding:12px 20px; text-align:center; font-weight:600; font-size:14px; text-transform:uppercase; letter-spacing:1px; }
+        .pronoun-table td { padding:14px 20px; border-bottom:1px solid #ecd9d9; font-size:15px; }
+        .pronoun-table td:first-child { font-weight:700; color:#b5838d; font-size:16px; background:#faf3f3; }
+        .pronoun-table tbody tr:nth-child(even) { background:#faf3f3; }
+        .pronoun-table tbody tr:hover { background:#f3e0e0; }
+        .mini-list { background:#faf3f3; border:1px dashed #b5838d; border-radius:10px; padding:14px 20px; margin-top:15px; font-size:14px; line-height:1.9; }
+        .mini-list strong { color:#b5838d; }
+        .exercise { background:#fff; border:1px solid #ecd9d9; border-radius:12px; padding:30px; margin-bottom:30px; }
+        .exercise-title { font-size:16px; font-weight:600; color:#2D2D2D; margin-bottom:20px; text-transform:uppercase; letter-spacing:1px; }
+        .exercise-item { margin-bottom:15px; font-size:15px; line-height:1.8; padding-bottom:14px; border-bottom:1px dotted #ecd9d9; }
+        .exercise-item:last-child { border-bottom:none; margin-bottom:0; padding-bottom:0; }
+        .answer-line { display:block; margin-top:6px; border-bottom:2px solid #b5838d; min-height:22px; }
+        .gap { display:inline-block; min-width:90px; border-bottom:2px dashed #b5838d; margin:0 3px; }
+        .opt { color:#b5838d; font-weight:600; }
+        .footer { text-align:center; margin-top:40px; padding-top:30px; border-top:1px solid #ecd9d9; }
+        .logo { font-family:'Playfair Display',serif; font-size:18px; color:#2D2D2D; letter-spacing:1px; }
+        .logo span { font-family:'Inter',sans-serif; font-weight:300; color:#8B8680; }
+        @media print { body { padding:0; background:white; } body::before { display:none; } .container { box-shadow:none; padding:30px; background:white; } }
+        @media (max-width:700px) { .container { padding:25px; } .header h1 { font-size:32px; } .pronoun-table { font-size:13px; } .pronoun-table th, .pronoun-table td { padding:8px 12px; } }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>-ed / -ing Adjectives</h1>
+        <div class="subtitle">Feelings &amp; Things · Grammar · Practice</div>
+    </div>
+
+    <!-- 1. VOCABULARY -->
+    <div class="section">
+        <div class="section-title"><span class="number">1</span> Слова-пары</div>
+        <table class="pronoun-table">
+            <thead><tr><th>-ed (чувство)</th><th>-ing (характеристика)</th><th>Русский</th></tr></thead>
+            <tbody>
+            <tr><td>bored</td><td>boring</td><td>скучающий / скучный</td></tr>
+            <tr><td>tired</td><td>tiring</td><td>уставший / утомительный</td></tr>
+            <tr><td>interested</td><td>interesting</td><td>заинтересованный / интересный</td></tr>
+            <tr><td>scared</td><td>scaring</td><td>испуганный / пугающий</td></tr>
+            <tr><td>disappointed</td><td>disappointing</td><td>разочарованный / разочаровывающий</td></tr>
+            </tbody>
+        </table>
+        <div class="mini-list">
+            <strong>Слова из текстов (контекст):</strong> film / movie — фильм · book — книга · news — новости · game — игра · trip — поездка · maths lessons — уроки математики · football — футбол · spiders — пауки
+        </div>
+    </div>
+
+    <!-- 2. RULE -->
+    <div class="section">
+        <div class="section-title"><span class="number">2</span> Правило</div>
+        <div class="rule-box">
+            <h3>Две разные стороны одного слова</h3>
+            <div class="rule-item"><strong>-ing</strong> описывает предмет, фильм, книгу, ситуацию — какой он? Это то, что ВЫЗЫВАЕТ чувство.</div>
+            <div class="rule-item"><strong>-ed</strong> описывает ЧЕЛОВЕКА — как он себя чувствует? Это то, что он ИСПЫТЫВАЕТ.</div>
+            <div class="example">The film is <strong>boring</strong>. → I am <strong>bored</strong>. (Фильм скучный → я скучаю.)</div>
+            <div class="example">The trip is <strong>tiring</strong>. → We are <strong>tired</strong>. (Поездка утомительная → мы устали.)</div>
+            <div class="alert"><strong>Подсказка:</strong> если можно задать вопрос «<strong>какой?</strong>» (какой фильм?) → <strong>-ing</strong>. Если вопрос «<strong>как он себя чувствует?</strong>» → <strong>-ed</strong>.</div>
+        </div>
+    </div>
+
+    <!-- 3. EXERCISE 1 -->
+    <div class="section">
+        <div class="section-title"><span class="number">3</span> Выбери правильное слово</div>
+        <div class="exercise">
+            <div class="exercise-title">Exercise A — circle the correct word</div>
+            <div class="exercise-item">1. The film was really <span class="opt">bored / boring</span>.</div>
+            <div class="exercise-item">2. I was <span class="opt">tired / tiring</span> after the long trip.</div>
+            <div class="exercise-item">3. My brother is <span class="opt">interested / interesting</span> in football.</div>
+            <div class="exercise-item">4. The news was <span class="opt">disappointed / disappointing</span>.</div>
+            <div class="exercise-item">5. Jack is <span class="opt">scared / scaring</span> of spiders.</div>
+            <div class="exercise-item">6. The maths lessons are <span class="opt">bored / boring</span> for me.</div>
+            <div class="exercise-item">7. The trip was <span class="opt">tired / tiring</span>.</div>
+            <div class="exercise-item">8. I'm <span class="opt">interested / interesting</span> in this book.</div>
+            <div class="exercise-item">9. I was <span class="opt">disappointed / disappointing</span> in you.</div>
+            <div class="exercise-item">10. The noise was <span class="opt">scared / scaring</span>.</div>
+        </div>
+    </div>
+
+    <!-- 4. EXERCISE 2 -->
+    <div class="section">
+        <div class="section-title"><span class="number">4</span> Переведи на английский</div>
+        <div class="exercise">
+            <div class="exercise-title">Exercise B — use an -ed or -ing word</div>
+            <div class="exercise-item">1. Этот урок был очень скучным.<span class="answer-line"></span></div>
+            <div class="exercise-item">2. Я был разочарован результатом.<span class="answer-line"></span></div>
+            <div class="exercise-item">3. Книга была интересной.<span class="answer-line"></span></div>
+            <div class="exercise-item">4. Дети были напуганы громким звуком.<span class="answer-line"></span></div>
+            <div class="exercise-item">5. Работа была утомительной.<span class="answer-line"></span></div>
+            <div class="exercise-item">6. Она заинтересована в рисовании.<span class="answer-line"></span></div>
+            <div class="exercise-item">7. Игра была скучной.<span class="answer-line"></span></div>
+            <div class="exercise-item">8. Я устал после игры.<span class="answer-line"></span></div>
+            <div class="exercise-item">9. Мы были разочарованы новостями.<span class="answer-line"></span></div>
+            <div class="exercise-item">10. Это было пугающее приключение.<span class="answer-line"></span></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="logo">English Worksheet <span>· A2 · -ed / -ing</span></div>
+    </div>
+</div>
+</body>
+</html>

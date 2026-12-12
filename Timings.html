@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Blackmore's Night - Good King Wenceslas - Track Timing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background: #1F3A5F;
+            background-image:
+                    radial-gradient(ellipse at top right, rgba(200, 210, 230, 0.15) 0%, transparent 40%),
+                    radial-gradient(ellipse at center, #1F3A5F 0%, #152843 100%);
+            color: #D4D4DC;
+            font-family: 'EB Garamond', serif;
+            min-height: 100vh;
+            padding: 60px 40px 80px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Снежинки на фоне */
+        .snowflake {
+            position: absolute;
+            color: rgba(220, 230, 245, 0.12);
+            font-size: 14px;
+            pointer-events: none;
+            user-select: none;
+        }
+        .sf1 { top: 8%;  left: 5%;  font-size: 18px; }
+        .sf2 { top: 15%; right: 12%; font-size: 12px; }
+        .sf3 { top: 35%; left: 8%;  font-size: 16px; }
+        .sf4 { top: 55%; right: 6%; font-size: 20px; }
+        .sf5 { top: 72%; left: 4%;  font-size: 14px; }
+        .sf6 { top: 88%; right: 15%; font-size: 18px; }
+        .sf7 { top: 25%; left: 92%; font-size: 12px; }
+        .sf8 { top: 65%; left: 95%; font-size: 16px; }
+
+        /* Луна */
+        .moon {
+            position: absolute;
+            top: 50px;
+            right: 80px;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, #F5F5F0 0%, #C8CDD8 60%, #8A92A3 100%);
+            box-shadow:
+                    0 0 40px rgba(220, 225, 240, 0.4),
+                    0 0 80px rgba(200, 210, 230, 0.25),
+                    inset -8px -10px 20px rgba(100, 110, 130, 0.4);
+            z-index: 1;
+        }
+
+        /* Контейнер */
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Заголовок */
+        .title {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            font-size: 42px;
+            color: #E8E8EE;
+            text-align: center;
+            letter-spacing: 2px;
+            margin-bottom: 18px;
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .gold-line {
+            width: 180px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #C9A227 20%, #E8C547 50%, #C9A227 80%, transparent);
+            margin: 0 auto 70px;
+        }
+
+        /* Список таймкодов */
+        .timing-list {
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            padding: 20px 0;
+        }
+
+        .timing-item {
+            display: flex;
+            align-items: baseline;
+            gap: 24px;
+            font-family: 'EB Garamond', serif;
+            font-size: 24px;
+            text-align: left;
+        }
+
+        .timestamp {
+            font-family: 'Cinzel', serif;
+            font-weight: 600;
+            font-size: 28px;
+            color: #C9A227;
+            min-width: 90px;
+            letter-spacing: 1px;
+            text-shadow: 0 1px 8px rgba(0, 0, 0, 0.3);
+        }
+
+        .section-name {
+            font-style: italic;
+            color: #D4D4DC;
+            text-shadow: 0 1px 6px rgba(0, 0, 0, 0.25);
+        }
+
+        .section-name.intro {
+            color: #8A92A3;
+        }
+
+        .section-name.instrumental {
+            color: #E8C547;
+        }
+
+        /* Декоративный разделитель */
+        .ornament {
+            text-align: center;
+            color: #C9A227;
+            font-size: 16px;
+            margin: 20px 0 60px;
+            letter-spacing: 8px;
+        }
+
+        /* Следы в снегу внизу */
+        .footprints {
+            position: absolute;
+            bottom: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 35px;
+            opacity: 0.25;
+        }
+        .footprint {
+            width: 14px;
+            height: 22px;
+            background: radial-gradient(ellipse, rgba(220, 230, 245, 0.6) 0%, transparent 70%);
+            border-radius: 50% 50% 45% 45%;
+            transform: rotate(-12deg);
+        }
+        .footprint:nth-child(even) {
+            transform: rotate(12deg) translateY(4px);
+        }
+
+        /* Адаптивность */
+        @media (max-width: 600px) {
+            body { padding: 40px 20px 70px; }
+            .title { font-size: 28px; }
+            .timing-item { font-size: 18px; gap: 16px; }
+            .timestamp { font-size: 22px; min-width: 70px; }
+            .moon { width: 60px; height: 60px; top: 30px; right: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Декоративные снежинки -->
+<div class="snowflake sf1">❄</div>
+<div class="snowflake sf2">❅</div>
+<div class="snowflake sf3">❆</div>
+<div class="snowflake sf4">❄</div>
+<div class="snowflake sf5">❅</div>
+<div class="snowflake sf6">❆</div>
+<div class="snowflake sf7">❄</div>
+<div class="snowflake sf8">❅</div>
+
+<!-- Луна -->
+<div class="moon"></div>
+
+<div class="container">
+    <h1 class="title">Blackmore's Night<br>Good King Wenceslas</h1>
+    <div class="gold-line"></div>
+
+    <div class="ornament">✦ ✦ ✦</div>
+
+    <div class="timing-list">
+        <div class="timing-item">
+            <span class="timestamp">0:00</span>
+            <span class="section-name intro">Intro</span>
+        </div>
+
+        <div class="timing-item">
+            <span class="timestamp">0:25</span>
+            <span class="section-name">Verse 1</span>
+        </div>
+
+        <div class="timing-item">
+            <span class="timestamp">1:05</span>
+            <span class="section-name">Verse 2</span>
+        </div>
+
+        <div class="timing-item">
+            <span class="timestamp">1:35</span>
+            <span class="section-name">Verse 3</span>
+        </div>
+
+        <div class="timing-item">
+            <span class="timestamp">2:05</span>
+            <span class="section-name instrumental">Instrumental Bridge</span>
+        </div>
+
+        <div class="timing-item">
+            <span class="timestamp">2:35</span>
+            <span class="section-name">Verse 4</span>
+        </div>
+
+        <div class="timing-item">
+            <span class="timestamp">3:05</span>
+            <span class="section-name">Verse 5</span>
+        </div>
+
+        <div class="timing-item">
+            <span class="timestamp">4:44</span>
+            <span class="section-name intro">End</span>
+        </div>
+    </div>
+</div>
+
+<!-- Следы в снегу -->
+<div class="footprints">
+    <div class="footprint"></div>
+    <div class="footprint"></div>
+    <div class="footprint"></div>
+    <div class="footprint"></div>
+    <div class="footprint"></div>
+    <div class="footprint"></div>
+    <div class="footprint"></div>
+    <div class="footprint"></div>
+</div>
+
+</body>
+</html>

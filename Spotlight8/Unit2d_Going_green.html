@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Going Green - Vocabulary & Grammar Practice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FAF7F2;
+            color: #2D2D2D;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #E8E4DF;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #2D2D2D;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .header .subtitle {
+            font-size: 16px;
+            color: #8B8680;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #2D2D2D;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title .number {
+            background: #D4A5A5;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .rule-box {
+            background: #F9F6F1;
+            border-left: 4px solid #D4A5A5;
+            padding: 25px 30px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 30px;
+        }
+
+        .rule-box h3 {
+            font-size: 18px;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .vocab-item {
+            background: #FFFFFF;
+            border: 1px solid #E8E4DF;
+            border-radius: 10px;
+            padding: 15px 18px;
+        }
+
+        .vocab-item .word {
+            font-weight: 600;
+            color: #2D2D2D;
+            font-size: 15px;
+            margin-bottom: 3px;
+        }
+
+        .vocab-item .transcription {
+            font-size: 13px;
+            color: #8B6F6F;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+
+        .vocab-item .translation {
+            font-size: 14px;
+            color: #6B6B6B;
+        }
+
+        .grammar-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .grammar-table th {
+            background: #F9F6F1;
+            padding: 10px 12px;
+            text-align: left;
+            font-weight: 600;
+            color: #8B6F6F;
+            border-bottom: 2px solid #D4A5A5;
+        }
+
+        .grammar-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #E8E4DF;
+            vertical-align: top;
+        }
+
+        .grammar-table td:first-child {
+            font-weight: 600;
+            color: #8B6F6F;
+            width: 160px;
+        }
+
+        .grammar-table td:nth-child(2) {
+            font-style: italic;
+            color: #6B6B6B;
+            width: 220px;
+        }
+
+        .reading-text {
+            background: #F9F6F1;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .reading-text .title {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: #2D2D2D;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+
+        .reading-text .subtitle {
+            font-size: 13px;
+            color: #8B8680;
+            text-align: center;
+            font-style: italic;
+            margin-bottom: 25px;
+        }
+
+        .reading-text p {
+            margin-bottom: 18px;
+            text-indent: 0;
+        }
+
+        .exercise {
+            background: #FFFFFF;
+            border: 1px solid #E8E4DF;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .exercise-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2D2D2D;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .exercise-item {
+            margin-bottom: 15px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .exercise-item .gap {
+            display: inline-block;
+            min-width: 80px;
+            border-bottom: 2px solid #D4A5A5;
+            margin: 0 5px;
+        }
+
+        .speaking {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .speaking-card {
+            background: linear-gradient(135deg, #F9F6F1 0%, #F0EBE3 100%);
+            border-radius: 12px;
+            padding: 25px;
+            transition: transform 0.2s;
+        }
+
+        .speaking-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .speaking-card .icon {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .speaking-card .label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #8B6F6F;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .speaking-card .question {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+        }
+
+        .speaking-card .focus {
+            background: #FFFFFF;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #8B6F6F;
+            font-weight: 500;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #E8E4DF;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: #2D2D2D;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            color: #8B8680;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .speaking-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Going Green</h1>
+        <div class="subtitle">Vocabulary & Grammar Practice</div>
+    </div>
+
+    <!-- SECTION 1: VOCABULARY -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">1</div>
+            <div>Vocabulary</div>
+        </div>
+
+        <div class="vocab-grid">
+            <div class="vocab-item">
+                <div class="word">landfill</div>
+                <div class="transcription">[ˈlændfɪl]</div>
+                <div class="translation">свалка</div>
+            </div>
+            <div class="vocab-item">
+                <div class="word">decompose / break down</div>
+                <div class="transcription">[ˌdiːkəmˈpəʊz] / [breɪk daʊn]</div>
+                <div class="translation">разлагаться</div>
+            </div>
+            <div class="vocab-item">
+                <div class="word">harm the environment</div>
+                <div class="transcription">[hɑːm ði ɪnˈvaɪrənmənt]</div>
+                <div class="translation">вредить экологии</div>
+            </div>
+            <div class="vocab-item">
+                <div class="word">manufacturing</div>
+                <div class="transcription">[ˌmænjuˈfæktʃərɪŋ]</div>
+                <div class="translation">производство</div>
+            </div>
+            <div class="vocab-item">
+                <div class="word">chemicals</div>
+                <div class="transcription">[ˈkemɪkəlz]</div>
+                <div class="translation">химикаты</div>
+            </div>
+            <div class="vocab-item">
+                <div class="word">pollution</div>
+                <div class="transcription">[pəˈluːʃn]</div>
+                <div class="translation">загрязнение</div>
+            </div>
+            <div class="vocab-item">
+                <div class="word">recycle</div>
+                <div class="transcription">[ˌriːˈsaɪkl]</div>
+                <div class="translation">перерабатывать</div>
+            </div>
+            <div class="vocab-item">
+                <div class="word">throw away</div>
+                <div class="transcription">[θrəʊ əˈweɪ]</div>
+                <div class="translation">выбрасывать</div>
+            </div>
+            <div class="vocab-item">
+                <div class="word">reusable</div>
+                <div class="transcription">[riːˈjuːzəbl]</div>
+                <div class="translation">многоразовый</div>
+            </div>
+            <div class="vocab-item">
+                <div class="word">renewable resources</div>
+                <div class="transcription">[rɪˈnjuːəbl ˈriːsɔːsɪz]</div>
+                <div class="translation">возобновляемые ресурсы</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 2: GRAMMAR -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">2</div>
+            <div>Grammar in Context</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>Tenses for Talking About the Environment</h3>
+            <table class="grammar-table">
+                <tr>
+                    <th>Tense</th>
+                    <th>Use</th>
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Present Simple</td>
+                    <td>facts, regular actions</td>
+                    <td>Plastic <em>takes</em> 1,000 years to decompose.</td>
+                </tr>
+                <tr>
+                    <td>Present Continuous</td>
+                    <td>happening now, current trends</td>
+                    <td>The Earth <em>is getting</em> warmer.</td>
+                </tr>
+                <tr>
+                    <td>Present Perfect</td>
+                    <td>results up to now (often with <em>already</em>)</td>
+                    <td>Scientists <em>have found</em> plastic in oceans.</td>
+                </tr>
+                <tr>
+                    <td>Future Simple</td>
+                    <td>predictions, promises</td>
+                    <td>If we act now, the planet <em>will recover</em>.</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- SECTION 3: READING -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">3</div>
+            <div>Reading</div>
+        </div>
+
+        <div class="reading-text">
+            <div class="title">Plastic Bags: The Hidden Problem</div>
+            <div class="subtitle">Article for the school magazine "Eco Club"</div>
+            <p>Plastic bags are everywhere. We <span class="gap"></span> (1 — use) them every day when we go shopping, but most people don't think about where they come from. Plastic <span class="gap"></span> (2 — come) from oil, and its manufacturing <span class="gap"></span> (3 — cause) serious pollution.</p>
+            <p>Right now, our planet <span class="gap"></span> (4 — face) a huge environmental crisis. Every year, people <span class="gap"></span> (5 — throw) away millions of plastic bags. Most of them <span class="gap"></span> (6 — end) up in landfill sites, where they <span class="gap"></span> (7 — take) more than 1,000 years to decompose. Scientists <span class="gap"></span> (8 — already / find) plastic in the oceans, and many marine animals <span class="gap"></span> (9 — die) because they mistake plastic bags for food.</p>
+            <p>But there is good news too. Many countries <span class="gap"></span> (10 — already / start) banning plastic bags in shops. People <span class="gap"></span> (11 — begin) to use reusable fabric bags instead. If we all make small changes, the situation <span class="gap"></span> (12 — improve) in the future.</p>
+            <p>So next time you go shopping, remember: every plastic bag you refuse <span class="gap"></span> (13 — help) save our planet!</p>
+        </div>
+    </div>
+
+    <!-- SECTION 4: SPEAKING -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">4</div>
+            <div>Speaking</div>
+        </div>
+
+        <div class="speaking">
+            <div class="speaking-card">
+                <div class="icon">💬</div>
+                <div class="label">Personal</div>
+                <div class="question">What eco-friendly habits have you already adopted? Have you ever refused a plastic bag in a shop?</div>
+                <div class="focus">🎯 Use: Present Perfect</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">💬</div>
+                <div class="label">Personal</div>
+                <div class="question">How important is recycling in your daily life? Do you sort your rubbish at home? Why do (or don't) you think it matters?</div>
+                <div class="focus">🎯 Use: Present Simple</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🌍</div>
+                <div class="label">General</div>
+                <div class="question">Some people believe that protecting the environment is the government's responsibility, not ordinary people. Do you agree? Why is it important for everyone to care about nature?</div>
+                <div class="focus">🎯 Use: Present Simple</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🌍</div>
+                <div class="label">General</div>
+                <div class="question">Scientists have already found plastic in the deepest parts of the ocean. What will our planet look like in 50 years if we continue to throw away plastic?</div>
+                <div class="focus">🎯 Use: Present Perfect + Future Simple</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="logo">Daria<span>Blomma</span></div>
+    </div>
+</div>
+</body>
+</html>

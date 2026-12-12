@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phrasal Verbs: GO - Practice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FAF7F2;
+            color: #2D2D2D;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #E8E4DF;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #2D2D2D;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .header .subtitle {
+            font-size: 16px;
+            color: #8B8680;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #2D2D2D;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title .number {
+            background: #D4A5A5;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .rule-box {
+            background: #F9F6F1;
+            border-left: 4px solid #D4A5A5;
+            padding: 25px 30px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 30px;
+        }
+
+        .rule-box h3 {
+            font-size: 18px;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .pv-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 15px;
+        }
+
+        .pv-table td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #E8E4DF;
+            vertical-align: top;
+        }
+
+        .pv-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .pv-table td:first-child {
+            font-weight: 600;
+            color: #8B6F6F;
+            width: 140px;
+            white-space: nowrap;
+        }
+
+        .pv-table td:nth-child(2) {
+            font-style: italic;
+            color: #6B6B6B;
+            width: 200px;
+        }
+
+        .exercise {
+            background: #FFFFFF;
+            border: 1px solid #E8E4DF;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .exercise-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2D2D2D;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .exercise-item {
+            margin-bottom: 15px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .exercise-item .gap {
+            display: inline-block;
+            min-width: 80px;
+            border-bottom: 2px solid #D4A5A5;
+            margin: 0 5px;
+        }
+
+        .exercise-item .hint {
+            color: #8B8680;
+            font-style: italic;
+            font-size: 14px;
+        }
+
+        .speaking {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .speaking-card {
+            background: linear-gradient(135deg, #F9F6F1 0%, #F0EBE3 100%);
+            border-radius: 12px;
+            padding: 25px;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .speaking-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .speaking-card .icon {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .speaking-card .label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #8B6F6F;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .speaking-card .question {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+        }
+
+        .speaking-card .focus {
+            background: #FFFFFF;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #8B6F6F;
+            font-weight: 500;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #E8E4DF;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: #2D2D2D;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            color: #8B8680;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .speaking-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Phrasal Verbs: GO</h1>
+        <div class="subtitle">Vocabulary & Speaking Practice</div>
+    </div>
+
+    <!-- SECTION 1: THEORY -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">1</div>
+            <div>Meanings</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>Common Phrasal Verbs with "GO"</h3>
+            <table class="pv-table">
+                <tr>
+                    <td>go after</td>
+                    <td>chase, pursue — <em>преследовать, гнаться</em></td>
+                    <td>the dog went after the kitten</td>
+                </tr>
+                <tr>
+                    <td>go against</td>
+                    <td>oppose, disagree with — <em>идти против, противоречить</em></td>
+                    <td>go against the rules</td>
+                </tr>
+                <tr>
+                    <td>go down with</td>
+                    <td>become ill — <em>заболеть (чем-то)</em></td>
+                    <td>go down with the flu</td>
+                </tr>
+                <tr>
+                    <td>go off</td>
+                    <td>spoil (food), ring (alarm) — <em>испортиться; звонить</em></td>
+                    <td>The milk has gone off.</td>
+                </tr>
+                <tr>
+                    <td>go on</td>
+                    <td>continue, happen — <em>продолжаться; происходить</em></td>
+                    <td>What's going on here?</td>
+                </tr>
+                <tr>
+                    <td>go out</td>
+                    <td>leave home for fun, stop burning — <em>гулять; гаснуть</em></td>
+                    <td>go out with friends</td>
+                </tr>
+                <tr>
+                    <td>go through</td>
+                    <td>experience, suffer — <em>переживать, проходить через</em></td>
+                    <td>go through a difficult time</td>
+                </tr>
+                <tr>
+                    <td>go up</td>
+                    <td>increase — <em>повышаться, расти</em></td>
+                    <td>Prices went up again.</td>
+                </tr>
+                <tr>
+                    <td>go with</td>
+                    <td>match, suit — <em>подходить, сочетаться</em></td>
+                    <td>This shirt goes with my trousers.</td>
+                </tr>
+                <tr>
+                    <td>go without</td>
+                    <td>manage without something — <em>обходиться без чего-то</em></td>
+                    <td>I can't go without coffee.</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Exercise: Fill in the particle (after, down with, off, on, out, through, up, with, without, against)</div>
+            <div class="exercise-item">1. The dog went <span class="gap"></span> the kitten. <span class="hint">(chased)</span></div>
+            <div class="exercise-item">2. Does this pink shirt go <span class="gap"></span> my blue trousers? <span class="hint">(match)</span></div>
+            <div class="exercise-item">3. The cheese smells funny. It's probably gone <span class="gap"></span>. <span class="hint">(spoiled)</span></div>
+            <div class="exercise-item">4. Jane went <span class="gap"></span> the flu yesterday, so she didn't go to school. <span class="hint">(became ill)</span></div>
+            <div class="exercise-item">5. Laura is unhappy. She is going <span class="gap"></span> a very difficult time. <span class="hint">(experiencing)</span></div>
+            <div class="exercise-item">6. Camels can go <span class="gap"></span> water longer than any other animal. <span class="hint">(not have)</span></div>
+            <div class="exercise-item">7. The price of petrol has gone <span class="gap"></span> again. <span class="hint">(increased)</span></div>
+            <div class="exercise-item">8. My alarm clock goes <span class="gap"></span> at 7 AM every morning. <span class="hint">(rings)</span></div>
+            <div class="exercise-item">9. I can't go <span class="gap"></span> my morning coffee — I'd be useless all day! <span class="hint">(manage without)</span></div>
+            <div class="exercise-item">10. His opinion goes <span class="gap"></span> everything our teacher said. <span class="hint">(opposes)</span></div>
+        </div>
+
+        <div class="speaking">
+            <div class="speaking-card">
+                <div class="icon">💬</div>
+                <div class="label">Personal</div>
+                <div class="question">Have you ever gone down with something serious? What happened and how did you recover?</div>
+                <div class="focus">🎯 Use: go down with, go through</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">💬</div>
+                <div class="label">Personal</div>
+                <div class="question">What is one thing you could never go without for a whole week? Why is it so important to you?</div>
+                <div class="focus">🎯 Use: go without, go for</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🌍</div>
+                <div class="label">General</div>
+                <div class="question">Food prices keep going up everywhere. How does this affect families, and what can people do about it?</div>
+                <div class="focus">🎯 Use: go up, go without</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🌍</div>
+                <div class="label">General</div>
+                <div class="question">Some teenagers go out with friends every weekend, while others prefer staying at home. Which lifestyle is healthier, and why?</div>
+                <div class="focus">🎯 Use: go out, go on, go in for</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="logo">Daria<span>Blomma</span></div>
+    </div>
+</div>
+</body>
+</html>

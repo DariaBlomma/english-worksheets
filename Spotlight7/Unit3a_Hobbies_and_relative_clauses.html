@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies & Relative Clauses</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #2D2D2D;
+            line-height: 1.6;
+            padding: 40px 20px;
+            background: linear-gradient(180deg, #f5ecec 0%, #FAF7F2 35%, #FAF7F2 100%);
+            position: relative;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'><g fill='none' stroke='%23e5c2c2' stroke-width='0.8' stroke-linecap='round'><g opacity='0.35'><path d='M30 30 L30 50 M20 40 L40 40 M23 33 L37 47 M23 47 L37 33'/></g><g opacity='0.25'><path d='M150 60 L150 80 M140 70 L160 70 M143 63 L157 77 M143 77 L157 63'/></g><g opacity='0.4'><path d='M80 140 L80 160 M70 150 L90 150 M73 143 L87 157 M73 157 L87 143'/></g><g opacity='0.2'><path d='M170 160 L170 176 M162 168 L178 168 M164 162 L176 174 M164 174 L176 162'/></g><g opacity='0.3'><path d='M40 110 L40 122 M34 116 L46 116 M36 112 L44 120 M36 120 L44 112'/></g><g opacity='0.22'><path d='M120 30 L120 42 M114 36 L126 36 M116 32 L124 40 M116 40 L124 32'/></g></g></svg>");
+            background-size: 200px 200px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(2px);
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+            position: relative;
+            z-index: 1;
+        }
+
+        .header { text-align: center; margin-bottom: 50px; padding-bottom: 30px; border-bottom: 2px solid #ecd9d9; }
+        .header h1 { font-family: 'Playfair Display', serif; font-size: 42px; color: #2D2D2D; margin-bottom: 10px; letter-spacing: -1px; }
+        .header .subtitle { font-size: 16px; color: #8B8680; font-weight: 300; letter-spacing: 2px; text-transform: uppercase; }
+
+        .section { margin-bottom: 50px; }
+        .section-title { font-family: 'Playfair Display', serif; font-size: 28px; color: #2D2D2D; margin-bottom: 25px; display: flex; align-items: center; gap: 15px; }
+        .section-title .number { background: #b5838d; color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 600; flex-shrink: 0; }
+
+        .rule-box { background: #faf3f3; border-left: 4px solid #b5838d; padding: 25px 30px; border-radius: 0 12px 12px 0; margin-bottom: 30px; }
+        .rule-box h3 { font-size: 18px; color: #2D2D2D; margin-bottom: 15px; font-weight: 600; letter-spacing: 0.5px; }
+        .rule-box .rule-item { margin-bottom: 12px; font-size: 15px; line-height: 1.7; }
+        .rule-box .rule-item strong { color: #b5838d; font-weight: 600; }
+        .rule-box .example { font-style: italic; color: #6B6B6B; margin-left: 20px; margin-top: 5px; font-size: 14px; }
+        .rule-box .alert { margin-top: 16px; border-top: 1px dashed #ecd9d9; background: #f6e9e9; padding: 12px 15px; border-radius: 6px; }
+        .rule-box .alert strong { color: #b5838d; }
+
+        .pronoun-table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #FFFFFF; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+        .pronoun-table thead { background: #b5838d; color: white; }
+        .pronoun-table th { padding: 12px 20px; text-align: center; font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; }
+        .pronoun-table th:first-child { width: 35%; }
+        .pronoun-table td { padding: 14px 20px; border-bottom: 1px solid #ecd9d9; font-size: 15px; }
+        .pronoun-table td:first-child { font-weight: 700; color: #b5838d; font-size: 16px; background: #faf3f3; }
+        .pronoun-table tbody tr:nth-child(even) { background: #faf3f3; }
+        .pronoun-table tbody tr:hover { background: #f3e0e0; }
+
+        .exercise { background: #FFFFFF; border: 1px solid #ecd9d9; border-radius: 12px; padding: 30px; margin-bottom: 30px; }
+        .exercise-title { font-size: 16px; font-weight: 600; color: #2D2D2D; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 1px; }
+        .exercise-item { margin-bottom: 15px; font-size: 15px; line-height: 1.8; padding-bottom: 14px; border-bottom: 1px dotted #ecd9d9; }
+        .exercise-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        .answer-line { display: block; margin-top: 6px; border-bottom: 2px solid #b5838d; min-height: 22px; }
+        .gap-pronoun { display: inline-block; min-width: 90px; border-bottom: 2px dashed #b5838d; margin: 0 3px; }
+
+        .word-bank { background: #faf3f3; border: 1px dashed #b5838d; border-radius: 10px; padding: 14px 20px; margin-bottom: 20px; font-size: 15px; text-align: center; }
+        .word-bank strong { color: #b5838d; }
+        .word-bank span { display: inline-block; margin: 4px 8px; padding: 3px 10px; background: #fff; border-radius: 20px; border: 1px solid #ecd9d9; font-weight: 600; color: #2D2D2D; }
+
+        .footer { text-align: center; margin-top: 40px; padding-top: 30px; border-top: 1px solid #ecd9d9; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 18px; color: #2D2D2D; letter-spacing: 1px; }
+        .logo span { font-family: 'Inter', sans-serif; font-weight: 300; color: #8B8680; }
+
+        @media print {
+            body { padding: 0; background: white; }
+            body::before { display: none; }
+            .container { box-shadow: none; padding: 30px; background: white; }
+        }
+        @media (max-width: 700px) {
+            .container { padding: 25px; }
+            .header h1 { font-size: 32px; }
+            .pronoun-table { font-size: 13px; }
+            .pronoun-table th, .pronoun-table td { padding: 8px 12px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="header">
+        <h1>Hobbies &amp; Relative Clauses</h1>
+        <div class="subtitle">Vocabulary · Grammar · Practice</div>
+    </div>
+
+    <!-- 1. VOCABULARY -->
+    <div class="section">
+        <div class="section-title"><span class="number">1</span> Hobbies &amp; Character</div>
+        <table class="pronoun-table">
+            <thead><tr><th>English</th><th>Русский</th></tr></thead>
+            <tbody>
+            <tr><td>sewing</td><td>шитьё</td></tr>
+            <tr><td>writing stories</td><td>сочинение историй</td></tr>
+            <tr><td>skateboarding</td><td>катание на скейтборде</td></tr>
+            <tr><td>ice-skating</td><td>катание на коньках</td></tr>
+            <tr><td>knitting</td><td>вязание</td></tr>
+            <tr><td>collecting stamps</td><td>коллекционирование марок</td></tr>
+            <tr><td>playing chess</td><td>игра в шахматы</td></tr>
+            <tr><td>boxing</td><td>бокс</td></tr>
+            <tr><td>fencing</td><td>фехтование</td></tr>
+            <tr><td>football</td><td>футбол</td></tr>
+            <tr><td>painting</td><td>рисование, живопись</td></tr>
+            <tr><td>songwriting</td><td>написание песен</td></tr>
+            <tr><td>artistic</td><td>артистичный, творческий</td></tr>
+            <tr><td>creative</td><td>креативный</td></tr>
+            <tr><td>daring</td><td>смелый, отважный</td></tr>
+            <tr><td>fit</td><td>подтянутый, в форме</td></tr>
+            <tr><td>patient</td><td>терпеливый</td></tr>
+            <tr><td>be popular with</td><td>быть популярным среди</td></tr>
+            <tr><td>hold the record</td><td>держать рекорд</td></tr>
+            <tr><td>help people in need</td><td>помогать нуждающимся</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- 2. GRAMMAR RULE -->
+    <div class="section">
+        <div class="section-title"><span class="number">2</span> Relative Pronouns &amp; Adverbs</div>
+        <div class="rule-box">
+            <h3>Как связать два предложения в одно</h3>
+            <div class="rule-item"><strong>who / that</strong> — про людей (кто, который)</div>
+            <div class="rule-item"><strong>which / that</strong> — про предметы и животных (который, что)</div>
+            <div class="rule-item"><strong>whose</strong> — принадлежность (чей, чья, чьё)</div>
+            <div class="rule-item"><strong>when</strong> — про время (когда, в котором)</div>
+            <div class="rule-item"><strong>where</strong> — про место (где, в котором)</div>
+            <div class="rule-item"><strong>why</strong> — про причину (почему, по которой)</div>
+            <div class="example">The boy <strong>who</strong> plays chess is my friend. — Мальчик, <strong>который</strong> играет в шахматы, мой друг.</div>
+            <div class="example">This is the park <strong>where</strong> I skate. — Это парк, <strong>где</strong> я катаюсь.</div>
+            <div class="alert"><strong>Запомни:</strong> <strong>that</strong> можно ставить вместо <strong>who</strong> (люди) и вместо <strong>which</strong> (предметы). Но <strong>that</strong> НЕ используют после запятой и вместо where / when / why.</div>
+        </div>
+    </div>
+
+    <!-- 3. EXERCISE 1: INSERT -->
+    <div class="section">
+        <div class="section-title"><span class="number">3</span> Вставь нужное слово</div>
+        <div class="exercise">
+            <div class="exercise-title">Exercise A — fill in the gap</div>
+            <div class="word-bank">
+                <strong>Word bank:</strong>
+                <span>who</span><span>which</span><span>that</span><span>whose</span><span>when</span><span>where</span><span>why</span>
+            </div>
+            <div class="exercise-item">1. This is the skate park <span class="gap-pronoun"></span> I skate regularly.</div>
+            <div class="exercise-item">2. The boy <span class="gap-pronoun"></span> won the chess tournament is my cousin.</div>
+            <div class="exercise-item">3. My sister, <span class="gap-pronoun"></span> loves knitting, made me a warm scarf.</div>
+            <div class="exercise-item">4. That's the stamp <span class="gap-pronoun"></span> I bought in London.</div>
+            <div class="exercise-item">5. Do you know the girl <span class="gap-pronoun"></span> painting won a prize?</div>
+            <div class="exercise-item">6. The year <span class="gap-pronoun"></span> I started fencing was 2023.</div>
+            <div class="exercise-item">7. This is the reason <span class="gap-pronoun"></span> I gave up boxing.</div>
+            <div class="exercise-item">8. The sport <span class="gap-pronoun"></span> needs a lot of patience is chess.</div>
+            <div class="exercise-item">9. The coach <span class="gap-pronoun"></span> trains our team is very daring.</div>
+            <div class="exercise-item">10. The club <span class="gap-pronoun"></span> we practise ice-skating is near the park.</div>
+        </div>
+    </div>
+
+    <!-- 4. EXERCISE 2: TRANSLATE -->
+    <div class="section">
+        <div class="section-title"><span class="number">4</span> Переведи на английский</div>
+        <div class="exercise">
+            <div class="exercise-title">Exercise B — use a relative word</div>
+            <div class="exercise-item">1. Это девушка, которая играет в футбол лучше всех.<span class="answer-line"></span></div>
+            <div class="exercise-item">2. Книга, которую я читаю сейчас, о приключениях.<span class="answer-line"></span></div>
+            <div class="exercise-item">3. Парень, чей велосипед сломался, очень расстроился.<span class="answer-line"></span></div>
+            <div class="exercise-item">4. Место, где мы занимаемся боксом, находится в центре.<span class="answer-line"></span></div>
+            <div class="exercise-item">5. Лето, когда я начал кататься на скейтборде, было жарким.<span class="answer-line"></span></div>
+            <div class="exercise-item">6. Я не понимаю причину, почему он бросил рисование.<span class="answer-line"></span></div>
+            <div class="exercise-item">7. Хобби, которое требует смелости, — это фехтование.<span class="answer-line"></span></div>
+            <div class="exercise-item">8. Учитель, который учит нас пению, очень терпеливый.<span class="answer-line"></span></div>
+            <div class="exercise-item">9. Это фотография, которую я сделал на уроке живописи.<span class="answer-line"></span></div>
+            <div class="exercise-item">10. Девочка, которая вяжет шарфы, — моя соседка.<span class="answer-line"></span></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="logo">English Worksheet <span>· A2 · Hobbies</span></div>
+    </div>
+
+</div>
+</body>
+</html>

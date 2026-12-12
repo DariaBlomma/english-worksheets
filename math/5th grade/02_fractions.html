@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Fractions</title>
+    <title>Lesson 2 · Mixed Numbers</title>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -14,6 +14,8 @@
             --accent-soft: #C9D1C0;
             --line: #E8E1D4;
             --highlight: #F3EDE1;
+            --script-bg: #F5EFE6;
+            --script-accent: #B89770;
         }
 
         * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -66,10 +68,6 @@
             letter-spacing: 0.3px;
         }
 
-        h2.page-break {
-            page-break-before: always;
-        }
-
         h3 {
             font-family: 'Inter', sans-serif;
             font-weight: 500;
@@ -82,34 +80,6 @@
         }
 
         p { margin-bottom: 14px; color: var(--ink); }
-
-        ol.plan {
-            list-style: none;
-            counter-reset: plan;
-            padding: 0;
-            margin-bottom: 10px;
-        }
-
-        ol.plan li {
-            counter-increment: plan;
-            padding: 12px 0 12px 48px;
-            position: relative;
-            border-bottom: 1px solid var(--line);
-            font-size: 14px;
-        }
-
-        ol.plan li:last-child { border-bottom: none; }
-
-        ol.plan li::before {
-            content: counter(plan, decimal-leading-zero);
-            position: absolute;
-            left: 0;
-            top: 12px;
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 18px;
-            color: var(--accent);
-            font-weight: 500;
-        }
 
         .definitions {
             background: var(--highlight);
@@ -128,6 +98,44 @@
         .definitions strong {
             font-weight: 500;
             color: var(--accent);
+        }
+
+        .scripts {
+            background: var(--script-bg);
+            padding: 24px 28px;
+            border-left: 2px solid var(--script-accent);
+            margin: 20px 0 36px 0;
+        }
+
+        .scripts h3 {
+            color: var(--script-accent);
+            margin-top: 0;
+            margin-bottom: 18px;
+        }
+
+        .script {
+            margin-bottom: 18px;
+            padding-left: 18px;
+            border-left: 1px solid var(--accent-soft);
+            font-size: 13.5px;
+            line-height: 1.7;
+            color: var(--ink);
+        }
+
+        .script:last-child { margin-bottom: 0; }
+
+        .script-label {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--script-accent);
+            letter-spacing: 0.3px;
+            margin-bottom: 4px;
+        }
+
+        .script p {
+            font-style: italic;
+            margin-bottom: 0;
         }
 
         table {
@@ -175,6 +183,14 @@
             font-style: italic;
         }
 
+        .key-phrases {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+            margin-bottom: 30px;
+        }
+
         .key-phrase {
             display: inline-block;
             background: var(--accent);
@@ -183,7 +199,6 @@
             font-size: 13px;
             font-weight: 500;
             letter-spacing: 0.3px;
-            margin-top: 10px;
             border-radius: 2px;
         }
 
@@ -269,111 +284,37 @@
 <div class="page">
 
     <h1>Fractions</h1>
-    <div class="subtitle">Обыкновенные дроби</div>
-
-    <h3>Lesson Plan</h3>
-    <ol class="plan">
-        <li>Lesson 1 · Basics — what a fraction is, numerator and denominator, how to read fractions.</li>
-        <li>Lesson 2 · Mixed numbers — improper fractions, converting to and from mixed numbers.</li>
-    </ol>
-
-    <!-- =========================== LESSON 1 =========================== -->
-    <h2>Lesson 1 · Basics</h2>
-
-    <div class="definitions">
-        <p><strong>What a fraction is.</strong> A fraction represents equal parts of a whole.</p>
-        <p><strong>Numerator and denominator.</strong> The top number is the numerator (how many parts we have). The bottom number is the denominator (how many equal parts the whole is divided into).</p>
-    </div>
-
-    <h3>Word Bank</h3>
-    <table>
-        <thead>
-        <tr>
-            <th style="width:28%;">Русский</th>
-            <th style="width:26%;">English</th>
-            <th style="width:22%;">IPA</th>
-            <th style="width:24%;">Note</th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr>
-            <td>дробь</td>
-            <td class="term-en">fraction</td>
-            <td class="ipa">/ˈfræk.ʃən/</td>
-            <td class="note">Базовый термин. Часто уточняют: <em>common fraction</em>.</td>
-        </tr>
-        <tr>
-            <td>числитель</td>
-            <td class="term-en">numerator</td>
-            <td class="ipa">/ˈnjuː.mər.eɪ.tər/</td>
-            <td class="note">Ударение на второй слог. Верхнее число.</td>
-        </tr>
-        <tr>
-            <td>знаменатель</td>
-            <td class="term-en">denominator</td>
-            <td class="ipa">/dɪˈnɒm.ɪ.neɪ.tər/</td>
-            <td class="note">Ударение на второй слог. Нижнее число.</td>
-        </tr>
-        <tr>
-            <td>равные части</td>
-            <td class="term-en">equal parts</td>
-            <td class="ipa">/ˈiː.kwəl pɑːts/</td>
-            <td class="note">Ключевое понятие при введении темы.</td>
-        </tr>
-        <tr>
-            <td>правильная / неправильная дробь</td>
-            <td class="term-en">proper / improper fraction</td>
-            <td class="ipa">/ˈprɒp.ər/ <br> /ɪmˈprɒp.ər/</td>
-            <td class="note">Proper: числитель &lt; знаменателя.</td>
-        </tr>
-        <tr>
-            <td>читать дробь (напр., 3/5)</td>
-            <td class="term-en">three fifths</td>
-            <td class="ipa">/θriː fɪfθs/</td>
-            <td class="note">Числитель — количественное, знаменатель — порядковое + <em>s</em> (если числитель &gt; 1).</td>
-        </tr>
-        <tr>
-            <td>половина / четверть</td>
-            <td class="term-en">a half / a quarter</td>
-            <td class="ipa">/ə hɑːf/ <br> /ə ˈkwɔː.tər/</td>
-            <td class="note">Исключения: 1/2 и 1/4 (или <em>one fourth</em> в US).</td>
-        </tr>
-        </tbody>
-    </table>
-
-    <div class="key-phrase">Key phrase: The top number is the numerator, and the bottom number is the denominator.</div>
-
-    <div class="tasks">
-
-        <div class="task">
-            <div class="task-number">Task 01</div>
-            <div class="task-title">Read the fractions</div>
-            <p>Look at the fractions below. Imagine you are teaching your 5th-grade students how to read them aloud. Write the English word form for each fraction next to it.</p>
-            <ul class="fraction-list">
-                <li><strong>1/2</strong> → ____________________</li>
-                <li><strong>3/4</strong> → ____________________</li>
-                <li><strong>5/8</strong> → ____________________</li>
-                <li><strong>7/10</strong> → ____________________</li>
-                <li><strong>2/3</strong> → ____________________</li>
-            </ul>
-        </div>
-
-        <div class="task">
-            <div class="task-number">Task 02</div>
-            <div class="task-title">Check understanding</div>
-            <p>Formulate 3 to 5 clarifying questions to ask your students about fractions. Use the Present Simple tense. Your questions should check if the students understand the roles of the numerator and the denominator.</p>
-        </div>
-
-    </div>
-
-    <!-- =========================== LESSON 2 =========================== -->
-    <h2 class="page-break">Lesson 2 · Mixed Numbers</h2>
+    <div class="subtitle">Lesson 2 · Mixed Numbers</div>
 
     <div class="definitions">
         <p><strong>What a mixed number is.</strong> A mixed number has two parts: a <strong>whole part</strong> and a <strong>fractional part</strong>. For example, 2 ¹/₃ (two and one third).</p>
         <p><strong>How to read a mixed number.</strong> We always say "<em>and</em>" between the whole part and the fraction: 2 ¹/₃ → "two <em>and</em> one third".</p>
         <p><strong>How to convert an improper fraction to a mixed number.</strong> We divide the numerator by the denominator. The quotient is the whole part. The remainder is the new numerator. The denominator stays the same.</p>
         <p><strong>How to convert a mixed number to an improper fraction.</strong> We multiply the whole number by the denominator, add the numerator, and write the result over the denominator.</p>
+    </div>
+
+    <div class="scripts">
+        <h3>Teacher Scripts</h3>
+
+        <div class="script">
+            <div class="script-label">Script 1 · What a mixed number is</div>
+            <p>"A <strong>mixed number</strong> has two parts: a <strong>whole part</strong> and a <strong>fractional part</strong>. For example, 2 ¹/₃ — two is the whole part, and one third is the fractional part."</p>
+        </div>
+
+        <div class="script">
+            <div class="script-label">Script 2 · How to read a mixed number</div>
+            <p>"We read 2 ¹/₃ as 'two <em>and</em> one third'. We always say '<em>and</em>' between the whole part and the fraction."</p>
+        </div>
+
+        <div class="script">
+            <div class="script-label">Script 3 · Converting an improper fraction to a mixed number</div>
+            <p>"Let's <strong>convert</strong> the improper fraction 7/3 to a mixed number. First, we <strong>divide</strong> the numerator (7) <strong>by</strong> the denominator (3). The <strong>quotient</strong> is 2 — this is the <strong>whole part</strong>. The <strong>remainder</strong> is 1 — this is the new numerator. The denominator stays the same. So, 7/3 = 2 ¹/₃."</p>
+        </div>
+
+        <div class="script">
+            <div class="script-label">Script 4 · Converting a mixed number to an improper fraction</div>
+            <p>"Now let's <strong>convert</strong> the mixed number 2 ¹/₃ back to an improper fraction. First, we <strong>multiply</strong> the whole number (2) <strong>by</strong> the denominator (3). We get 6. Then, we <strong>add</strong> the numerator (1). We get 7. Finally, we write 7 over the denominator (3). So, 2 ¹/₃ = 7/3."</p>
+        </div>
     </div>
 
     <h3>Word Bank</h3>
@@ -456,7 +397,15 @@
         </tbody>
     </table>
 
-    <div class="key-phrase">Key phrase: The quotient is the whole part, and the remainder is the new numerator.</div>
+    <h3>Key Phrases</h3>
+    <div class="key-phrases">
+        <div class="key-phrase">The quotient is the whole part.</div>
+        <div class="key-phrase">The remainder is the new numerator.</div>
+        <div class="key-phrase">The denominator stays the same.</div>
+        <div class="key-phrase">Multiply the whole number by the denominator.</div>
+        <div class="key-phrase">Add the numerator to the result.</div>
+        <div class="key-phrase">Write the result over the denominator.</div>
+    </div>
 
     <div class="tasks">
 
