@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Present Perfect vs Present Perfect Continuous</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FAF7F2;
+            color: #2D2D2D;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #E8E4DF;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #2D2D2D;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .header .subtitle {
+            font-size: 16px;
+            color: #8B8680;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #2D2D2D;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title .number {
+            background: #D4A5A5;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .rule-box {
+            background: #F9F6F1;
+            border-left: 4px solid #D4A5A5;
+            padding: 25px 30px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 30px;
+        }
+
+        .rule-box h3 {
+            font-size: 18px;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .rule-box .rule-item {
+            margin-bottom: 12px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .rule-box .rule-item strong {
+            color: #8B6F6F;
+            font-weight: 600;
+        }
+
+        .rule-box .example {
+            font-style: italic;
+            color: #6B6B6B;
+            margin-left: 20px;
+            margin-top: 5px;
+        }
+
+        .rule-box .category {
+            margin-top: 15px;
+            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #8B6F6F;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .rule-box .word-list {
+            margin-left: 20px;
+            font-size: 15px;
+            color: #2D2D2D;
+            margin-bottom: 12px;
+        }
+
+        .rule-box .word-list em {
+            color: #8B6F6F;
+            font-style: italic;
+        }
+
+        .grammar-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .grammar-table th {
+            background: #F9F6F1;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: 600;
+            color: #8B6F6F;
+            border-bottom: 2px solid #D4A5A5;
+        }
+
+        .grammar-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #E8E4DF;
+            vertical-align: top;
+        }
+
+        .grammar-table td:first-child {
+            font-weight: 600;
+            color: #8B6F6F;
+            width: 180px;
+        }
+
+        .grammar-table td:nth-child(2) {
+            font-style: italic;
+            color: #6B6B6B;
+            width: 280px;
+        }
+
+        .exercise {
+            background: #FFFFFF;
+            border: 1px solid #E8E4DF;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .exercise-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2D2D2D;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .exercise-item {
+            margin-bottom: 15px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .exercise-item .gap {
+            display: inline-block;
+            min-width: 120px;
+            border-bottom: 2px solid #D4A5A5;
+            margin: 0 5px;
+        }
+
+        .exercise-item .russian {
+            color: #8B8680;
+            font-style: italic;
+            display: block;
+            margin-top: 3px;
+            margin-left: 20px;
+        }
+
+        .state-verb-note {
+            background: #FFF5F5;
+            border-left: 4px solid #E8A0A0;
+            padding: 15px 20px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 20px;
+            font-size: 14px;
+            color: #6B6B6B;
+        }
+
+        .state-verb-note strong {
+            color: #8B6F6F;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #E8E4DF;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: #2D2D2D;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            color: #8B8680;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Present Perfect vs Present Perfect Continuous</h1>
+        <div class="subtitle">Grammar Practice</div>
+    </div>
+
+    <!-- SECTION 1: THEORY -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">1</div>
+            <div>Theory</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>How to form & when to use</h3>
+            <table class="grammar-table">
+                <tr>
+                    <th>Tense</th>
+                    <th>Form</th>
+                    <th>Use</th>
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Present Perfect</td>
+                    <td>have/has + V3</td>
+                    <td>Result, experience, completed action</td>
+                    <td>I <em>have cooked</em> dinner. (It's ready!)</td>
+                </tr>
+                <tr>
+                    <td>Present Perfect Continuous</td>
+                    <td>have/has been + V-ing</td>
+                    <td>Duration, process, action still going on</td>
+                    <td>I <em>have been cooking</em> for two hours. (Still cooking or just stopped)</td>
+                </tr>
+            </table>
+
+            <div class="category">Key difference</div>
+            <div class="word-list"><strong>PP</strong> = <em>what</em> has been done (result). <strong>PP-C</strong> = <em>how long</em> it has been happening (process).</div>
+
+            <div class="category">Common markers</div>
+            <div class="word-list"><strong>PP:</strong> already, yet, just, ever, never, today, this week</div>
+            <div class="word-list"><strong>PP-C:</strong> for, since, how long, all day/morning/week</div>
+
+            <div class="category">⚠️ State verbs (no Continuous!)</div>
+            <div class="word-list"><em>know, believe, want, need, like, love, hate, prefer, understand, remember, forget, belong, own, seem, appear, mean, cost</em></div>
+            <div class="word-list">These verbs are <strong>never</strong> used in Present Perfect Continuous. Always use Present Perfect.</div>
+            <div class="example">I <em>have known</em> him for years. (NOT: I have been knowing him...)</div>
+        </div>
+    </div>
+
+    <!-- SECTION 2: EXERCISE 1 -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">2</div>
+            <div>Exercise 1: Fill in the gaps</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Put the verbs in brackets into Present Perfect or Present Perfect Continuous</div>
+            <div class="exercise-item">1. I <span class="gap"></span> (cook) dinner for two hours, and it's finally ready!</div>
+            <div class="exercise-item">2. She <span class="gap"></span> (eat) three apples today.</div>
+            <div class="exercise-item">3. We <span class="gap"></span> (recycle) plastic bottles for five years.</div>
+            <div class="exercise-item">4. They <span class="gap"></span> (just / finish) their homework.</div>
+            <div class="exercise-item">5. He <span class="gap"></span> (wait) for the bus since 8 AM.</div>
+            <div class="exercise-item">6. My parents <span class="gap"></span> (grow) vegetables in their garden since spring.</div>
+            <div class="exercise-item">7. I <span class="gap"></span> (never / try) sushi before.</div>
+            <div class="exercise-item">8. The children <span class="gap"></span> (play) in the park all afternoon.</div>
+            <div class="exercise-item">9. She <span class="gap"></span> (lose) her keys again!</div>
+            <div class="exercise-item">10. We <span class="gap"></span> (learn) English for six years.</div>
+        </div>
+    </div>
+
+    <!-- SECTION 3: EXERCISE 2 -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">3</div>
+            <div>Exercise 2: Translate into English</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Translate the sentences using Present Perfect or Present Perfect Continuous</div>
+            <div class="exercise-item">1. Я читаю эту книгу уже две недели.
+                <span class="russian">I ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">2. Она приготовила ужин.
+                <span class="russian">She ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">3. Они живут в этом городе с 2010 года.
+                <span class="russian">They ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">4. Мы уже посмотрели этот фильм.
+                <span class="russian">We ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">5. Он работает над проектом весь день.
+                <span class="russian">He ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">6. Ты когда-нибудь был в Лондоне?
+                <span class="russian">___________________________________________________</span>
+            </div>
+            <div class="exercise-item">7. Дождь идёт с утра.
+                <span class="russian">It ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">8. Я потерял свой телефон.
+                <span class="russian">I ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">9. Они изучают французский уже три года.
+                <span class="russian">They ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">10. Она написала пять писем сегодня.
+                <span class="russian">She ___________________________________________________</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 4: EXERCISE 3 -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">4</div>
+            <div>Exercise 3: State verbs trap!</div>
+        </div>
+
+        <div class="state-verb-note">
+            <strong>Remember:</strong> State verbs (know, want, love, understand, own, believe...) are <strong>never</strong> used in Continuous form. Always use Present Perfect with them!
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Choose the correct form. Watch out for state verbs!</div>
+            <div class="exercise-item">1. I <span class="gap"></span> (know) him for ten years.</div>
+            <div class="exercise-item">2. She <span class="gap"></span> (study) English since she was 10.</div>
+            <div class="exercise-item">3. We <span class="gap"></span> (want) to visit Japan for a long time.</div>
+            <div class="exercise-item">4. They <span class="gap"></span> (live) in this house since 2015.</div>
+            <div class="exercise-item">5. He <span class="gap"></span> (understand) the problem now.</div>
+            <div class="exercise-item">6. I <span class="gap"></span> (read) this article for 20 minutes.</div>
+            <div class="exercise-item">7. She <span class="gap"></span> (love) chocolate since childhood.</div>
+            <div class="exercise-item">8. We <span class="gap"></span> (wait) for you for an hour!</div>
+            <div class="exercise-item">9. They <span class="gap"></span> (own) this company for 20 years.</div>
+            <div class="exercise-item">10. He <span class="gap"></span> (work) at this factory since he graduated.</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="logo">Daria<span>Blomma</span></div>
+    </div>
+</div>
+</body>
+</html>

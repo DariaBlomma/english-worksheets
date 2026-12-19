@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Present Continuous — Celebrations</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #2D2D2D;
+            line-height: 1.6;
+            padding: 40px 20px;
+            background:
+                    linear-gradient(180deg, #E8F1F5 0%, #FAF7F2 35%, #FAF7F2 100%);
+            position: relative;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'><g fill='none' stroke='%238FB8CC' stroke-width='0.8' stroke-linecap='round'><g opacity='0.35'><path d='M30 30 L30 50 M20 40 L40 40 M23 33 L37 47 M23 47 L37 33'/></g><g opacity='0.25'><path d='M150 60 L150 80 M140 70 L160 70 M143 63 L157 77 M143 77 L157 63'/></g><g opacity='0.4'><path d='M80 140 L80 160 M70 150 L90 150 M73 143 L87 157 M73 157 L87 143'/></g><g opacity='0.2'><path d='M170 160 L170 176 M162 168 L178 168 M164 162 L176 174 M164 174 L176 162'/></g><g opacity='0.3'><path d='M40 110 L40 122 M34 116 L46 116 M36 112 L44 120 M36 120 L44 112'/></g><g opacity='0.22'><path d='M120 30 L120 42 M114 36 L126 36 M116 32 L124 40 M116 40 L124 32'/></g></g></svg>");
+            background-size: 200px 200px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(2px);
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #F5D5B5;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #2D2D2D;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .header .subtitle {
+            font-size: 16px;
+            color: #8B8680;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #2D2D2D;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title .number {
+            background: #E8833A;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .rule-box {
+            background: #FFF5EB;
+            border-left: 4px solid #E8833A;
+            padding: 25px 30px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 30px;
+        }
+
+        .rule-box h3 {
+            font-size: 18px;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .rule-box .rule-item {
+            margin-bottom: 12px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .rule-box .rule-item strong {
+            color: #C4652A;
+            font-weight: 600;
+        }
+
+        .rule-box .example {
+            font-style: italic;
+            color: #6B6B6B;
+            margin-left: 20px;
+            margin-top: 5px;
+            font-size: 14px;
+        }
+
+        .rule-box .alert {
+            margin-top: 16px;
+            padding-top: 14px;
+            border-top: 1px dashed #F5D5B5;
+            background: #FFF0E0;
+            padding: 12px 15px;
+            border-radius: 6px;
+        }
+
+        .rule-box .alert strong {
+            color: #C4652A;
+        }
+
+        /* ТРЁХКОЛОНОЧНАЯ СЕТКА ФОРМ */
+        .tense-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 16px;
+            margin: 20px 0;
+        }
+
+        .tense-card {
+            background: #FFFFFF;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            border: 1px solid #F5D5B5;
+            border-top: 5px solid #E8833A;
+        }
+
+        .tense-card.question {
+            border-top-color: #C4652A;
+        }
+
+        .tense-card.negative {
+            border-top-color: #A0522D;
+        }
+
+        .tense-card-header {
+            font-family: 'Playfair Display', serif;
+            font-size: 17px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .tense-card.affirmative .tense-card-header { color: #E8833A; }
+        .tense-card.question .tense-card-header { color: #C4652A; }
+        .tense-card.negative .tense-card-header { color: #A0522D; }
+
+        .tense-formula {
+            font-size: 13px;
+            color: #4A5568;
+            background: #FFF5EB;
+            padding: 10px 12px;
+            border-radius: 6px;
+            margin-bottom: 14px;
+            line-height: 1.6;
+        }
+
+        .tense-formula .key {
+            font-weight: 700;
+            color: #E8833A;
+            background: #FFE4C4;
+            padding: 1px 5px;
+            border-radius: 3px;
+        }
+
+        .tense-example {
+            font-size: 13px;
+            color: #2D2D2D;
+            padding: 6px 0;
+            line-height: 1.5;
+        }
+
+        .tense-example .icon {
+            margin-right: 6px;
+        }
+
+        .tense-example .verb {
+            font-weight: 700;
+            color: #C4652A;
+        }
+
+        .tense-warning {
+            font-size: 12px;
+            color: #C4652A;
+            font-style: italic;
+            margin-top: 10px;
+            padding-top: 8px;
+            border-top: 1px dashed #F5D5B5;
+        }
+
+        /* ТАБЛИЦА СРАВНЕНИЯ SIMPLE vs CONTINUOUS */
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: #FFFFFF;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .compare-table thead {
+            background: #E8833A;
+            color: white;
+        }
+
+        .compare-table th {
+            padding: 14px 20px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .compare-table th:first-child {
+            width: 20%;
+            text-align: left;
+        }
+
+        .compare-table td {
+            padding: 14px 20px;
+            border-bottom: 1px solid #F5D5B5;
+            font-size: 14px;
+            vertical-align: top;
+        }
+
+        .compare-table td:first-child {
+            font-weight: 700;
+            color: #C4652A;
+            background: #FFF5EB;
+        }
+
+        .compare-table tbody tr:nth-child(even) td {
+            background: #FFF9F2;
+        }
+
+        .compare-table .tense-label {
+            font-weight: 700;
+            color: #E8833A;
+        }
+
+        .compare-table .marker {
+            display: inline-block;
+            background: #FFE4C4;
+            color: #C4652A;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            margin: 2px 3px 2px 0;
+        }
+
+        .compare-table .example-sentence {
+            font-style: italic;
+            color: #6B6B6B;
+            font-size: 13px;
+            margin-top: 4px;
+        }
+
+        /* ЛЕКСИКА ПРАЗДНИКОВ */
+        .vocab-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 20px 0;
+            background: #FFFFFF;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #F5D5B5;
+        }
+
+        .vocab-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 14px;
+            background: #FFF5EB;
+            border-radius: 8px;
+            font-size: 14px;
+            border-left: 3px solid #E8833A;
+        }
+
+        .vocab-item .en {
+            font-weight: 600;
+            color: #2D2D2D;
+        }
+
+        .vocab-item .ru {
+            color: #8B8680;
+            font-style: italic;
+            font-size: 13px;
+        }
+
+        .exercise {
+            background: #FFFFFF;
+            border: 1px solid #F5D5B5;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .exercise-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2D2D2D;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .exercise-item {
+            margin-bottom: 15px;
+            font-size: 15px;
+            line-height: 1.8;
+            padding-bottom: 14px;
+            border-bottom: 1px dotted #F5D5B5;
+        }
+
+        .exercise-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .answer-line {
+            display: block;
+            margin-top: 6px;
+            border-bottom: 2px solid #E8833A;
+            min-height: 22px;
+        }
+
+        .gap-verb {
+            display: inline-block;
+            min-width: 110px;
+            border-bottom: 2px solid #E8833A;
+            margin: 0 3px;
+        }
+
+        .verb-hint {
+            color: #C4652A;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .text-block {
+            background: #FFF5EB;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .text-block .title-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 26px;
+            color: #E8833A;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        .text-block .author {
+            text-align: center;
+            font-style: italic;
+            color: #8B8680;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .text-block .question-text {
+            font-size: 14px;
+            color: #6B6B6B;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px dashed #F5D5B5;
+        }
+
+        /* SPEAKING */
+        .speaking {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .speaking-card {
+            background: linear-gradient(135deg, #FFF5EB 0%, #FDEBD0 100%);
+            border-radius: 12px;
+            padding: 25px;
+            position: relative;
+            transition: transform 0.2s;
+        }
+
+        .speaking-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .speaking-card .icon {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .speaking-card .label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #C4652A;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .speaking-card .question {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+        }
+
+        .speaking-card .focus {
+            background: #FFFFFF;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #C4652A;
+            font-weight: 500;
+        }
+
+        .speaking-card.wide {
+            grid-column: 1 / -1;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #F5D5B5;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: #2D2D2D;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            color: #8B8680;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            body::before { display: none; }
+            .container {
+                box-shadow: none;
+                padding: 30px;
+                background: white;
+            }
+            .speaking-card:hover {
+                transform: none;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 25px;
+            }
+            .header h1 {
+                font-size: 32px;
+            }
+            .tense-grid {
+                grid-template-columns: 1fr;
+            }
+            .vocab-list {
+                grid-template-columns: 1fr;
+            }
+            .speaking {
+                grid-template-columns: 1fr;
+            }
+            .compare-table {
+                font-size: 12px;
+            }
+            .compare-table th,
+            .compare-table td {
+                padding: 8px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Present Continuous</h1>
+        <div class="subtitle">Celebrations · Now vs Always</div>
+    </div>
+
+    <!-- SECTION 1: THEORY -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">1</div>
+            <div>Grammar: How to Form It</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>The Formula</h3>
+            <div class="rule-item">
+                <strong>am / is / are</strong> + <strong>verb-ing</strong>
+                <div class="example">I <em>am making</em> a cake. She <em>is wearing</em> a costume. They <em>are watching</em> a parade.</div>
+            </div>
+            <div class="alert">
+                <strong>⚠️ Spelling rules for -ing:</strong><br>
+                make → mak<strong>ing</strong> (убираем -e) · run → ru<strong>nn</strong>ing (удваиваем) · wear → wea<strong>ring</strong> (просто +ing)
+            </div>
+        </div>
+
+        <div class="tense-grid">
+            <div class="tense-card affirmative">
+                <div class="tense-card-header">Affirmative (+)</div>
+                <div class="tense-formula">
+                    I + <span class="key">am</span> + V-ing<br>
+                    He/She/It + <span class="key">is</span> + V-ing<br>
+                    We/You/They + <span class="key">are</span> + V-ing
+                </div>
+                <div class="tense-example"><span class="icon">🎄</span>She <span class="verb">is making</span> wreaths now.</div>
+                <div class="tense-example"><span class="icon">🎁</span>They <span class="verb">are exchanging</span> gifts.</div>
+            </div>
+
+            <div class="tense-card question">
+                <div class="tense-card-header">Question (?)</div>
+                <div class="tense-formula">
+                    <span class="key">Am/Is/Are</span> + subject + V-ing?
+                </div>
+                <div class="tense-example"><span class="icon">❓</span><span class="verb">Are</span> you <span class="verb">wearing</span> a costume?</div>
+                <div class="tense-example"><span class="icon">❓</span><span class="verb">Is</span> he <span class="verb">watching</span> the fireworks?</div>
+                <div class="tense-warning">am/is/are — в начале вопроса!</div>
+            </div>
+
+            <div class="tense-card negative">
+                <div class="tense-card-header">Negative (−)</div>
+                <div class="tense-formula">
+                    subject + <span class="key">am/is/are + not</span> + V-ing
+                </div>
+                <div class="tense-example"><span class="icon">🚫</span>She <span class="verb">isn't eating</span> traditional food.</div>
+                <div class="tense-example"><span class="icon">🚫</span>We <span class="verb">aren't watching</span> a parade.</div>
+                <div class="tense-warning">is not = isn't · are not = aren't</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 2: SIMPLE vs CONTINUOUS -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">2</div>
+            <div>Simple vs Continuous: The Difference</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>When to Use Which?</h3>
+            <div class="rule-item">
+                <strong>Present Simple</strong> — always, every year, normally (регулярные действия, традиции, факты)
+            </div>
+            <div class="rule-item">
+                <strong>Present Continuous</strong> — now, at the moment, today (действие происходит прямо сейчас, временно)
+            </div>
+        </div>
+
+        <table class="compare-table">
+            <thead>
+            <tr>
+                <th>Критерий</th>
+                <th>Present Simple</th>
+                <th>Present Continuous</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Значение</td>
+                <td>Регулярно, всегда, по традиции</td>
+                <td>Прямо сейчас, в данный момент</td>
+            </tr>
+            <tr>
+                <td>Маркеры</td>
+                <td>
+                    <span class="marker">every year</span>
+                    <span class="marker">usually</span>
+                    <span class="marker">always</span>
+                    <span class="marker">on Christmas</span>
+                </td>
+                <td>
+                    <span class="marker">now</span>
+                    <span class="marker">at the moment</span>
+                    <span class="marker">look!</span>
+                    <span class="marker">today</span>
+                </td>
+            </tr>
+            <tr>
+                <td>Пример</td>
+                <td>
+                    <span class="tense-label">Every year we eat traditional food.</span>
+                    <div class="example-sentence">(традиция — каждый год)</div>
+                </td>
+                <td>
+                    <span class="tense-label">We are eating traditional food now.</span>
+                    <div class="example-sentence">(прямо сейчас — за столом)</div>
+                </td>
+            </tr>
+            <tr>
+                <td>Контраст</td>
+                <td colspan="2">
+                    <strong>She usually <span class="tense-label">wears</span> a costume on New Year's Eve, but today she <span class="tense-label">is wearing</span> a normal dress.</strong>
+                    <div class="example-sentence">обычно = Simple | сегодня = Continuous</div>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- SECTION 3: VOCABULARY -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">3</div>
+            <div>Vocabulary: Celebrations</div>
+        </div>
+
+        <div class="vocab-list">
+            <div class="vocab-item"><span class="en">make wreaths</span><span class="ru">делать венки</span></div>
+            <div class="vocab-item"><span class="en">exchange gifts</span><span class="ru">обмениваться подарками</span></div>
+            <div class="vocab-item"><span class="en">wear costumes</span><span class="ru">носить костюмы</span></div>
+            <div class="vocab-item"><span class="en">offer flowers & sweets</span><span class="ru">предлагать цветы и сладости</span></div>
+            <div class="vocab-item"><span class="en">eat traditional food</span><span class="ru">есть традиционную еду</span></div>
+            <div class="vocab-item"><span class="en">watch parades</span><span class="ru">смотреть парады</span></div>
+            <div class="vocab-item"><span class="en">watch a fireworks display</span><span class="ru">смотреть фейерверк</span></div>
+            <div class="vocab-item"><span class="en">make a special dish</span><span class="ru">готовить особое блюдо</span></div>
+        </div>
+    </div>
+
+    <!-- EXERCISE 1 -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">4</div>
+            <div>Exercise 1: Put the Verbs in Present Continuous</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Open the brackets. Use am/is/are + V-ing.</div>
+
+            <div class="exercise-item">1. Look! My sister <span class="gap-verb"></span> <span class="verb-hint">(make)</span> a wreath for the front door.</div>
+            <div class="exercise-item">2. We <span class="gap-verb"></span> <span class="verb-hint">(exchange)</span> gifts at the moment.</div>
+            <div class="exercise-item">3. <span class="gap-verb"></span> the children <span class="verb-hint">(wear)</span> costumes right now?</div>
+            <div class="exercise-item">4. I <span class="gap-verb"></span> <span class="verb-hint">(not / eat)</span> traditional food — I'm not hungry.</div>
+            <div class="exercise-item">5. My grandparents <span class="gap-verb"></span> <span class="verb-hint">(offer)</span> flowers and sweets to the guests.</div>
+            <div class="exercise-item">6. <span class="gap-verb"></span> you <span class="verb-hint">(watch)</span> the parade from the window?</div>
+            <div class="exercise-item">7. He <span class="gap-verb"></span> <span class="verb-hint">(not / watch)</span> a fireworks display — he's inside.</div>
+            <div class="exercise-item">8. Mum <span class="gap-verb"></span> <span class="verb-hint">(make)</span> a special dish in the kitchen now.</div>
+            <div class="exercise-item">9. They <span class="gap-verb"></span> <span class="verb-hint">(run)</span> outside to see the fireworks!</div>
+            <div class="exercise-item">10. <span class="gap-verb"></span> she <span class="verb-hint">(dance)</span> at the party at the moment?</div>
+        </div>
+    </div>
+
+    <!-- EXERCISE 2: READING -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">5</div>
+            <div>Exercise 2: Read & Choose — Simple or Continuous?</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>How to decide</h3>
+            <div class="rule-item">
+                Look for the <strong>time marker</strong> in each sentence. If it says <em>every year, usually, always, on Christmas</em> → use <strong>Present Simple</strong>. If it says <em>now, today, at the moment, look!</em> → use <strong>Present Continuous</strong>. The gaps are all the same — the marker is your clue!
+            </div>
+        </div>
+
+        <div class="text-block">
+            <div class="title-text">Christmas & New Year at Home</div>
+            <div class="author">by Kate</div>
+
+            My family <span class="gap-verb"></span> <span class="verb-hint">(celebrate)</span> Christmas every year — it's our favourite tradition. We <span class="gap-verb"></span> <span class="verb-hint">(eat)</span> traditional food on Christmas Eve, and my mum always <span class="gap-verb"></span> <span class="verb-hint">(make)</span> her famous apple pie.
+
+            But today is different! It's New Year's Eve, and we <span class="gap-verb"></span> <span class="verb-hint">(prepare)</span> for the party right now. My sister <span class="gap-verb"></span> <span class="verb-hint">(wear)</span> a funny costume — she looks like a snow queen! My brother <span class="gap-verb"></span> <span class="verb-hint">(make)</span> wreaths with our dad in the garden.
+
+            Usually, we <span class="gap-verb"></span> <span class="verb-hint">(watch)</span> a parade on TV, but this year we <span class="gap-verb"></span> <span class="verb-hint">(watch)</span> a fireworks display outside! The neighbours <span class="gap-verb"></span> <span class="verb-hint">(offer)</span> us flowers and sweets at the moment — how nice!
+
+            At 12 o'clock we always <span class="gap-verb"></span> <span class="verb-hint">(exchange)</span> gifts under the tree. Right now, I <span class="gap-verb"></span> <span class="verb-hint">(not / sit)</span> — I'm jumping with excitement! Mum <span class="gap-verb"></span> <span class="verb-hint">(cook)</span> a special dish in the kitchen, and the whole house smells amazing.
+
+            <div class="question-text">
+                <strong>Answer the questions using full sentences:</strong><br>
+                1. What does Kate's family usually eat on Christmas Eve?<br>
+                2. What is her sister wearing right now?<br>
+                3. What are the neighbours doing at the moment?<br>
+                4. What does Kate's mum always make?<br>
+                5. What is Mum cooking now?
+            </div>
+        </div>
+    </div>
+
+    <!-- EXERCISE 3: TRANSLATION -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">6</div>
+            <div>Exercise: Translate into English</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>Choose the correct tense yourself</h3>
+            <div class="rule-item">
+                Look for the <strong>time marker</strong> in each sentence and decide:
+            </div>
+            <div class="rule-item">
+                <span class="marker-tag simple">every year</span>
+                <span class="marker-tag simple">usually</span>
+                <span class="marker-tag simple">always</span>
+                <span class="marker-tag simple">never</span>
+                <span class="marker-tag simple">on Christmas</span>
+                → <strong>Present Simple</strong>
+            </div>
+            <div class="rule-item">
+                <span class="marker-tag continuous">now</span>
+                <span class="marker-tag continuous">today</span>
+                <span class="marker-tag continuous">at the moment</span>
+                <span class="marker-tag continuous">right now</span>
+                <span class="marker-tag continuous">Look!</span>
+                → <strong>Present Continuous</strong>
+            </div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Present Simple or Present Continuous?</div>
+            <div class="exercise-instruction">Переведите предложения на английский язык. Решите сами, какое время нужно использовать — ориентируйтесь на слова-маркеры.</div>
+
+            <div class="exercise-item">
+                <div class="russian-text">1. Моя семья обычно ест традиционную еду на Рождество.</div>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                <div class="russian-text">2. Посмотри! Дети носят костюмы в саду.</div>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                <div class="russian-text">3. Мы всегда делаем венки в декабре.</div>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                <div class="russian-text">4. Мои друзья сейчас обмениваются подарками на вечеринке.</div>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                <div class="russian-text">5. Она обычно предлагает гостям цветы и сладости.</div>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                <div class="russian-text">6. Сегодня мы смотрим фейерверк с крыши дома.</div>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                <div class="russian-text">7. Мой брат никогда не готовит особое блюдо.</div>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                <div class="russian-text">8. Прямо сейчас они смотрят парад по телевизору.</div>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                <div class="russian-text">9. На Рождество мы едим традиционную еду всей семьёй.</div>
+                <span class="answer-line"></span>
+            </div>
+
+            <div class="exercise-item">
+                <div class="russian-text">10. Папа сейчас готовит особое блюдо на кухне.</div>
+                <span class="answer-line"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 7: SPEAKING -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">7</div>
+            <div>Speaking: My Celebration</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>Your Task</h3>
+            <div class="rule-item">
+                Think about your favourite celebration (New Year, a birthday, a family holiday). Tell your teacher about it. Use <strong>Present Simple</strong> for your traditions and <strong>Present Continuous</strong> for what is happening in your imagination right now. Try to use the vocabulary from the lesson!
+            </div>
+        </div>
+
+        <div class="speaking">
+            <div class="speaking-card">
+                <div class="icon">🎉</div>
+                <div class="label">Traditions</div>
+                <div class="question">What do you usually do on your favourite holiday? What does your family always eat or make?</div>
+                <div class="focus">🎯 Use: Present Simple + every year / usually / always</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">👗</div>
+                <div class="label">Right Now</div>
+                <div class="question">Imagine the day of your party. What are you wearing? What is your family doing at the moment?</div>
+                <div class="focus">🎯 Use: Present Continuous + now / at the moment</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🎁</div>
+                <div class="label">Gifts & Food</div>
+                <div class="question">Do you exchange gifts? Are you making a special dish or eating traditional food right now in your story?</div>
+                <div class="focus">🎯 Use: Simple + Continuous together</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🎆</div>
+                <div class="label">The Fun Part</div>
+                <div class="question">What do you usually watch (a parade? fireworks?) and what are the people doing around you now?</div>
+                <div class="focus">🎯 Use: watch + Continuous for the scene</div>
+            </div>
+            <div class="speaking-card wide">
+                <div class="icon">🌟</div>
+                <div class="label">Full Story</div>
+                <div class="question">Tell me the whole story of your celebration in 6-7 sentences. You MUST use at least 3 Present Simple sentences (traditions) and 3 Present Continuous sentences (what is happening now in your imagination).</div>
+                <div class="focus">🎯 Use: Simple + Continuous + celebration vocabulary</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="logo">Daria<span>Blomma</span></div>
+    </div>
+</div>
+</body>
+</html>

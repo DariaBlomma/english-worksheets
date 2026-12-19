@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ABBA - Happy New Year</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0a1f3d 0%, #0d3b2e 50%, #1a0f2e 100%);
+            font-family: 'Georgia', serif;
+            color: #f5f5f5;
+            padding: 40px 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Звездочки и блёстки на фоне */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image:
+                    radial-gradient(2px 2px at 20% 30%, rgba(255, 215, 0, 0.6), transparent),
+                    radial-gradient(2px 2px at 60% 70%, rgba(255, 215, 0, 0.4), transparent),
+                    radial-gradient(1px 1px at 50% 50%, rgba(255, 255, 255, 0.5), transparent),
+                    radial-gradient(2px 2px at 80% 10%, rgba(255, 215, 0, 0.5), transparent),
+                    radial-gradient(1px 1px at 90% 60%, rgba(255, 255, 255, 0.4), transparent),
+                    radial-gradient(2px 2px at 33% 80%, rgba(255, 215, 0, 0.5), transparent),
+                    radial-gradient(1px 1px at 15% 65%, rgba(255, 255, 255, 0.3), transparent);
+            background-size: 200% 200%;
+            pointer-events: none;
+            animation: sparkle 8s ease-in-out infinite;
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0.6; }
+            50% { opacity: 1; }
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(10, 15, 30, 0.75);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 8px;
+            padding: 50px 40px;
+            box-shadow:
+                    0 0 40px rgba(212, 175, 55, 0.15),
+                    inset 0 0 60px rgba(0, 0, 0, 0.3);
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .band-name {
+            font-family: 'Georgia', serif;
+            font-size: 3.5em;
+            font-weight: bold;
+            letter-spacing: 8px;
+            background: linear-gradient(180deg, #ffd700 0%, #d4af37 50%, #b8860b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+            margin-bottom: 10px;
+        }
+
+        .song-title {
+            font-family: 'Georgia', serif;
+            font-size: 1.8em;
+            font-style: italic;
+            color: #d4af37;
+            letter-spacing: 2px;
+        }
+
+        .verse {
+            margin: 30px 0;
+            padding: 20px 25px;
+            border-left: 2px solid rgba(212, 175, 55, 0.4);
+            font-size: 1.1em;
+            line-height: 1.9;
+            font-style: italic;
+            color: #e8e8e8;
+        }
+
+        .chorus {
+            margin: 35px 0;
+            padding: 25px 30px;
+            background: linear-gradient(90deg,
+            rgba(212, 175, 55, 0.08) 0%,
+            rgba(212, 175, 55, 0.15) 50%,
+            rgba(212, 175, 55, 0.08) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 6px;
+            font-size: 1.15em;
+            line-height: 2;
+            text-align: center;
+            color: #ffd700;
+            font-style: italic;
+            position: relative;
+        }
+
+        .chorus::before {
+            content: '✦';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #0a1f3d;
+            padding: 0 10px;
+            color: #d4af37;
+            font-size: 1.2em;
+        }
+
+        .line {
+            display: block;
+            margin: 4px 0;
+        }
+
+        .backup {
+            color: #a89060;
+            font-size: 0.9em;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+            color: #a89060;
+            font-size: 0.9em;
+            font-style: italic;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 30px 20px; }
+            .band-name { font-size: 2.5em; letter-spacing: 4px; }
+            .song-title { font-size: 1.3em; }
+            .verse, .chorus { font-size: 1em; padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="band-name">ABBA</div>
+        <div class="song-title">Happy New Year</div>
+    </div>
+
+    <div class="verse">
+        <span class="line">No more champagne</span>
+        <span class="line">And the fireworks are through</span>
+        <span class="line">Here we are, me and you</span>
+        <span class="line">Feeling lost and feeling blue</span>
+        <span class="line">It's the end of the party</span>
+        <span class="line">And the morning seems so grey</span>
+        <span class="line">So unlike yesterday</span>
+        <span class="line">Now's the time for us to say</span>
+    </div>
+
+    <div class="chorus">
+        <span class="line">Happy new year, happy new year</span>
+        <span class="line">May we all have a vision now and then</span>
+        <span class="line">Of a world where every neighbor is a friend</span>
+        <span class="line">Happy new year, happy new year</span>
+        <span class="line">May we all have our hopes, our will to try</span>
+        <span class="line">If we don't, we might as well lay down and die</span>
+        <span class="line">You and I</span>
+    </div>
+
+    <div class="verse">
+        <span class="line">Sometimes I see</span>
+        <span class="line">How the brave new world arrives</span>
+        <span class="line">And I see how it thrives</span>
+        <span class="line">In the ashes of our lives</span>
+        <span class="line">Oh, yes, man is a fool</span>
+        <span class="line">And he thinks he'll be okay</span>
+        <span class="line">Dragging on, feet of clay</span>
+        <span class="line">Never knowing he's astray</span>
+        <span class="line">Keeps on going anyway</span>
+    </div>
+
+    <div class="chorus">
+        <span class="line">Happy new year, happy new year</span>
+        <span class="line">May we all have a vision now and then</span>
+        <span class="line">Of a world where every neighbor is a friend</span>
+        <span class="line">Happy new year, happy new year</span>
+        <span class="line">May we all have our hopes, our will to try</span>
+        <span class="line">If we don't, we might as well lay down and die</span>
+        <span class="line">You and I</span>
+    </div>
+
+    <div class="verse">
+        <span class="line">Seems to me now</span>
+        <span class="line">That the dreams we had before <span class="backup">(had before)</span></span>
+        <span class="line">Are all dead, nothing more</span>
+        <span class="line">Than confetti on the floor</span>
+        <span class="line">It's the end of the decade <span class="backup">(end of the decade)</span></span>
+        <span class="line">In another ten years time</span>
+        <span class="line">Who can say what we'll find?</span>
+        <span class="line">What lies waiting down the line</span>
+        <span class="line">In the end of ninety-nine <span class="backup">(ninety-nine)</span></span>
+    </div>
+
+    <div class="chorus">
+        <span class="line">Happy new year, happy new year</span>
+        <span class="line">May we all have a vision now and then</span>
+        <span class="line">Of a world where every neighbor is a friend</span>
+        <span class="line">Happy new year, happy new year</span>
+        <span class="line">May we all have our hopes, our will to try</span>
+        <span class="line">If we don't, we might as well lay down and die</span>
+        <span class="line">You and I</span>
+    </div>
+
+    <div class="footer">
+        ✦ Super Trouper · 1980 ✦
+    </div>
+</div>
+</body>
+</html>

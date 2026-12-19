@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holidays: New Year & Christmas</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c2c2c;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f4f6fa;
+        }
+
+        h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: normal;
+            background-color: #ffffff;
+            border-radius: 4px;
+            border-bottom: 3px solid #003366;
+        }
+
+        h2 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 22px;
+            font-weight: normal;
+            border-left: 4px solid #003366;
+            padding-left: 15px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color: #e8edf5;
+            border-radius: 0 4px 4px 0;
+        }
+
+        h3 {
+            font-family: 'Segoe UI', sans-serif;
+            color: #003366;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #c8d1e0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 15px;
+            background-color: #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.08);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e8edf5;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #003366;
+            color: #ffffff;
+            font-weight: 600;
+            border-bottom: none;
+            letter-spacing: 0.5px;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafd;
+        }
+
+        tbody tr:hover {
+            background-color: #eef3fb;
+        }
+
+        .target-word {
+            font-weight: 600;
+            color: #003366;
+        }
+
+        .transcription {
+            font-family: 'Lucida Sans Unicode', 'Arial Unicode MS', sans-serif;
+            color: #6b7b8d;
+            font-style: italic;
+            font-size: 14px;
+        }
+
+        .example {
+            font-style: italic;
+            color: #444;
+        }
+
+        .level {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-left: 5px;
+            vertical-align: middle;
+        }
+
+        .level.a2 { background-color: #e8f5e9; color: #2c6e52; }
+        .level.b1 { background-color: #e3f2fd; color: #003366; }
+        .level.b2 { background-color: #fff3e0; color: #8a4f22; }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        }
+
+        li {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e8edf5;
+            font-size: 15px;
+            background-color: #ffffff;
+        }
+
+        li:last-child {
+            border-bottom: none;
+        }
+
+        li strong {
+            color: #003366;
+        }
+
+        .question-block {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .question-block h3 {
+            margin-top: 0;
+            border-bottom: none;
+        }
+
+        .note {
+            font-size: 13px;
+            color: #6b7b8d;
+            font-style: italic;
+            margin-bottom: 15px;
+            padding: 8px 12px;
+            background-color: #f4f6fa;
+            border-radius: 3px;
+            border-left: 3px solid #8fa4c4;
+        }
+
+        .strategy-box {
+            background-color: #fff8f0;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #c47a4a;
+            font-size: 14.5px;
+        }
+
+        .strategy-box strong {
+            color: #8a4f22;
+        }
+
+        .strategy-box ul {
+            margin-top: 10px;
+            padding-left: 20px;
+            list-style-type: disc;
+        }
+
+        .strategy-box li {
+            background: none;
+            padding: 4px 0;
+            border-bottom: none;
+            font-size: 14px;
+        }
+
+        .template-box {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .template-box h3 {
+            margin-top: 0;
+            border-bottom: none;
+        }
+
+        .template-box p {
+            margin: 0 0 12px 0;
+            font-size: 15px;
+            line-height: 1.7;
+            color: #2c2c2c;
+        }
+
+        .template-box .label {
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #004080;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Holidays: New Year & Christmas</h1>
+
+<div class="strategy-box">
+    <strong>Стратегия блока:</strong> тема «Праздники» регулярно встречается в устной части ЕГЭ (Task 3, Task 4) и в письмах (Task 37). Учим базовые коллокации A2–B1, которые работают в 90% ответов. Отдельно — русские реалии (Ded Moroz, Olivier salad) и западные традиции (Santa Claus, Boxing Day), чтобы уметь сравнивать культуры.
+</div>
+
+<h2>Vocabulary</h2>
+
+<h3>General Holiday Vocabulary <span class="level a2">A2–B1</span></h3>
+
+<div class="note">Универсальные слова, которые подходят для описания любого праздника.</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">To celebrate <span class="level a2">A2</span></td>
+        <td class="transcription">/ˈselɪbreɪt/</td>
+        <td>праздновать</td>
+        <td class="example">We <span class="target-word">celebrate</span> New Year on 31 December.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Holiday / public holiday <span class="level a2">A2</span></td>
+        <td class="transcription">/ˈhɒlədeɪ/</td>
+        <td>праздник / выходной</td>
+        <td class="example">New Year is a <span class="target-word">public holiday</span> in Russia.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Tradition <span class="level b1">B1</span></td>
+        <td class="transcription">/trəˈdɪʃn/</td>
+        <td>традиция</td>
+        <td class="example">It's a family <span class="target-word">tradition</span> to get together.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To decorate <span class="level a2">A2</span></td>
+        <td class="transcription">/ˈdekəreɪt/</td>
+        <td>украшать</td>
+        <td class="example">We <span class="target-word">decorate</span> the tree before New Year.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Christmas tree <span class="level a2">A2</span></td>
+        <td class="transcription">/ˈkrɪsməs triː/</td>
+        <td>ёлка</td>
+        <td class="example">The <span class="target-word">Christmas tree</span> is the symbol of the holiday.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To exchange presents <span class="level b1">B1</span></td>
+        <td class="transcription">/ɪksˈtʃeɪndʒ ˈpreznts/</td>
+        <td>обмениваться подарками</td>
+        <td class="example">We <span class="target-word">exchange presents</span> at midnight.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Festive atmosphere <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈfestɪv ˈætməsfɪə/</td>
+        <td>праздничная атмосфера</td>
+        <td class="example">There is a wonderful <span class="target-word">festive atmosphere</span> in the city.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To gather together <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈɡæðə təˈɡeðə/</td>
+        <td>собираться вместе</td>
+        <td class="example">The whole family <span class="target-word">gathers together</span> for dinner.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Holiday meal / feast <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈhɒlədeɪ miːl/ /fiːst/</td>
+        <td>праздничный стол</td>
+        <td class="example">My mum cooks a big <span class="target-word">holiday meal</span>.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Fireworks <span class="level a2">A2</span></td>
+        <td class="transcription">/ˈfaɪəwɜːks/</td>
+        <td>фейерверк</td>
+        <td class="example">We watch <span class="target-word">fireworks</span> after midnight.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h3>Russian New Year <span class="level a2">A2–B1</span></h3>
+
+<div class="note">Русские реалии. Для Ded Moroz и Snegurochka используем транслитерацию — это стандарт для ЕГЭ при описании национальных традиций.</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">Ded Moroz <span class="level a2">A2</span></td>
+        <td class="transcription">/ˌded ˈmɒrɒs/</td>
+        <td>Дед Мороз</td>
+        <td class="example"><span class="target-word">Ded Moroz</span> brings presents to children.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Snegurochka <span class="level a2">A2</span></td>
+        <td class="transcription">/ˌsneˈɡʊrɒtʃkə/</td>
+        <td>Снегурочка</td>
+        <td class="example"><span class="target-word">Snegurochka</span> is Ded Moroz's granddaughter.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Olivier salad <span class="level b1">B1</span></td>
+        <td class="transcription">/ˌɒlɪˈvjeɪ ˈsæləd/</td>
+        <td>салат Оливье</td>
+        <td class="example"><span class="target-word">Olivier salad</span> is a must-have on our table.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Chimes / Kremlin chimes <span class="level b1">B1</span></td>
+        <td class="transcription">/tʃaɪmz/</td>
+        <td>куранты</td>
+        <td class="example">We make a wish when the <span class="target-word">chimes</span> strike midnight.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To make a wish <span class="level a2">A2</span></td>
+        <td class="transcription">/meɪk ə wɪʃ/</td>
+        <td>загадывать желание</td>
+        <td class="example">I always <span class="target-word">make a wish</span> at midnight.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To watch the President's speech <span class="level b1">B1</span></td>
+        <td class="transcription">/wɒtʃ ðə ˈprezɪdənts spiːtʃ/</td>
+        <td>смотреть обращение президента</td>
+        <td class="example">We <span class="target-word">watch the President's speech</span> before the chimes.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To see the New Year in <span class="level b1">B1</span></td>
+        <td class="transcription">/siː ðə njuː jɪər ɪn/</td>
+        <td>встречать Новый год</td>
+        <td class="example">We <span class="target-word">see the New Year in</span> with our family.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Holiday lights / garlands <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈɡɑːləndz/</td>
+        <td>гирлянды</td>
+        <td class="example">The streets are covered with <span class="target-word">holiday lights</span>.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h3>Western Christmas <span class="level a2">B1</span></h3>
+
+<div class="note">Западные традиции. Эти слова нужны для сравнения культур и ответов на вопросы о Christmas в англоязычных странах.</div>
+
+<table>
+    <thead>
+    <tr>
+        <th width="28%">Word / Phrase</th>
+        <th width="24%">Transcription</th>
+        <th width="18%">Translation</th>
+        <th width="30%">Example</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td class="target-word">Santa Claus <span class="level a2">A2</span></td>
+        <td class="transcription">/ˌsæntə ˈklɔːz/</td>
+        <td>Санта-Клаус</td>
+        <td class="example">Children believe that <span class="target-word">Santa Claus</span> brings gifts.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Christmas stocking <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈstɒkɪŋ/</td>
+        <td>рождественский носок</td>
+        <td class="example">Kids hang <span class="target-word">stockings</span> by the fireplace.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To hang up stockings <span class="level b1">B1</span></td>
+        <td class="transcription">/hæŋ ʌp ˈstɒkɪŋz/</td>
+        <td>вешать носки</td>
+        <td class="example">We <span class="target-word">hang up stockings</span> for Santa to fill.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Christmas carols <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈkærəlz/</td>
+        <td>рождественские гимны</td>
+        <td class="example">People sing <span class="target-word">Christmas carols</span> in the streets.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To go carol singing <span class="level b2">B2</span></td>
+        <td class="transcription">/kəˈrɒl ˈsɪŋɪŋ/</td>
+        <td>петь колядки</td>
+        <td class="example">Neighbours <span class="target-word">go carol singing</span> from house to house.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Roast turkey <span class="level b1">B1</span></td>
+        <td class="transcription">/rəʊst ˈtɜːki/</td>
+        <td>жареная индейка</td>
+        <td class="example">The main dish is <span class="target-word">roast turkey</span> with cranberry sauce.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Christmas pudding <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈpʊdɪŋ/</td>
+        <td>рождественский пудинг</td>
+        <td class="example"><span class="target-word">Christmas pudding</span> is a traditional dessert.</td>
+    </tr>
+    <tr>
+        <td class="target-word">To send Christmas cards <span class="level b1">B1</span></td>
+        <td class="transcription">/send ˈkrɪsməs kɑːdz/</td>
+        <td>отправлять открытки</td>
+        <td class="example">We <span class="target-word">send Christmas cards</span> to friends and family.</td>
+    </tr>
+    <tr>
+        <td class="target-word">Boxing Day (26 Dec) <span class="level b1">B1</span></td>
+        <td class="transcription">/ˈbɒksɪŋ deɪ/</td>
+        <td>День подарков (Британия)</td>
+        <td class="example"><span class="target-word">Boxing Day</span> is a public holiday in the UK.</td>
+    </tr>
+    </tbody>
+</table>
+
+<h2>Готовые шаблоны ответов</h2>
+
+<div class="template-box">
+    <div class="label">🇷🇺 Про российский Новый год</div>
+    <p>In Russia, New Year is the most important holiday. We decorate the Christmas tree, cook Olivier salad, and watch the President's speech. At midnight the Kremlin chimes strike, we make a wish, and Ded Moroz brings presents to children.</p>
+</div>
+
+<div class="template-box">
+    <div class="label">🇬🇧 Про западное Рождество</div>
+    <p>In English-speaking countries, Christmas is celebrated on 25 December. Families gather together, decorate the tree, and sing Christmas carols. Children hang up stockings for Santa Claus, who brings them presents. The main dish is roast turkey.</p>
+</div>
+
+<div class="template-box">
+    <div class="label">⚖️ Сравнение (если спросят)</div>
+    <p>The main difference between Russian New Year and Western Christmas is the date and the main character. We celebrate on 31 December with Ded Moroz, while they celebrate on 25 December with Santa Claus. However, both holidays are about family, gifts, and festive atmosphere.</p>
+</div>
+
+<h2>Exam Questions Practice</h2>
+
+<div class="question-block">
+    <h3>Speaking Task 3 (Interview)</h3>
+    <p class="note">Objective: Give full answers (2–3 sentences) to each question. Use simple collocations first, advanced words only if confident.</p>
+    <ul>
+        <li><strong>1.</strong> What is the most important holiday in your family? <em>(to celebrate, tradition, festive atmosphere)</em></li>
+        <li><strong>2.</strong> How does your family celebrate New Year? <em>(to gather together, holiday meal, fireworks)</em></li>
+        <li><strong>3.</strong> What traditions do you have for New Year's Eve? <em>(to decorate, to exchange presents, to make a wish)</em></li>
+        <li><strong>4.</strong> Do you know how Christmas is celebrated in English-speaking countries? <em>(Santa Claus, Christmas tree, roast turkey)</em></li>
+        <li><strong>5.</strong> What is the difference between New Year in Russia and Christmas in the UK? <em>(Ded Moroz / Santa Claus, 31 December / 25 December)</em></li>
+        <li><strong>6.</strong> Do you prefer celebrating holidays at home or going somewhere? Why? <em>(to gather together, festive atmosphere)</em></li>
+        <li><strong>7.</strong> What is your favourite part of the New Year celebration? <em>(fireworks, to exchange presents, to see the New Year in)</em></li>
+        <li><strong>8.</strong> Is it important to keep family traditions? Why? <em>(tradition, to gather together, festive atmosphere)</em></li>
+    </ul>
+</div>
+
+<div class="question-block">
+    <h3>Speaking Task 4 (Monologue with photos)</h3>
+    <p class="note">Objective: Describe, compare, evaluate advantages/disadvantages, and express opinion.</p>
+    <ul>
+        <li><strong>Topic A: Ways of celebrating New Year (At home with family vs. In the city centre)</strong><br>
+            Focus: to gather together, holiday meal, festive atmosphere, fireworks, to see the New Year in.
+        </li>
+        <li><strong>Topic B: Russian New Year vs. Western Christmas</strong><br>
+            Focus: Ded Moroz / Santa Claus, Olivier salad / roast turkey, 31 December / 25 December, tradition.
+        </li>
+        <li><strong>Topic C: Family celebration vs. Party with friends</strong><br>
+            Focus: to gather together, festive atmosphere, to exchange presents, fireworks.
+        </li>
+    </ul>
+</div>
+
+<div class="question-block">
+    <h3>Writing Task 37 (Email)</h3>
+    <p class="note">Objective: Formulate 3 accurate questions to your pen-friend based on the prompt.</p>
+    <ul>
+        <li><strong>Prompt: New Year traditions</strong><br>
+            ...How do you usually celebrate New Year? What special food do you cook? Do you watch fireworks at midnight?</li>
+        <li><strong>Prompt: Christmas in the UK</strong><br>
+            ...What do you do on Christmas Day? What is the main dish on your table? Do you exchange presents on 25 December?</li>
+        <li><strong>Prompt: Family holidays</strong><br>
+            ...What is your favourite family tradition? Who do you usually spend holidays with? Do you decorate the Christmas tree together?</li>
+    </ul>
+</div>
+
+</body>
+</html>

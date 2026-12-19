@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Артикли: Сет упражнений</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c2c2c;
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f4f6fa;
+        }
+
+        h1 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            border-bottom: 2px solid #003366;
+            padding: 15px 20px;
+            margin-bottom: 30px;
+            font-size: 28px;
+            font-weight: normal;
+            background-color: #ffffff;
+            border-radius: 4px;
+            border-bottom: 3px solid #003366;
+        }
+
+        h2 {
+            font-family: Georgia, 'Times New Roman', serif;
+            color: #003366;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 22px;
+            font-weight: normal;
+            border-left: 4px solid #003366;
+            padding-left: 15px;
+            padding-top: 8px;
+            padding-bottom: 8px;
+            background-color: #e8edf5;
+            border-radius: 0 4px 4px 0;
+        }
+
+        h3 {
+            font-family: 'Segoe UI', sans-serif;
+            color: #003366;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #c8d1e0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 15px;
+            background-color: #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.08);
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #e8edf5;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #003366;
+            color: #ffffff;
+            font-weight: 600;
+            border-bottom: none;
+            letter-spacing: 0.5px;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafd;
+        }
+
+        tbody tr:hover {
+            background-color: #eef3fb;
+        }
+
+        .target-word {
+            font-weight: 600;
+            color: #003366;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        }
+
+        li {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e8edf5;
+            font-size: 15px;
+            background-color: #ffffff;
+        }
+
+        li:last-child {
+            border-bottom: none;
+        }
+
+        li strong {
+            color: #003366;
+        }
+
+        .question-block {
+            background-color: #ffffff;
+            padding: 20px 25px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border: 1px solid #d8e0ec;
+            border-left: 4px solid #003366;
+            box-shadow: 0 1px 3px rgba(0, 51, 102, 0.05);
+        }
+
+        .question-block h3 {
+            margin-top: 0;
+            border-bottom: none;
+        }
+
+        .note {
+            font-size: 13px;
+            color: #6b7b8d;
+            font-style: italic;
+            margin-bottom: 15px;
+            padding: 8px 12px;
+            background-color: #f4f6fa;
+            border-radius: 3px;
+            border-left: 3px solid #8fa4c4;
+        }
+
+        .strategy-box {
+            background-color: #fff8f0;
+            padding: 18px 22px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border-left: 4px solid #c47a4a;
+            font-size: 14.5px;
+        }
+
+        .strategy-box strong {
+            color: #8a4f22;
+        }
+
+        .exercise-list {
+            counter-reset: item;
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        }
+
+        .exercise-list li {
+            counter-increment: item;
+            padding: 12px 15px 12px 45px;
+            position: relative;
+            border-bottom: 1px solid #e8edf5;
+            font-size: 15px;
+            background-color: #ffffff;
+            line-height: 1.6;
+        }
+
+        .exercise-list li::before {
+            content: counter(item) ".";
+            position: absolute;
+            left: 15px;
+            font-weight: 600;
+            color: #003366;
+        }
+
+        .exercise-list li:last-child {
+            border-bottom: none;
+        }
+
+        .blank {
+            display: inline-block;
+            min-width: 40px;
+            border-bottom: 1.5px solid #003366;
+            margin: 0 2px;
+            text-align: center;
+        }
+
+        .speaking-list {
+            counter-reset: speak;
+            list-style-type: none;
+            padding-left: 0;
+            margin: 0;
+        }
+
+        .speaking-list li {
+            counter-increment: speak;
+            padding: 15px 15px 15px 50px;
+            position: relative;
+            border-bottom: 1px solid #e8edf5;
+            font-size: 15px;
+            background-color: #ffffff;
+            line-height: 1.7;
+        }
+
+        .speaking-list li::before {
+            content: "Q" counter(speak) ".";
+            position: absolute;
+            left: 15px;
+            font-weight: 600;
+            color: #c47a4a;
+        }
+
+        .speaking-list li:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+
+<h1>📝 Артикли: Сет упражнений</h1>
+
+<div class="strategy-box">
+    <strong>Как работать:</strong> Вставь <strong>a / an / the</strong> или оставь пустым (∅), если артикль не нужен. В каждом блоке — 10 предложений на конкретное правило из распечатки. Предложения максимально приближены к лексике ЕГЭ.
+</div>
+
+<h2>Exercise 1. География: страны и объекты природы</h2>
+<div class="note">Страны, океаны, моря, реки, горные цепи, пустыни, регионы.</div>
+
+<ol class="exercise-list">
+    <li>I dream of visiting ___ USA one day.</li>
+    <li>We spent our summer holidays in ___ France last year.</li>
+    <li>___ Volga is the longest river in Europe.</li>
+    <li>My pen friend comes from ___ UK.</li>
+    <li>We went skiing in ___ Alps last winter.</li>
+    <li>___ Black Sea is very warm in summer.</li>
+    <li>I would like to climb ___ Mount Elbrus someday.</li>
+    <li>___ Pacific Ocean is the largest ocean on Earth.</li>
+    <li>My parents want to travel to ___ Japan next spring.</li>
+    <li>___ Urals separate Europe and Asia.</li>
+</ol>
+
+<h2>Exercise 2. Имена собственные с THE</h2>
+<div class="note">Уникальные здания, названия с «of», семьи, организации, памятники.</div>
+
+<ol class="exercise-list">
+    <li>We visited ___ Kremlin during our trip to Moscow.</li>
+    <li>___ Hermitage is one of the biggest museums in the world.</li>
+    <li>My friend studies at ___ University of London.</li>
+    <li>___ Smiths live next door to us.</li>
+    <li>I saw ___ Eiffel Tower when I was in Paris.</li>
+    <li>___ Red Square is in the centre of Moscow.</li>
+    <li>___ UN was founded in 1945.</li>
+    <li>We took a photo of ___ Bolshoi Theatre.</li>
+    <li>___ Bank of England is in London.</li>
+    <li>___ Colosseum is a famous landmark in Rome.</li>
+</ol>
+
+<h2>Exercise 3. Ловушки ЕГЭ: музыкальные инструменты, части суток, учреждения</h2>
+<div class="note">Муз. инструменты — с THE, спорт — без. Части суток: morning/afternoon/evening — с THE, night/noon/midnight — без. Учреждения по прямому назначению — без THE.</div>
+
+<ol class="exercise-list">
+    <li>My sister plays ___ piano very well.</li>
+    <li>Teenagers often play ___ football after school.</li>
+    <li>I usually go to ___ bed at 11 pm.</li>
+    <li>My grandmother goes to ___ church every Sunday.</li>
+    <li>I prefer to study in ___ morning.</li>
+    <li>We usually have a walk at ___ night.</li>
+    <li>Children go to ___ school to learn.</li>
+    <li>My brother wants to learn to play ___ guitar.</li>
+    <li>I do my homework in ___ afternoon.</li>
+    <li>He was sent to ___ prison for five years.</li>
+</ol>
+
+<h2>Exercise 4. Устойчивые выражения</h2>
+<div class="note">Фразы, в которых артикль исторически зафиксирован. Запомни как готовые блоки.</div>
+
+<ol class="exercise-list">
+    <li>I usually go to school by ___ bus.</li>
+    <li>On ___ way home I met my best friend.</li>
+    <li>We had ___ wonderful dinner yesterday.</li>
+    <li>I always have ___ breakfast at 8 am.</li>
+    <li>He is ___ best student in our class.</li>
+    <li>I went ___ shopping with my mom on Saturday.</li>
+    <li>Tell me ___ truth, please.</li>
+    <li>We walked on ___ foot along the river.</li>
+    <li>At ___ moment I am preparing for the exam.</li>
+    <li>I go ___ swimming every Tuesday.</li>
+</ol>
+
+<h2>Exercise 5. Абстрактные понятия</h2>
+<div class="note">В общем смысле — без артикля. С уточнением (of, relative clause) — THE.</div>
+
+<ol class="exercise-list">
+    <li>___ love is the most important feeling in the world.</li>
+    <li>___ love of my parents helps me every day.</li>
+    <li>I value ___ honesty in my friends.</li>
+    <li>___ honesty of this person amazes me.</li>
+    <li>___ life in the countryside is quiet and peaceful.</li>
+    <li>___ life is full of surprises.</li>
+    <li>I admire ___ beauty of Lake Baikal.</li>
+    <li>___ beauty is everywhere around us.</li>
+    <li>___ happiness of my family makes me smile.</li>
+    <li>Everyone wants ___ happiness.</li>
+</ol>
+
+<h2>Exercise 6. Прилагательные в роли существительных</h2>
+<div class="note">Обозначают группу людей — всегда с THE и только во множественном числе по смыслу.</div>
+
+<ol class="exercise-list">
+    <li>The government should help ___ unemployed.</li>
+    <li>___ young should respect ___ old.</li>
+    <li>___ rich sometimes don't understand problems of ___ poor.</li>
+    <li>This charity helps ___ homeless in our city.</li>
+    <li>___ elderly need special care and attention.</li>
+    <li>___ famous often live in big cities.</li>
+    <li>We should take care of ___ disabled.</li>
+    <li>___ educated usually earn more money.</li>
+    <li>The hotel is very popular with ___ rich.</li>
+    <li>Society must support ___ sick.</li>
+</ol>
+
+<h2>🎤 Speaking: National Landmarks and Cities</h2>
+<div class="note">Вопросы в формате Task 3 (интервью) и Task 4 (монолог) ЕГЭ. Используй лексику из блоков выше.</div>
+
+<ol class="speaking-list">
+    <li>What national landmarks of Russia would you recommend a foreign tourist to visit, and why?</li>
+    <li>Which Russian city would you like to show to your foreign friend? What places would you take them to?</li>
+    <li>What famous landmarks of the UK, the USA or France would you most like to visit?</li>
+    <li>Why do you think it is important for teenagers to know the landmarks of their own country?</li>
+    <li>What is the most beautiful place in Russia in your opinion? What makes it special?</li>
+</ol>
+
+</body>
+</html>

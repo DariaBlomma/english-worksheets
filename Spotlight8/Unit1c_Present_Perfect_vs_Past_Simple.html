@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Past Simple vs Present Perfect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FAF7F2;
+            color: #2D2D2D;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #E8E4DF;
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #2D2D2D;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .header .subtitle {
+            font-size: 16px;
+            color: #8B8680;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            color: #2D2D2D;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .section-title .number {
+            background: #D4A5A5;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .rule-box {
+            background: #F9F6F1;
+            border-left: 4px solid #D4A5A5;
+            padding: 25px 30px;
+            border-radius: 0 12px 12px 0;
+            margin-bottom: 30px;
+        }
+
+        .rule-box h3 {
+            font-size: 18px;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .rule-box .rule-item {
+            margin-bottom: 15px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .rule-box .rule-item strong {
+            color: #8B6F6F;
+            font-weight: 600;
+        }
+
+        .rule-box .example {
+            font-style: italic;
+            color: #6B6B6B;
+            margin-left: 20px;
+            margin-top: 5px;
+        }
+
+        .rule-box .category {
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #8B6F6F;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .rule-box .word-list {
+            margin-left: 20px;
+            font-size: 15px;
+            color: #2D2D2D;
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+
+        .rule-box .word-list em {
+            color: #8B6F6F;
+            font-style: italic;
+        }
+
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+
+        .comparison-table th {
+            background: #F9F6F1;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: 600;
+            color: #8B6F6F;
+            border-bottom: 2px solid #D4A5A5;
+        }
+
+        .comparison-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #E8E4DF;
+            vertical-align: top;
+        }
+
+        .comparison-table td:first-child {
+            font-weight: 600;
+            color: #8B6F6F;
+            width: 150px;
+        }
+
+        .comparison-table td:nth-child(2) {
+            font-style: italic;
+            color: #6B6B6B;
+            width: 250px;
+        }
+
+        .exercise {
+            background: #FFFFFF;
+            border: 1px solid #E8E4DF;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .exercise-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #2D2D2D;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .exercise-item {
+            margin-bottom: 15px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .exercise-item .gap {
+            display: inline-block;
+            min-width: 120px;
+            border-bottom: 2px solid #D4A5A5;
+            margin: 0 5px;
+        }
+
+        .exercise-item .russian {
+            color: #8B8680;
+            font-style: italic;
+            display: block;
+            margin-top: 3px;
+            margin-left: 20px;
+        }
+
+        .speaking {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .speaking-card {
+            background: linear-gradient(135deg, #F9F6F1 0%, #F0EBE3 100%);
+            border-radius: 12px;
+            padding: 25px;
+            transition: transform 0.2s;
+            border-left: 4px solid #D4A5A5;
+        }
+
+        .speaking-card:hover {
+            transform: translateY(-2px);
+        }
+
+        .speaking-card .icon {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .speaking-card .label {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #8B6F6F;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .speaking-card .question {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #2D2D2D;
+            margin-bottom: 15px;
+        }
+
+        .speaking-card .focus {
+            background: #FFFFFF;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            color: #8B6F6F;
+            font-weight: 500;
+            display: inline-block;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #E8E4DF;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            color: #2D2D2D;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+            color: #8B8680;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+            .speaking-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>Past Simple vs Present Perfect</h1>
+        <div class="subtitle">Grammar Practice</div>
+    </div>
+
+    <!-- SECTION 1: THEORY -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">1</div>
+            <div>Theory</div>
+        </div>
+
+        <div class="rule-box">
+            <h3>Главное различие</h3>
+
+            <div class="category">Past Simple</div>
+            <div class="word-list"><strong>Когда использовать:</strong> действие произошло в прошлом и ЗАВЕРШЕНО. Есть конкретное время или указание на прошлое.</div>
+            <div class="word-list"><strong>Маркеры:</strong> yesterday, last week/month/year, ago, in 2010, when I was young</div>
+            <div class="word-list"><strong>Формула:</strong> V2 (правильные: +ed, неправильные: 2-я форма)</div>
+            <div class="example">I <em>visited</em> Paris last summer. (Конкретное время — прошлое лето)</div>
+
+            <div class="category">Present Perfect</div>
+            <div class="word-list"><strong>Когда использовать:</strong> результат к настоящему моменту, опыт без указания времени, действие началось в прошлом и продолжается.</div>
+            <div class="word-list"><strong>Маркеры:</strong> already, yet, just, ever, never, for, since, today, this week</div>
+            <div class="word-list"><strong>Формула:</strong> have/has + V3 (3-я форма глагола)</div>
+            <div class="example">I <em>have visited</em> Paris three times. (Опыт — когда именно, не важно)</div>
+
+            <div class="category">Ключевая разница</div>
+            <div class="word-list"><strong>Past Simple</strong> = КОГДА произошло (в прошлом, время известно)</div>
+            <div class="word-list"><strong>Present Perfect</strong> = ЧТО произошло (результат сейчас, время не важно или неизвестно)</div>
+
+            <table class="comparison-table">
+                <tr>
+                    <th>Вопрос</th>
+                    <th>Past Simple</th>
+                    <th>Present Perfect</th>
+                </tr>
+                <tr>
+                    <td>Ты ел пиццу?</td>
+                    <td>Did you eat pizza yesterday? (вчера)</td>
+                    <td>Have you eaten pizza today? (сегодня)</td>
+                </tr>
+                <tr>
+                    <td>Она была в Лондоне?</td>
+                    <td>Did she go to London in 2019? (в 2019)</td>
+                    <td>Has she been to London? (вообще, опыт)</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- SECTION 2: EXERCISE 1 -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">2</div>
+            <div>Exercise 1: Fill in the gaps</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Put the verbs in brackets into Past Simple or Present Perfect</div>
+            <div class="exercise-item">1. I <span class="gap"></span> (visit) my grandparents last weekend.</div>
+            <div class="exercise-item">2. She <span class="gap"></span> (already / finish) her homework.</div>
+            <div class="exercise-item">3. They <span class="gap"></span> (go) to the cinema yesterday evening.</div>
+            <div class="exercise-item">4. We <span class="gap"></span> (live) in this city since 2015.</div>
+            <div class="exercise-item">5. He <span class="gap"></span> (buy) a new car two days ago.</div>
+            <div class="exercise-item">6. I <span class="gap"></span> (never / eat) sushi before.</div>
+            <div class="exercise-item">7. My parents <span class="gap"></span> (travel) to Italy last summer.</div>
+            <div class="exercise-item">8. She <span class="gap"></span> (just / call) her friend.</div>
+            <div class="exercise-item">9. We <span class="gap"></span> (not / see) that film yet.</div>
+            <div class="exercise-item">10. They <span class="gap"></span> (move) to this house five years ago.</div>
+        </div>
+    </div>
+
+    <!-- SECTION 3: EXERCISE 2 -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">3</div>
+            <div>Exercise 2: Translate into English</div>
+        </div>
+
+        <div class="exercise">
+            <div class="exercise-title">Translate the sentences using Past Simple or Present Perfect</div>
+            <div class="exercise-item">1. Я видел этот фильм вчера.
+                <span class="russian">I ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">2. Она уже сделала домашнее задание.
+                <span class="russian">She ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">3. Мы жили в Москве три года назад.
+                <span class="russian">We ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">4. Ты когда-нибудь был в Париже?
+                <span class="russian">___________________________________________________</span>
+            </div>
+            <div class="exercise-item">5. Они купили новый дом в прошлом месяце.
+                <span class="russian">They ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">6. Я не ел сегодня завтрак.
+                <span class="russian">I ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">7. Он работал здесь с 2010 года.
+                <span class="russian">He ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">8. Мы встретили её на вечеринке в субботу.
+                <span class="russian">We ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">9. Она только что позвонила маме.
+                <span class="russian">She ___________________________________________________</span>
+            </div>
+            <div class="exercise-item">10. Ты видел новости сегодня утром?
+                <span class="russian">___________________________________________________</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION 4: SPEAKING -->
+    <div class="section">
+        <div class="section-title">
+            <div class="number">4</div>
+            <div>Speaking</div>
+        </div>
+
+        <div class="speaking">
+            <div class="speaking-card">
+                <div class="icon">💬</div>
+                <div class="label">Personal</div>
+                <div class="question">What did you do last weekend? Tell me about your Saturday and Sunday.</div>
+                <div class="focus">🎯 Use: Past Simple</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">💬</div>
+                <div class="label">Personal</div>
+                <div class="question">Have you ever tried cooking something unusual? What was it?</div>
+                <div class="focus">🎯 Use: Present Perfect</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🌍</div>
+                <div class="label">General</div>
+                <div class="question">What did people do to protect the environment 50 years ago? How has it changed?</div>
+                <div class="focus">🎯 Use: Past Simple</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">🌍</div>
+                <div class="label">General</div>
+                <div class="question">Have teenagers changed their eating habits in recent years? What have they started eating more or less of?</div>
+                <div class="focus">🎯 Use: Present Perfect</div>
+            </div>
+            <div class="speaking-card">
+                <div class="icon">💬</div>
+                <div class="label">Personal</div>
+                <div class="question">What was your favourite subject at school last year? Why did you like it?</div>
+                <div class="focus">🎯 Use: Past Simple</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="logo">Daria<span>Blomma</span></div>
+    </div>
+</div>
+</body>
+</html>
