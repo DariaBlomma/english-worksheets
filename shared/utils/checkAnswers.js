@@ -43,7 +43,7 @@
         options = options || {};
         var selector = options.selector || 'input[data-answer]';
         document.querySelectorAll(selector).forEach(function (input) {
-            input.addEventListener('input', function () { checkInput(input); });
+            input.addEventListener('change', function () { checkInput(input); });
             input.addEventListener('blur', function () { checkInput(input); });
         });
     }

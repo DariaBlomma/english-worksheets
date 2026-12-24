@@ -1,0 +1,281 @@
+/* ============================================================
+   Общие стили папки song_lyrics — тема «зимняя ночь»
+   (источник: Blackmore's Night — Good King Wenceslas).
+   Подключается страницами как styles.css.
+   ============================================================ */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: #1F3A5F;
+    background-image:
+            radial-gradient(ellipse at top right, rgba(200, 210, 230, 0.15) 0%, transparent 40%),
+            radial-gradient(ellipse at center, #1F3A5F 0%, #152843 100%);
+    color: #D4D4DC;
+    font-family: 'EB Garamond', serif;
+    min-height: 100vh;
+    padding: 60px 40px 80px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Снежинки на фоне */
+.snowflake {
+    position: absolute;
+    color: rgba(220, 230, 245, 0.12);
+    font-size: 14px;
+    pointer-events: none;
+    user-select: none;
+}
+.sf1 { top: 8%;  left: 5%;  font-size: 18px; }
+.sf2 { top: 15%; right: 12%; font-size: 12px; }
+.sf3 { top: 35%; left: 8%;  font-size: 16px; }
+.sf4 { top: 55%; right: 6%;  font-size: 20px; }
+.sf5 { top: 72%; left: 4%;  font-size: 14px; }
+.sf6 { top: 88%; right: 15%; font-size: 18px; }
+.sf7 { top: 25%; left: 92%;  font-size: 12px; }
+.sf8 { top: 65%; left: 95%;  font-size: 16px; }
+
+/* Луна */
+.moon {
+    position: absolute;
+    top: 50px;
+    right: 80px;
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #F5F5F0 0%, #C8CDD8 60%, #8A92A3 100%);
+    box-shadow:
+            0 0 40px rgba(220, 225, 240, 0.4),
+            0 0 80px rgba(200, 210, 230, 0.25),
+            inset -8px -10px 20px rgba(100, 110, 130, 0.4);
+    z-index: 1;
+}
+
+/* Контейнер */
+.container {
+    max-width: 780px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* Заголовок */
+.title {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    font-size: 42px;
+    color: #E8E8EE;
+    text-align: center;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.gold-line {
+    width: 180px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #C9A227 20%, #E8C547 50%, #C9A227 80%, transparent);
+    margin: 0 auto 60px;
+}
+
+/* Куплеты */
+.verse {
+    font-family: 'EB Garamond', serif;
+    font-size: 20px;
+    line-height: 1.8;
+    color: #D4D4DC;
+    margin-bottom: 38px;
+    text-align: center;
+    font-style: italic;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.25);
+}
+
+.verse .verse-label {
+    display: block;
+    font-family: 'Cinzel', serif;
+    font-style: normal;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #C9A227;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.verse .dialogue {
+    color: #E8C547;
+    font-weight: 500;
+}
+
+.instrumental {
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-style: normal;
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: #8A92A3;
+    margin: 50px 0;
+    text-transform: uppercase;
+    position: relative;
+}
+.instrumental::before,
+.instrumental::after {
+    content: '✦';
+    color: #C9A227;
+    margin: 0 18px;
+    font-size: 10px;
+    vertical-align: middle;
+}
+
+/* Метка раздела (используется и вне куплетов) */
+.section-label {
+    font-family: 'Cinzel', serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #C9A227;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 18px;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Следы в снегу внизу */
+.footprints {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 35px;
+    opacity: 0.25;
+}
+.footprint {
+    width: 14px;
+    height: 22px;
+    background: radial-gradient(ellipse, rgba(220, 230, 245, 0.6) 0%, transparent 70%);
+    border-radius: 50% 50% 45% 45%;
+    transform: rotate(-12deg);
+}
+.footprint:nth-child(even) {
+    transform: rotate(12deg) translateY(4px);
+}
+
+/* ============================================================
+   Упражнения (общие для страниц с заданиями в этой папке)
+   ============================================================ */
+
+/* Карточка упражнения */
+.section-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(201, 162, 39, 0.25);
+    border-radius: 14px;
+    padding: 35px 40px;
+    margin-bottom: 45px;
+}
+
+/* Задание к упражнению */
+.task-instructions {
+    font-size: 16px;
+    font-style: italic;
+    color: #A8B2C4;
+    text-align: center;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+/* Текст с пропусками */
+.text-paragraph {
+    font-size: 19px;
+    line-height: 2.15;
+    color: #D4D4DC;
+    margin-bottom: 24px;
+    text-align: justify;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Подсказка-глагол в скобках после пропуска */
+.verb-hint {
+    font-size: 14px;
+    font-style: italic;
+    color: #8A92A3;
+    white-space: nowrap;
+}
+
+/* Инпут-пропуск с глаголом внутри текста */
+.input-verb {
+    min-width: 170px;
+}
+
+/* Таблица форм неправильных глаголов */
+.verbs-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 17px;
+}
+.verbs-table th {
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #C9A227;
+    padding: 10px;
+    border-bottom: 1px solid rgba(201, 162, 39, 0.4);
+    text-align: left;
+}
+.verbs-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.verbs-table td:first-child {
+    color: #E8C547;
+    font-weight: 500;
+}
+.verbs-table .answer-input {
+    min-width: 110px;
+}
+
+/* Карточка вопроса на обсуждение */
+.discussion-card {
+    background: rgba(255, 255, 255, 0.04);
+    border-left: 3px solid #C9A227;
+    border-radius: 0 10px 10px 0;
+    padding: 22px 26px;
+    margin-bottom: 22px;
+}
+.discussion-card .question {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #E8E8EE;
+    margin-bottom: 10px;
+}
+.discussion-card .follow-up {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #A8B2C4;
+    margin-bottom: 12px;
+}
+.discussion-card .follow-up::before {
+    content: '↳ ';
+    color: #C9A227;
+}
+.discussion-card .hint {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #C9A227;
+    border: 1px solid rgba(201, 162, 39, 0.4);
+    border-radius: 6px;
+    padding: 4px 10px;
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+    body { padding: 40px 20px 70px; }
+    .title { font-size: 28px; }
+    .verse { font-size: 17px; }
+    .moon { width: 60px; height: 60px; top: 30px; right: 30px; }
+    .section-card { padding: 25px 20px; }
+    .text-paragraph { font-size: 17px; }
+}
