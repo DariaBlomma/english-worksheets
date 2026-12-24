@@ -19,7 +19,7 @@ from collections import Counter
 ROOT = Path(__file__).resolve().parent
 
 # Папки и служебные файлы, которые не попадают в индексы
-SKIP_DIRS = {".git", ".idea", "node_modules", "__pycache__"}
+SKIP_DIRS = {".git", ".idea", "node_modules", "__pycache__", "shared"}
 SKIP_FILES = {"index.html", "generate_indexes.py", ".gitignore", ".gitattributes", "README.md"}
 
 # Красивые названия для папок (если папки нет в словаре — имя приводится автоматически)

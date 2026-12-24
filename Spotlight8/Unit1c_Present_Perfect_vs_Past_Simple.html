@@ -5,290 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Past Simple vs Present Perfect</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background: #FAF7F2;
-            color: #2D2D2D;
-            line-height: 1.6;
-            padding: 40px 20px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: #FFFFFF;
-            border-radius: 20px;
-            padding: 50px;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
-        }
-
-        .header {
-            text-align: center;
-            margin-bottom: 50px;
-            padding-bottom: 30px;
-            border-bottom: 2px solid #E8E4DF;
-        }
-
-        .header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: 42px;
-            color: #2D2D2D;
-            margin-bottom: 10px;
-            letter-spacing: -1px;
-        }
-
-        .header .subtitle {
-            font-size: 16px;
-            color: #8B8680;
-            font-weight: 300;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-        }
-
-        .section {
-            margin-bottom: 50px;
-        }
-
-        .section-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 28px;
-            color: #2D2D2D;
-            margin-bottom: 25px;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-
-        .section-title .number {
-            background: #D4A5A5;
-            color: white;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 20px;
-            font-weight: 600;
-        }
-
-        .rule-box {
-            background: #F9F6F1;
-            border-left: 4px solid #D4A5A5;
-            padding: 25px 30px;
-            border-radius: 0 12px 12px 0;
-            margin-bottom: 30px;
-        }
-
-        .rule-box h3 {
-            font-size: 18px;
-            color: #2D2D2D;
-            margin-bottom: 15px;
-            font-weight: 600;
-        }
-
-        .rule-box .rule-item {
-            margin-bottom: 15px;
-            font-size: 15px;
-            line-height: 1.7;
-        }
-
-        .rule-box .rule-item strong {
-            color: #8B6F6F;
-            font-weight: 600;
-        }
-
-        .rule-box .example {
-            font-style: italic;
-            color: #6B6B6B;
-            margin-left: 20px;
-            margin-top: 5px;
-        }
-
-        .rule-box .category {
-            margin-top: 20px;
-            margin-bottom: 10px;
-            font-size: 14px;
-            font-weight: 600;
-            color: #8B6F6F;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .rule-box .word-list {
-            margin-left: 20px;
-            font-size: 15px;
-            color: #2D2D2D;
-            margin-bottom: 12px;
-            line-height: 1.6;
-        }
-
-        .rule-box .word-list em {
-            color: #8B6F6F;
-            font-style: italic;
-        }
-
-        .comparison-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 14px;
-            margin-top: 20px;
-        }
-
-        .comparison-table th {
-            background: #F9F6F1;
-            padding: 12px 15px;
-            text-align: left;
-            font-weight: 600;
-            color: #8B6F6F;
-            border-bottom: 2px solid #D4A5A5;
-        }
-
-        .comparison-table td {
-            padding: 12px 15px;
-            border-bottom: 1px solid #E8E4DF;
-            vertical-align: top;
-        }
-
-        .comparison-table td:first-child {
-            font-weight: 600;
-            color: #8B6F6F;
-            width: 150px;
-        }
-
-        .comparison-table td:nth-child(2) {
-            font-style: italic;
-            color: #6B6B6B;
-            width: 250px;
-        }
-
-        .exercise {
-            background: #FFFFFF;
-            border: 1px solid #E8E4DF;
-            border-radius: 12px;
-            padding: 30px;
-            margin-bottom: 30px;
-        }
-
-        .exercise-title {
-            font-size: 16px;
-            font-weight: 600;
-            color: #2D2D2D;
-            margin-bottom: 20px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .exercise-item {
-            margin-bottom: 15px;
-            font-size: 15px;
-            line-height: 1.8;
-        }
-
-        .exercise-item .gap {
-            display: inline-block;
-            min-width: 120px;
-            border-bottom: 2px solid #D4A5A5;
-            margin: 0 5px;
-        }
-
-        .exercise-item .russian {
-            color: #8B8680;
-            font-style: italic;
-            display: block;
-            margin-top: 3px;
-            margin-left: 20px;
-        }
-
-        .speaking {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-        }
-
-        .speaking-card {
-            background: linear-gradient(135deg, #F9F6F1 0%, #F0EBE3 100%);
-            border-radius: 12px;
-            padding: 25px;
-            transition: transform 0.2s;
-            border-left: 4px solid #D4A5A5;
-        }
-
-        .speaking-card:hover {
-            transform: translateY(-2px);
-        }
-
-        .speaking-card .icon {
-            font-size: 24px;
-            margin-bottom: 12px;
-        }
-
-        .speaking-card .label {
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            color: #8B6F6F;
-            font-weight: 600;
-            margin-bottom: 10px;
-        }
-
-        .speaking-card .question {
-            font-size: 14px;
-            line-height: 1.6;
-            color: #2D2D2D;
-            margin-bottom: 15px;
-        }
-
-        .speaking-card .focus {
-            background: #FFFFFF;
-            padding: 8px 12px;
-            border-radius: 6px;
-            font-size: 12px;
-            color: #8B6F6F;
-            font-weight: 500;
-            display: inline-block;
-        }
-
-        .footer {
-            text-align: center;
-            margin-top: 40px;
-            padding-top: 30px;
-            border-top: 1px solid #E8E4DF;
-        }
-
-        .logo {
-            font-family: 'Playfair Display', serif;
-            font-size: 18px;
-            color: #2D2D2D;
-            letter-spacing: 1px;
-        }
-
-        .logo span {
-            font-family: 'Inter', sans-serif;
-            font-weight: 300;
-            color: #8B8680;
-        }
-
-        @media print {
-            body {
-                padding: 0;
-                background: white;
-            }
-            .container {
-                box-shadow: none;
-            }
-            .speaking-card:hover {
-                transform: none;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../shared/styles/check.css">
 </head>
 <body>
 <div class="container">
@@ -352,16 +70,16 @@
 
         <div class="exercise">
             <div class="exercise-title">Put the verbs in brackets into Past Simple or Present Perfect</div>
-            <div class="exercise-item">1. I <span class="gap"></span> (visit) my grandparents last weekend.</div>
-            <div class="exercise-item">2. She <span class="gap"></span> (already / finish) her homework.</div>
-            <div class="exercise-item">3. They <span class="gap"></span> (go) to the cinema yesterday evening.</div>
-            <div class="exercise-item">4. We <span class="gap"></span> (live) in this city since 2015.</div>
-            <div class="exercise-item">5. He <span class="gap"></span> (buy) a new car two days ago.</div>
-            <div class="exercise-item">6. I <span class="gap"></span> (never / eat) sushi before.</div>
-            <div class="exercise-item">7. My parents <span class="gap"></span> (travel) to Italy last summer.</div>
-            <div class="exercise-item">8. She <span class="gap"></span> (just / call) her friend.</div>
-            <div class="exercise-item">9. We <span class="gap"></span> (not / see) that film yet.</div>
-            <div class="exercise-item">10. They <span class="gap"></span> (move) to this house five years ago.</div>
+            <div class="exercise-item">1. I <input class="answer-input input-gap" type="text" data-answer="visited" autocomplete="off"> (visit) my grandparents last weekend.</div>
+            <div class="exercise-item">2. She <input class="answer-input input-gap" type="text" data-answer="has already finished" autocomplete="off"> (already / finish) her homework.</div>
+            <div class="exercise-item">3. They <input class="answer-input input-gap" type="text" data-answer="went" autocomplete="off"> (go) to the cinema yesterday evening.</div>
+            <div class="exercise-item">4. We <input class="answer-input input-gap" type="text" data-answer="have lived|have been living" autocomplete="off"> (live) in this city since 2015.</div>
+            <div class="exercise-item">5. He <input class="answer-input input-gap" type="text" data-answer="bought" autocomplete="off"> (buy) a new car two days ago.</div>
+            <div class="exercise-item">6. I <input class="answer-input input-gap" type="text" data-answer="have never eaten|have never eaten" autocomplete="off"> (never / eat) sushi before.</div>
+            <div class="exercise-item">7. My parents <input class="answer-input input-gap" type="text" data-answer="travelled|traveled" autocomplete="off"> (travel) to Italy last summer.</div>
+            <div class="exercise-item">8. She <input class="answer-input input-gap" type="text" data-answer="has just called" autocomplete="off"> (just / call) her friend.</div>
+            <div class="exercise-item">9. We <input class="answer-input input-gap" type="text" data-answer="haven't seen|have not seen" autocomplete="off"> (not / see) that film yet.</div>
+            <div class="exercise-item">10. They <input class="answer-input input-gap" type="text" data-answer="moved" autocomplete="off"> (move) to this house five years ago.</div>
         </div>
     </div>
 
@@ -375,34 +93,34 @@
         <div class="exercise">
             <div class="exercise-title">Translate the sentences using Past Simple or Present Perfect</div>
             <div class="exercise-item">1. Я видел этот фильм вчера.
-                <span class="russian">I ___________________________________________________</span>
+                <input class="answer-input answer-input--wide" type="text" data-answer="i saw this film yesterday|i watched this film yesterday|i saw that film yesterday|i watched that film yesterday" autocomplete="off">
             </div>
             <div class="exercise-item">2. Она уже сделала домашнее задание.
-                <span class="russian">She ___________________________________________________</span>
+                <input class="answer-input answer-input--wide" type="text" data-answer="she has already done her homework" autocomplete="off">
             </div>
             <div class="exercise-item">3. Мы жили в Москве три года назад.
-                <span class="russian">We ___________________________________________________</span>
+                <input class="answer-input answer-input--wide" type="text" data-answer="we lived in moscow three years ago" autocomplete="off">
             </div>
             <div class="exercise-item">4. Ты когда-нибудь был в Париже?
-                <span class="russian">___________________________________________________</span>
+                <input class="answer-input answer-input--wide" type="text" data-answer="have you ever been to paris" autocomplete="off">
             </div>
             <div class="exercise-item">5. Они купили новый дом в прошлом месяце.
-                <span class="russian">They ___________________________________________________</span>
+                <input class="answer-input answer-input--wide" type="text" data-answer="they bought a new house last month" autocomplete="off">
             </div>
             <div class="exercise-item">6. Я не ел сегодня завтрак.
-                <span class="russian">I ___________________________________________________</span>
+                <input class="answer-input answer-input--wide" type="text" data-answer="i haven't eaten breakfast today|i have not eaten breakfast today|i didn't eat breakfast today|i have not had breakfast today|i haven't had breakfast today" autocomplete="off">
             </div>
             <div class="exercise-item">7. Он работал здесь с 2010 года.
-                <span class="russian">He ___________________________________________________</span>
+                <input class="answer-input answer-input--wide" type="text" data-answer="he has worked here since 2010|he has been working here since 2010" autocomplete="off">
             </div>
             <div class="exercise-item">8. Мы встретили её на вечеринке в субботу.
-                <span class="russian">We ___________________________________________________</span>
+                <input class="answer-input answer-input--wide" type="text" data-answer="we met her at the party on saturday" autocomplete="off">
             </div>
             <div class="exercise-item">9. Она только что позвонила маме.
-                <span class="russian">She ___________________________________________________</span>
+                <input class="answer-input answer-input--wide" type="text" data-answer="she has just called her mum|she has just called her mother|she has just phoned her mum|she has just phoned her mother" autocomplete="off">
             </div>
             <div class="exercise-item">10. Ты видел новости сегодня утром?
-                <span class="russian">___________________________________________________</span>
+                <input class="answer-input answer-input--wide" type="text" data-answer="have you seen the news this morning|did you see the news this morning" autocomplete="off">
             </div>
         </div>
     </div>
@@ -452,5 +170,9 @@
         <div class="logo">Daria<span>Blomma</span></div>
     </div>
 </div>
+<script src="../shared/utils/checkAnswers.js"></script>
+<script>
+    setupAnswerCheckers();
+</script>
 </body>
 </html>

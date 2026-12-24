@@ -1,0 +1,43 @@
+/* Общие стили инпутов с проверкой ответов (shared для всех worksheet-страниц).
+   Используется вместе с shared/utils/checkAnswers.js. */
+
+.answer-input {
+    border: none;
+    border-bottom: 2px solid #b8b3ad;
+    background: transparent;
+    font: inherit;
+    color: inherit;
+    padding: 2px 6px;
+    min-width: 120px;
+    text-align: center;
+    border-radius: 4px 4px 0 0;
+    transition: background-color 0.15s, border-color 0.15s;
+}
+
+.answer-input:focus {
+    outline: none;
+    border-bottom-color: #2D2D2D;
+}
+
+/* Правильный ответ — зелёный */
+.answer-input.answer-correct {
+    border-bottom-color: #2e7d32;
+    background-color: #e8f5e9;
+    color: #1b5e20;
+}
+
+/* Неправильный ответ — красный */
+.answer-input.answer-incorrect {
+    border-bottom-color: #c62828;
+    background-color: #ffebee;
+    color: #b71c1c;
+}
+
+/* Инпут на всю ширину (например, для перевода предложений) */
+.answer-input.answer-input--wide {
+    display: block;
+    min-width: 0;
+    width: 100%;
+    margin-top: 5px;
+    text-align: left;
+}
