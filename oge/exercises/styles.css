@@ -1,0 +1,133 @@
+/* Общий стиль страниц упражнений ОГЭ (oge/exercises) */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    color: #2c3e36;
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #f0f7f4 0%, #e8f5f0 100%);
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #1a4535;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    font-size: 30px;
+    font-weight: normal;
+    background-color: #ffffff;
+    border-radius: 16px;
+    border-bottom: 4px solid #2c6e52;
+    box-shadow: 0 2px 8px rgba(26, 69, 53, 0.08);
+}
+
+.intro-box {
+    background-color: #ffffff;
+    padding: 18px 22px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    border-left: 4px solid #2c6e52;
+    font-size: 14.5px;
+    box-shadow: 0 1px 4px rgba(26, 69, 53, 0.05);
+}
+
+.intro-box strong {
+    color: #1a4535;
+}
+
+.text-section {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    border: 1px solid #d0e6dc;
+    box-shadow: 0 2px 8px rgba(26, 69, 53, 0.06);
+}
+
+.text-section h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #1a4535;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 22px;
+    font-weight: normal;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e8f5f0;
+}
+
+.text-section .subtitle {
+    font-size: 13px;
+    color: #6b7b8d;
+    font-style: italic;
+    margin-bottom: 18px;
+    padding: 8px 12px;
+    background-color: #f4f9f7;
+    border-radius: 8px;
+    border-left: 3px solid #2c6e52;
+}
+
+.text-section p {
+    margin: 0 0 14px 0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.target-phrase {
+    color: #2c6e52;
+    font-weight: 600;
+    background-color: #e8f5f0;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.text-section .emoji {
+    font-size: 20px;
+    margin-right: 8px;
+}
+
+.text-section h3 {
+    font-family: 'Segoe UI', sans-serif;
+    color: #1a4535;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 20px 0 10px 0;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #c8dcd2;
+}
+
+.tip-box {
+    background-color: #fff8f0;
+    padding: 16px 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+    border-left: 4px solid #c47a4a;
+    font-size: 14px;
+}
+
+.tip-box strong {
+    color: #8a4f22;
+}
+
+.word-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.word-list li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #e8f5f0;
+    font-size: 15px;
+}
+
+.word-list li:last-child {
+    border-bottom: none;
+}
