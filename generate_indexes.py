@@ -66,6 +66,38 @@ def extract_title(path: Path) -> str:
     return path.stem
 
 
+# Модуль (юнит учебника) в имени файла: Unit4a_..., Unit4a. ..., Unit4_...
+UNIT_RE = re.compile(r"Unit\s*(\d+[a-zA-Z]?)(?![A-Za-z])")
+
+
+def extract_module(filename: str) -> str | None:
+    """'Unit4a. PresentSimple_Questions.html' -> 'Unit 4a'; без модуля — None."""
+    match = UNIT_RE.search(filename)
+    if not match:
+        return None
+    digits = re.match(r"\d+", match.group(1)).group()
+    letter = match.group(1)[len(digits):].lower()
+    return f"Unit {digits}{letter}"
+
+
+def module_sort_key(path: Path):
+    """Ключ сортировки файлов: по модулю, файлы без модуля — в конец списка."""
+    match = UNIT_RE.search(path.name)
+    if not match:
+        return (1, 0, "", natural_key(path.name))
+    token = match.group(1)
+    digits = re.match(r"\d+", token).group()
+    letter = token[len(digits):].lower()
+    return (0, int(digits), letter, natural_key(path.name))
+
+
+def file_label(path: Path) -> str:
+    """Текст ссылки: 'Unit 4a — Заголовок страницы' (или просто заголовок)."""
+    title = extract_title(path)
+    module = extract_module(path.name)
+    return f"{module} — {title}" if module else title
+
+
 def url_path(rel_path: Path) -> str:
     """Относительный URL с правильным экранированием пробелов и спецсимволов."""
     return "/".join(urllib.parse.quote(part) for part in rel_path.parts)
@@ -106,9 +138,9 @@ def file_list_html(folder: Path, base: Path = None, indent: str = "    ") -> str
     rel_folder = folder.relative_to(ROOT)
     rel_base = base if base is not None else rel_folder
     items = []
-    for f in files:
+    for f in sorted(files, key=module_sort_key):
         href = Path(f.name) if rel_folder == rel_base else url_path(rel_folder.relative_to(rel_base) / f.name)
-        items.append(f'{indent}<li><a href="{href}">{html.escape(extract_title(f))}</a></li>')
+        items.append(f'{indent}<li><a href="{href}">{html.escape(file_label(f))}</a></li>')
     return f"{indent}<ul>\n" + "\n".join(items) + f"\n{indent}</ul>\n"
 
 
