@@ -489,6 +489,66 @@
             font-size: 13.5px;
             color: #5a6b62;
         }
+
+        /* ВИЗУАЛЬНЫЕ МАРКЕРЫ РАЗРЫВОВ (ОГЭ-стиль) */
+        .break-marker {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .break-marker .line {
+            flex: 1;
+            height: 2px;
+        }
+
+        .break-marker .label {
+            padding: 4px 12px;
+            border-radius: 12px;
+            white-space: nowrap;
+        }
+
+        .break-marker.yes .line {
+            background: linear-gradient(to right, transparent, #1a7a3c, transparent);
+        }
+
+        .break-marker.yes .label {
+            background-color: #1a7a3c;
+            color: #ffffff;
+        }
+
+        .break-marker.no .line {
+            background: linear-gradient(to right, transparent, #c47a4a, transparent);
+        }
+
+        .break-marker.no .label {
+            background-color: #c47a4a;
+            color: #ffffff;
+        }
+
+        .break-marker .icon {
+            margin: 0 6px;
+            font-size: 14px;
+        }
+
+        .line-annotation {
+            display: block;
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 11px;
+            color: #5a6b62;
+            font-style: normal;
+            margin-top: -8px;
+            margin-bottom: 10px;
+            padding-left: 40px;
+        }
+
+        .line-annotation.no-indent {
+            padding-left: 0;
+        }
     </style>
 </head>
 <body>
@@ -664,6 +724,63 @@
     <p>That's all for now. Keep in touch.</p>
     <p>Best wishes,<br>
         Svetlana</p>
+</div>
+
+<div class="info-box">
+    <strong>Источник:</strong> Методические рекомендации ФИПИ для обучающихся по подготовке к ОГЭ 2026. Английский язык. Раздел «Рекомендации по выполнению задания 35».
+</div>
+
+<div class="fipi-template">
+    <div class="template-label">Шаблон ФИПИ — выучить наизусть</div>
+
+    <p style="margin-bottom: 0;">Dear <span class="template-line"></span>,</p>
+    <span class="line-annotation no-indent">⬆ обращение — слева, без отступа, запятая в конце</span>
+
+    <div class="break-marker no">
+        <div class="line"></div>
+        <span class="label"><span class="icon">✗</span> НЕТ ПУСТОЙ СТРОКИ — просто новая строка</span>
+        <div class="line"></div>
+    </div>
+
+    <p style="margin-bottom: 0;">Thanks for writing to me. Great to hear from you.</p>
+    <span class="line-annotation no-indent">⬆ благодарность — сразу после обращения, без пропуска</span>
+
+    <div class="break-marker yes">
+        <div class="line"></div>
+        <span class="label"><span class="icon">✓</span> ПУСТАЯ СТРОКА — конец вводного блока</span>
+        <div class="line"></div>
+    </div>
+
+    <p style="margin-bottom: 0;">I'd like to answer your questions. <span class="template-line"></span><br>
+        <span class="template-line"></span>.</p>
+    <span class="line-annotation no-indent">⬆ ответы на 3 вопроса друга</span>
+
+    <div class="break-marker yes">
+        <div class="line"></div>
+        <span class="label"><span class="icon">✓</span> ПУСТАЯ СТРОКА — между абзацами</span>
+        <div class="line"></div>
+    </div>
+
+    <p style="margin-bottom: 0;">That's all for now. Keep in touch.</p>
+    <span class="line-annotation no-indent">⬆ завершение основной части + надежда на контакты</span>
+
+    <div class="break-marker yes">
+        <div class="line"></div>
+        <span class="label"><span class="icon">✓</span> ПУСТАЯ СТРОКА — конец основного текста</span>
+        <div class="line"></div>
+    </div>
+
+    <p style="margin-bottom: 0;">Best wishes,</p>
+    <span class="line-annotation no-indent">⬆ завершающая фраза — слева, без отступа, запятая в конце</span>
+
+    <div class="break-marker no">
+        <div class="line"></div>
+        <span class="label"><span class="icon">✗</span> НЕТ ПУСТОЙ СТРОКИ — просто новая строка</span>
+        <div class="line"></div>
+    </div>
+
+    <p style="margin-bottom: 0;">Svetlana</p>
+    <span class="line-annotation no-indent">⬆ подпись — только имя, без точки</span>
 </div>
 
 <h2>Допустимые фразы (строго по ФИПИ)</h2>
