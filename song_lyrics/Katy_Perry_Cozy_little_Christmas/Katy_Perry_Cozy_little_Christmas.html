@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katy Perry — Cozy Little Christmas</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Nunito:wght@400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b1a2b;
+            background-image:
+                    radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.08) 0%, transparent 20%),
+                    radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.06) 0%, transparent 25%),
+                    radial-gradient(circle at 50% 50%, rgba(180, 220, 255, 0.04) 0%, transparent 50%),
+                    repeating-linear-gradient(45deg, transparent, transparent 40px, rgba(255, 255, 255, 0.015) 40px, rgba(255, 255, 255, 0.015) 80px);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 1rem;
+            font-family: 'Nunito', sans-serif;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Снежинки */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: white;
+            font-size: 1.2rem;
+            opacity: 0.7;
+            pointer-events: none;
+            animation: fall linear infinite;
+            z-index: 0;
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.5);
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+
+        /* Гирлянда */
+        .garland {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            z-index: 10;
+            pointer-events: none;
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            padding: 0 10px;
+        }
+
+        .garland span {
+            display: block;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            margin-top: 8px;
+            box-shadow: 0 0 12px currentColor;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        .garland span:nth-child(odd) {
+            background: #e74c3c;
+            color: #e74c3c;
+            animation-delay: 0s;
+        }
+
+        .garland span:nth-child(even) {
+            background: #2ecc71;
+            color: #2ecc71;
+            animation-delay: 0.5s;
+        }
+
+        .garland span:nth-child(3n) {
+            background: #f1c40f;
+            color: #f1c40f;
+            animation-delay: 1s;
+        }
+
+        @keyframes glow {
+            from { opacity: 0.6; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1.05); }
+        }
+
+        /* Основная карточка */
+        .card {
+            position: relative;
+            z-index: 5;
+            max-width: 720px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 32px;
+            padding: 2.5rem 2rem;
+            box-shadow:
+                    0 25px 50px rgba(0, 0, 0, 0.5),
+                    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            color: #f0f4fa;
+        }
+
+        /* Шапка */
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .header h1 {
+            font-family: 'Mountains of Christmas', cursive;
+            font-size: 3rem;
+            font-weight: 700;
+            color: #fff;
+            text-shadow:
+                    0 0 20px rgba(255, 200, 100, 0.6),
+                    0 0 40px rgba(255, 150, 50, 0.3),
+                    2px 2px 0 rgba(0, 0, 0, 0.3);
+            letter-spacing: 2px;
+            line-height: 1.2;
+            margin-bottom: 0.3rem;
+        }
+
+        .header .artist {
+            font-size: 1.1rem;
+            color: #a8c8e8;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        .header .divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 1.2rem 0 0.5rem;
+        }
+
+        .header .divider .line {
+            width: 60px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #f1c40f, transparent);
+        }
+
+        .header .divider .star {
+            color: #f1c40f;
+            font-size: 1.2rem;
+            animation: twinkle 1.5s ease-in-out infinite alternate;
+        }
+
+        @keyframes twinkle {
+            from { opacity: 0.5; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1.1); }
+        }
+
+        /* Текст песни */
+        .lyrics {
+            font-size: 1.05rem;
+            line-height: 1.9;
+            text-align: center;
+            padding: 0 0.5rem;
+        }
+
+        .lyrics .section {
+            margin-bottom: 1.8rem;
+        }
+
+        .lyrics .section-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #f1c40f;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            opacity: 0.9;
+        }
+
+        .lyrics p {
+            margin-bottom: 0.2rem;
+        }
+
+        .lyrics .chorus-line {
+            color: #ffd966;
+            font-weight: 600;
+        }
+
+        .lyrics .adlib {
+            color: #8ab4d9;
+            font-style: italic;
+            font-size: 0.95rem;
+        }
+
+        .lyrics .bridge-line {
+            color: #f5a3c7;
+            font-weight: 600;
+        }
+
+        .lyrics .outro-line {
+            color: #a8d8ea;
+            font-style: italic;
+        }
+
+        /* Подвал */
+        .footer {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.85rem;
+            color: #7a9bb8;
+            letter-spacing: 1px;
+        }
+
+        .footer .snow-icon {
+            font-size: 1.2rem;
+            margin: 0 6px;
+            vertical-align: middle;
+        }
+
+        /* Адаптивность */
+        @media (max-width: 600px) {
+            .card {
+                padding: 1.8rem 1.2rem;
+                border-radius: 24px;
+            }
+            .header h1 {
+                font-size: 2.2rem;
+            }
+            .lyrics {
+                font-size: 0.95rem;
+                line-height: 1.8;
+            }
+            .garland span {
+                width: 16px;
+                height: 16px;
+            }
+            .garland {
+                height: 45px;
+                gap: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Гирлянда -->
+<div class="garland" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<!-- Снежинки -->
+<div class="snowflake" style="left: 5%; animation-duration: 12s; animation-delay: 0s; font-size: 1.5rem;">❄</div>
+<div class="snowflake" style="left: 15%; animation-duration: 15s; animation-delay: 2s; font-size: 1rem;">❅</div>
+<div class="snowflake" style="left: 25%; animation-duration: 10s; animation-delay: 4s; font-size: 1.8rem;">❆</div>
+<div class="snowflake" style="left: 35%; animation-duration: 14s; animation-delay: 1s; font-size: 1.2rem;">❄</div>
+<div class="snowflake" style="left: 45%; animation-duration: 11s; animation-delay: 6s; font-size: 1.4rem;">❅</div>
+<div class="snowflake" style="left: 55%; animation-duration: 16s; animation-delay: 3s; font-size: 0.9rem;">❆</div>
+<div class="snowflake" style="left: 65%; animation-duration: 13s; animation-delay: 5s; font-size: 1.6rem;">❄</div>
+<div class="snowflake" style="left: 75%; animation-duration: 9s; animation-delay: 0.5s; font-size: 1.1rem;">❅</div>
+<div class="snowflake" style="left: 85%; animation-duration: 17s; animation-delay: 7s; font-size: 1.3rem;">❆</div>
+<div class="snowflake" style="left: 95%; animation-duration: 12s; animation-delay: 2.5s; font-size: 1rem;">❄</div>
+
+<!-- Карточка -->
+<div class="card">
+    <div class="header">
+        <h1>Cozy Little Christmas</h1>
+        <div class="artist">Katy Perry</div>
+        <div class="divider">
+            <span class="line"></span>
+            <span class="star">★</span>
+            <span class="line"></span>
+        </div>
+    </div>
+
+    <div class="lyrics">
+
+        <!-- Verse 1 -->
+        <div class="section">
+            <div class="section-label">Verse 1</div>
+            <p>Everybody's in a hurry, in a flurry</p>
+            <p>Shopping 'til they're droppin' in the snow</p>
+            <p>Kids are cryin', dogs are barkin'</p>
+            <p>Catching up with folks we barely know</p>
+            <p>Sure, it's madness, but it's magic</p>
+            <p>As soon as you hang up the mistletoe</p>
+            <p>'Cause you're the reason for the season</p>
+            <p>No, we don't need to keep up with the Jones</p>
+        </div>
+
+        <!-- Pre-Chorus -->
+        <div class="section">
+            <div class="section-label">Pre-Chorus</div>
+            <p>Our love is something priceless</p>
+        </div>
+
+        <!-- Chorus -->
+        <div class="section">
+            <div class="section-label">Chorus</div>
+            <p class="chorus-line">I don't need diamonds, no sparkly things <span class="adlib">(No, oh, oh, oh, oh)</span></p>
+            <p class="chorus-line">'Cause you can't buy this a-feeling <span class="adlib">(No, oh, oh, oh, oh)</span></p>
+            <p class="chorus-line">Nothing lights my fire or wraps me up, baby, like you do</p>
+            <p class="chorus-line">Just want a cozy, a cozy little Christmas here with you</p>
+        </div>
+
+        <!-- Verse 2 -->
+        <div class="section">
+            <div class="section-label">Verse 2</div>
+            <p>So, Mr. Santa <span class="adlib">(Mr. Santa)</span></p>
+            <p>Take the day off <span class="adlib">(Take the day off)</span></p>
+            <p>Get a massage <span class="adlib">(Get a massage)</span></p>
+            <p>'Cause we've got this one all under control</p>
+            <p>A little whiskey <span class="adlib">(A little whiskey)</span></p>
+            <p>We're getting frisky <span class="adlib">(Ooh!)</span></p>
+            <p>And slow dancing to Nat King Cole</p>
+            <p>No, we ain't stressin' <span class="adlib">(We ain't stressin')</span></p>
+            <p>Just caressin' <span class="adlib">(Mm-hmm)</span></p>
+            <p>Warming up our popsicle toes</p>
+            <p>Nothing's missin' <span class="adlib">(Nothing's missin')</span></p>
+            <p>'Cause you're a blessin' <span class="adlib">('Cause you're the blessin')</span></p>
+            <p>Yeah, you're the only one I'm wishing for</p>
+        </div>
+
+        <!-- Pre-Chorus -->
+        <div class="section">
+            <div class="section-label">Pre-Chorus</div>
+            <p>Our love is something priceless</p>
+        </div>
+
+        <!-- Chorus -->
+        <div class="section">
+            <div class="section-label">Chorus</div>
+            <p class="chorus-line">I don't need diamonds, no sparkly things <span class="adlib">(No, oh, oh, oh, oh)</span></p>
+            <p class="chorus-line">'Cause you can't buy this a-feeling <span class="adlib">(No, oh, oh, oh, oh)</span></p>
+            <p class="chorus-line">Nothing lights my fire or wraps me up, baby, like you do</p>
+            <p class="chorus-line">Just want a cozy, a cozy little Christmas here with you</p>
+        </div>
+
+        <!-- Bridge -->
+        <div class="section">
+            <div class="section-label">Bridge</div>
+            <p class="bridge-line">I don't need anything</p>
+            <p class="bridge-line">Take back all the Cartier, and the Tiffany's and the Chanel</p>
+            <p class="bridge-line">Well, can I keep that Chanel? Please?</p>
+            <p class="bridge-line">No, no, no, no</p>
+        </div>
+
+        <!-- Chorus -->
+        <div class="section">
+            <div class="section-label">Chorus</div>
+            <p class="chorus-line">I don't need diamonds, no sparkly things <span class="adlib">(No, oh, oh, oh, oh)</span></p>
+            <p class="chorus-line">'Cause you can't buy this a-feeling <span class="adlib">(No, oh, oh, oh, oh)</span></p>
+            <p class="chorus-line">Nothing lights my fire or wraps me up, baby, like you do</p>
+            <p class="chorus-line">Just want a cozy, a cozy little Christmas here with you</p>
+        </div>
+
+        <!-- Outro -->
+        <div class="section">
+            <div class="section-label">Outro</div>
+            <p class="outro-line">(Fa-la-la, la-la-la, la-la, la-la-la, la-la, la-la-la, la-la)</p>
+            <p class="outro-line">Just you and me, under a tree</p>
+            <p class="outro-line">(Fa-la-la, la-la-la, la-la, la-la-la, la-la, la-la-la, la-la)</p>
+            <p class="outro-line">A cozy little Christmas here with you</p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <span class="snow-icon">❄</span>
+        С Рождеством!
+        <span class="snow-icon">❄</span>
+    </div>
+</div>
+
+</body>
+</html>
