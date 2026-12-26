@@ -139,7 +139,7 @@ def file_list_html(folder: Path, base: Path = None, indent: str = "    ") -> str
     rel_base = base if base is not None else rel_folder
     items = []
     for f in sorted(files, key=module_sort_key):
-        href = Path(f.name) if rel_folder == rel_base else url_path(rel_folder.relative_to(rel_base) / f.name)
+        href = url_path(rel_folder.relative_to(rel_base) / f.name)
         items.append(f'{indent}<li><a href="{href}">{html.escape(file_label(f))}</a></li>')
     return f"{indent}<ul>\n" + "\n".join(items) + f"\n{indent}</ul>\n"
 
@@ -288,18 +288,19 @@ def generate_folder_index(folder: Path) -> Counter:
 
 def recursive_listing(folder: Path, stats: Counter) -> str:
     """Полное рекурсивное содержимое папки для главной страницы:
-    подпапки как h3-секции, файлы как списки."""
+    сначала файлы самой папки, затем подпапки как h3-секции
+    (файлы идут первыми, чтобы не приклеиваться к списку последней подпапки)."""
     files, subdirs = collect(folder)
     out = []
+    if files:
+        out.append(file_list_html(folder, base=Path(".")))
+        stats["files"] += len(files)
     for d in subdirs:
         out.append(f'    <h3><a href="{url_path(d.relative_to(ROOT) / "index.html")}">'
                    f'{html.escape(prettify_folder(d.name))}</a></h3>\n')
         inner = recursive_listing(d, stats)
         if inner:
             out.append(inner)
-    if files:
-        out.append(file_list_html(folder, base=Path(".")))
-        stats["files"] += len(files)
     return "".join(out)
 
 

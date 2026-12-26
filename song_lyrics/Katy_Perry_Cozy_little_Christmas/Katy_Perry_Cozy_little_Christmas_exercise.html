@@ -88,6 +88,26 @@
             color: #f0f4fa;
         }
 
+        /* ================= КНОПКА НАЗАД ================= */
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 1.1rem;
+            padding: 7px 18px;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.09);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #dbe8f7;
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+        .back-link:hover { background: rgba(255, 255, 255, 0.18); transform: translateX(-3px); }
+        .back-link:focus-visible { outline: 2px solid #ffd966; outline-offset: 2px; }
+
         /* ================= ШАПКА ================= */
         .header { text-align: center; margin-bottom: 1.5rem; }
         .header h1 {
@@ -111,22 +131,34 @@
             font-weight: 600;
         }
 
-        /* ================= МЕСТО ПОД КАРТИНКУ ================= */
-        .hero-image {
+        /* ================= АУДИО ================= */
+        .audio-box {
+            text-align: center;
+            margin-bottom: 1.6rem;
+        }
+        .audio-caption {
+            font-size: 0.85rem;
+            color: #a8c8e8;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .audio-box audio {
             width: 100%;
-            height: 240px;
-            background: linear-gradient(135deg, rgba(252,228,236,.15) 0%, rgba(232,245,233,.15) 100%);
+            max-width: 560px;
+            color-scheme: dark;
+        }
+
+        /* ================= КАРТИНКА ================= */
+        .hero-image {
+            display: block;
+            width: 100%;
+            height: auto;
             border-radius: 24px;
             margin-bottom: 1.8rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #ffd966;
-            font-family: 'Mountains of Christmas', cursive;
-            font-size: 1.3rem;
-            text-align: center;
-            padding: 20px;
-            border: 2px dashed rgba(241, 196, 15, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
         }
 
         /* ================= ЗАГОЛОВОК СЕКЦИИ ================= */
@@ -209,6 +241,40 @@
             font-size: 0.85rem;
             margin-left: 6px;
         }
+
+        /* ================= ТАЙМИНГ БЛОКОВ ================= */
+        .block-timing {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 6px 16px;
+            margin-bottom: 0.8rem;
+        }
+        .block-name {
+            font-family: 'Mountains of Christmas', cursive;
+            font-size: 1.4rem;
+            color: #ffd966;
+            letter-spacing: 1px;
+        }
+        .timing-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 16px;
+            border-radius: 50px;
+            border: 1px dashed rgba(241, 196, 15, 0.6);
+            background: rgba(241, 196, 15, 0.12);
+            color: #ffd966;
+            font-family: 'Nunito', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+        .timing-badge:hover { background: rgba(241, 196, 15, 0.26); }
+        .timing-badge:focus-visible { outline: 2px solid #ffd966; outline-offset: 2px; }
+        .timing-badge svg { flex: none; }
 
         /* ================= ТЕКСТ ПЕСНИ И ИНПУТЫ ================= */
         .exercise {
@@ -321,15 +387,26 @@
 <div class="snowflake" style="left: 95%; animation-duration: 12s; animation-delay: 2.5s; font-size: 1rem;">❄</div>
 
 <div class="container">
+    <!-- Назад в каталог песен (на уровень выше) -->
+    <a class="back-link" href="../index.html">&larr; Назад</a>
+
     <div class="header">
         <h1>Cozy Little Christmas</h1>
         <div class="subtitle">Katy Perry &bull; Listening & Grammar Practice</div>
     </div>
 
-    <!-- Место для вашей AI-картинки -->
-    <div class="hero-image">
-        [ Здесь будет ваша фотореалистичная картинка с девушкой в шубе, пакетами и парнем на фоне ]
+    <!-- Аудиозапись песни -->
+    <div class="audio-box">
+        <div class="audio-caption">Listen to the song</div>
+        <audio controls preload="metadata"
+               src="Katy%20Perry%20-%20Cozy%20Little%20Christmas%20%28hitmos.fm%29.mp3">
+            Your browser does not support the audio element.
+        </audio>
     </div>
+
+    <!-- Картинка к песне -->
+    <img class="hero-image" src="img.jpg" width="1344" height="768"
+         alt="A smiling woman in a white fur coat pushes away luxury shopping bags lying in the snow; a man and Christmas trees with lights are behind her">
 
     <div class="section">
         <div class="section-title">
@@ -347,25 +424,33 @@
             <div class="word-item">bark <span>— лаять</span></div>
             <div class="word-item">drop <span>— ронять, падать</span></div>
             <div class="word-item">cry <span>— плакать</span></div>
-            <div class="word-item">Priceless</div>
-            <div class="word-item">Diamonds</div>
-            <div class="word-item">cozy</div>
+            <div class="word-item">priceless <span>— бесценный</span></div>
+            <div class="word-item">diamonds <span>— бриллианты</span></div>
+            <div class="word-item">cozy <span>— уютный</span></div>
         </div>
 
         <div class="exercise">
+            <div class="block-timing">
+                <span class="block-name">Verse 1 &amp; Chorus</span>
+                <button type="button" class="timing-badge" data-start="0" title="Play from 0:00" aria-label="Play from 0:00">
+                    <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2 1.5v9l8-4.5z" fill="currentColor"/></svg>
+                    0:00 &ndash; 1:04
+                </button>
+            </div>
+
             <!-- Verse 1 -->
             <div class="lyrics-line">
                 <input class="answer-input input-gap-long" type="text" data-answer="Everybody" autocomplete="off"> 's in a hurry, in a flurry
             </div>
             <div class="lyrics-line">
                 <input class="answer-input input-gap" type="text" data-answer="Shopping" autocomplete="off"> 'til they're
-                <input class="answer-input input-gap" type="text" data-answer="dropping|are dropping|droppin" autocomplete="off"> in the
+                <input class="answer-input input-gap" type="text" data-answer="dropping|are dropping|droppin|droppin'" autocomplete="off"> in the
                 <input class="answer-input input-gap-short" type="text" data-answer="snow" autocomplete="off">
             </div>
             <div class="lyrics-line">
                 Kids
-                <input class="answer-input input-gap" type="text" data-answer="are crying|crying|are cryin" autocomplete="off">, dogs
-                <input class="answer-input input-gap" type="text" data-answer="are barking|barking|are barkin" autocomplete="off">
+                <input class="answer-input input-gap" type="text" data-answer="are crying|crying|are cryin|are cryin'|cryin|cryin'" autocomplete="off">, dogs
+                <input class="answer-input input-gap" type="text" data-answer="are barking|barking|are barkin|are barkin'|barkin|barkin'" autocomplete="off">
             </div>
             <div class="lyrics-line">Catching up with folks we barely know</div>
             <div class="lyrics-line">Sure, it's madness, but it's magic</div>
@@ -395,6 +480,14 @@
 
             <br>
 
+            <div class="block-timing">
+                <span class="block-name">Bridge</span>
+                <button type="button" class="timing-badge" data-start="127" title="Play from 2:07" aria-label="Play from 2:07">
+                    <svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M2 1.5v9l8-4.5z" fill="currentColor"/></svg>
+                    2:07 &ndash; 2:18
+                </button>
+            </div>
+
             <!-- Bridge -->
             <div class="lyrics-line">
                 I don't need
@@ -415,6 +508,16 @@
 <script src="../../shared/utils/checkAnswers.js"></script>
 <script>
     setupAnswerCheckers();
+
+    // Клик по таймингу — перемотать плеер к началу блока и включить
+    var player = document.querySelector('audio');
+    document.querySelectorAll('.timing-badge').forEach(function (badge) {
+        badge.addEventListener('click', function () {
+            player.currentTime = parseFloat(badge.dataset.start);
+            var playing = player.play();
+            if (playing && playing.catch) { playing.catch(function () {}); }
+        });
+    });
 </script>
 
 </body>
